@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.page{display:none}
+.page.active{display:block;background:lightblue;padding:20px}
+</style>
+</head>
+<body>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('sg')">Study Guide</button>
+<button onclick="showPage('qz')">Quiz</button>
+<div class="page active" id="page-home"><h1>HOME PAGE</h1></div>
+<div class="page" id="page-sg"><h1>STUDY GUIDE PAGE</h1></div>
+<div class="page" id="page-qz"><h1>QUIZ PAGE</h1></div>
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
+  document.getElementById('page-'+id).classList.add('active');
+  console.log('Showing page:', id);
+}
+</script>
+</body>
+</html>

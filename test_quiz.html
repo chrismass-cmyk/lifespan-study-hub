@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Test</title></head>
+<body>
+<div id="question-area">Loading...</div>
+<script>
+const DATA = [{"q": "Test question?", "options": ["A", "B", "C"], "correct": "A", "tricky": false, "student_errors": []}];
+document.getElementById('question-area').innerHTML = '<p>Q: ' + DATA[0].q + '</p>';
+console.log('Script ran OK');
+</script>
+</body>
+</html>

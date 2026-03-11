@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory Tricks — Theories & Founders | Lifespan Development</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red:    #e05252;
+    --purple: #8e44ad;
+    --blue:   #2980b9;
+    --green:  #27ae60;
+    --orange: #e67e22;
+    --teal:   #16a085;
+    --pink:   #e91e8c;
+    --gold:   #f39c12;
+    --dark:   #1a2340;
+    --light:  #f4f6fb;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background: var(--light);
+    color: #222;
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* ── HEADER ── */
+  .page-header {
+    background: linear-gradient(135deg, #1a2340 0%, #2c3e6b 60%, #1a5276 100%);
+    color: white;
+    text-align: center;
+    padding: 40px 20px 30px;
+  }
+  .page-header h1 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+  .page-header p {
+    font-size: 1.05rem;
+    opacity: 0.88;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .banner {
+    background: #f1c40f;
+    color: #1a2340;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 1rem;
+    text-align: center;
+    padding: 10px 20px;
+    letter-spacing: 0.5px;
+  }
+
+  /* ── HOW TO USE ── */
+  .how-to {
+    max-width: 900px;
+    margin: 30px auto 10px;
+    background: white;
+    border-left: 6px solid var(--gold);
+    border-radius: 12px;
+    padding: 20px 28px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .how-to h3 { color: var(--orange); font-family: 'Nunito', sans-serif; font-size: 1.1rem; margin-bottom: 10px; }
+  .how-to ul { list-style: none; padding: 0; }
+  .how-to ul li { padding: 4px 0 4px 24px; position: relative; }
+  .how-to ul li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 800; }
+
+  /* ── TOC ── */
+  .toc {
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 14px;
+    padding: 22px 28px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .toc h3 { font-family: 'Nunito', sans-serif; color: var(--dark); margin-bottom: 14px; font-size: 1.1rem; }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+  }
+  .toc-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--light);
+    border-radius: 8px;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 700;
+    font-size: 0.88rem;
+    border: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .toc-item:hover { border-color: var(--blue); background: #e8f4fd; }
+  .toc-badge {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.75rem; font-weight: 900; color: white;
+    flex-shrink: 0;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header {
+    max-width: 900px;
+    margin: 40px auto 0;
+    border-radius: 14px 14px 0 0;
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .section-header .ch-badge {
+    background: rgba(255,255,255,0.25);
+    border-radius: 8px;
+    padding: 4px 12px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 0.85rem;
+    color: white;
+    white-space: nowrap;
+  }
+  .section-header h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: white;
+    margin: 0;
+  }
+  .section-header p {
+    color: rgba(255,255,255,0.85);
+    font-size: 0.88rem;
+    margin: 2px 0 0;
+  }
+
+  /* ── THEORIST CARD ── */
+  .theorist-block {
+    max-width: 900px;
+    margin: 0 auto 6px;
+    background: white;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.07);
+  }
+  .theorist-block:last-of-type { border-radius: 0 0 14px 14px; margin-bottom: 10px; }
+
+  .theorist-name-bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 24px;
+    border-bottom: 2px solid #f0f0f0;
+  }
+  .theorist-icon {
+    font-size: 1.8rem;
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .theorist-name-bar h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 900;
+    margin: 0;
+  }
+  .theorist-name-bar .theory-tag {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-left: auto;
+    white-space: nowrap;
+  }
+  .quick-fact {
+    background: #fffde7;
+    border-left: 4px solid var(--gold);
+    padding: 10px 24px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #5d4037;
+  }
+
+  /* ── TRICK CARDS ── */
+  .tricks-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+  .trick-card {
+    padding: 20px 22px;
+    border-top: 1px solid #f0f0f0;
+  }
+  .trick-card:first-child { border-right: 1px solid #f0f0f0; }
+
+  .trick-number {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    color: white;
+  }
+
+  .trick-image-wrap {
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+  }
+  .trick-image-wrap img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .trick-title {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+  }
+  .trick-body {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: #444;
+  }
+  .trick-body strong { color: #1a2340; }
+  .trick-body .say-it {
+    display: block;
+    margin-top: 8px;
+    background: #f0f4ff;
+    border-left: 3px solid var(--blue);
+    padding: 6px 10px;
+    border-radius: 0 6px 6px 0;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: #1a5276;
+  }
+  .trick-body .remember-it {
+    display: block;
+    margin-top: 8px;
+    background: #fff8e1;
+    border-left: 3px solid var(--gold);
+    padding: 6px 10px;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #7d5a00;
+  }
+
+  /* ── CHAPTER COLOR THEMES ── */
+  .ch5 .section-header { background: linear-gradient(135deg, #c0392b, #e74c3c); }
+  .ch5 .theorist-name-bar h3 { color: #c0392b; }
+  .ch5 .theorist-icon { background: #fde8e8; }
+  .ch5 .trick-number { background: #e74c3c; }
+  .ch5 .theory-tag { background: #fde8e8; color: #c0392b; }
+
+  .ch6 .section-header { background: linear-gradient(135deg, #6c3483, #8e44ad); }
+  .ch6 .theorist-name-bar h3 { color: #6c3483; }
+  .ch6 .theorist-icon { background: #f5eaf9; }
+  .ch6 .trick-number { background: #8e44ad; }
+  .ch6 .theory-tag { background: #f5eaf9; color: #6c3483; }
+
+  .ch7 .section-header { background: linear-gradient(135deg, #1a5276, #2980b9); }
+  .ch7 .theorist-name-bar h3 { color: #1a5276; }
+  .ch7 .theorist-icon { background: #e8f4fd; }
+  .ch7 .trick-number { background: #2980b9; }
+  .ch7 .theory-tag { background: #e8f4fd; color: #1a5276; }
+
+  .ch8 .section-header { background: linear-gradient(135deg, #1e8449, #27ae60); }
+  .ch8 .theorist-name-bar h3 { color: #1e8449; }
+  .ch8 .theorist-icon { background: #e9f7ef; }
+  .ch8 .trick-number { background: #27ae60; }
+  .ch8 .theory-tag { background: #e9f7ef; color: #1e8449; }
+
+  /* ── MASTER CHEAT SHEET ── */
+  .cheat-sheet {
+    max-width: 900px;
+    margin: 40px auto 30px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.09);
+    overflow: hidden;
+  }
+  .cheat-header {
+    background: linear-gradient(135deg, #1a2340, #2c3e6b);
+    color: white;
+    padding: 18px 28px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 900;
+  }
+  .cheat-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .cheat-table th {
+    background: #1a2340;
+    color: white;
+    padding: 10px 16px;
+    text-align: left;
+    font-weight: 800;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .cheat-table td {
+    padding: 10px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: top;
+  }
+  .cheat-table tr:nth-child(even) td { background: #f8f9fa; }
+  .cheat-table tr:hover td { background: #e8f4fd; }
+  .cheat-table .theorist-cell { font-weight: 800; }
+  .cheat-table .ch-dot {
+    display: inline-block;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .dot-red { background: #e74c3c; }
+  .dot-purple { background: #8e44ad; }
+  .dot-blue { background: #2980b9; }
+  .dot-green { background: #27ae60; }
+
+  /* ── FOOTER ── */
+  .page-footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 0.82rem;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 20px;
+  }
+
+  /* ── PRINT ── */
+  @media print {
+    .page-header, .section-header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .trick-number, .theorist-icon, .cheat-table th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .tricks-row { page-break-inside: avoid; }
+    .theorist-block { page-break-inside: avoid; }
+  }
+
+  @media (max-width: 640px) {
+    .tricks-row { grid-template-columns: 1fr; }
+    .trick-card:first-child { border-right: none; border-bottom: 1px solid #f0f0f0; }
+    .page-header h1 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════════════ -->
+<div class="page-header">
+  <h1>🧠 Memory Tricks — Theories &amp; Founders</h1>
+  <p>Visual memory cards for every theory in Chapters 5–8 · 2 tricks per theorist · Bring this to your exam!</p>
+</div>
+<div class="banner">⭐ LOOK AT THE PICTURE FIRST — then read the trick. Your brain remembers images better than words! ⭐</div>
+
+<!-- HOW TO USE -->
+<div class="how-to">
+  <h3>📌 How to Use These Cards</h3>
+  <ul>
+    <li><strong>Step 1:</strong> Look at the image — what do you see? Let it sink in for 5 seconds.</li>
+    <li><strong>Step 2:</strong> Read the memory trick — connect the image to the idea.</li>
+    <li><strong>Step 3:</strong> Say it out loud in your own words (this locks it in!).</li>
+    <li><strong>Step 4:</strong> Cover the card and try to recall it — if you can, you've got it!</li>
+    <li>Each theorist has <strong>2 tricks</strong> — one for WHO they are, one for WHAT they said.</li>
+  </ul>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <h3>📋 Jump To a Theorist</h3>
+  <div class="toc-grid">
+    <a href="#piaget" class="toc-item"><span class="toc-badge" style="background:#e74c3c">5</span>Piaget</a>
+    <a href="#vygotsky" class="toc-item"><span class="toc-badge" style="background:#e74c3c">5</span>Vygotsky</a>
+    <a href="#gopnik" class="toc-item"><span class="toc-badge" style="background:#e74c3c">5</span>Gopnik</a>
+    <a href="#erikson-ch6" class="toc-item"><span class="toc-badge" style="background:#8e44ad">6</span>Erikson</a>
+    <a href="#freud-ch6" class="toc-item"><span class="toc-badge" style="background:#8e44ad">6</span>Freud</a>
+    <a href="#baumrind" class="toc-item"><span class="toc-badge" style="background:#8e44ad">6</span>Baumrind</a>
+    <a href="#piaget-ch7" class="toc-item"><span class="toc-badge" style="background:#2980b9">7</span>Piaget (Ch7)</a>
+    <a href="#vygotsky-ch7" class="toc-item"><span class="toc-badge" style="background:#2980b9">7</span>Vygotsky (Ch7)</a>
+    <a href="#info-processing" class="toc-item"><span class="toc-badge" style="background:#2980b9">7</span>Info Processing</a>
+    <a href="#flynn" class="toc-item"><span class="toc-badge" style="background:#2980b9">7</span>Flynn Effect</a>
+    <a href="#freud-ch8" class="toc-item"><span class="toc-badge" style="background:#27ae60">8</span>Freud (Ch8)</a>
+    <a href="#erikson-ch8" class="toc-item"><span class="toc-badge" style="background:#27ae60">8</span>Erikson (Ch8)</a>
+    <a href="#social-cognitive" class="toc-item"><span class="toc-badge" style="background:#27ae60">8</span>Social-Cognitive</a>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     CHAPTER 5 — EARLY CHILDHOOD: BODY & MIND
+══════════════════════════════════════════════════ -->
+<div class="ch5">
+  <div class="section-header" id="ch5-anchor">
+    <span class="ch-badge">CH. 5</span>
+    <div>
+      <h2>Early Childhood: Body &amp; Mind</h2>
+      <p>Ages 2–6 · Theories about HOW children think and learn</p>
+    </div>
+  </div>
+
+  <!-- PIAGET -->
+  <div class="theorist-block" id="piaget">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">🔬</div>
+      <div>
+        <h3>Jean Piaget</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Swiss Psychologist · 1896–1980</div>
+      </div>
+      <span class="theory-tag">Preoperational Stage (Ages 2–6)</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Piaget believed children learn by DOING things themselves — through hands-on experience, not being told. Ages 2–6 = "Preoperational Stage" — children think magically and can't yet use logic.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Who is Piaget?</span>
+        <div class="trick-image-wrap">
+          <img src="images/piaget_trick_1.png" alt="Child scientist doing experiments alone">
+        </div>
+        <div class="trick-title">The Lone Scientist Child</div>
+        <div class="trick-body">
+          Piaget watched children like a scientist watches experiments. He noticed kids <strong>figure things out BY THEMSELVES</strong> — by touching, doing, and exploring.
+          <span class="say-it">"PIE-AH-JAY = 'Pie I made myself' — I learned by DOING it myself!"</span>
+          <span class="remember-it">🔑 KEY: Piaget = Child learns alone through EXPERIENCE</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Preoperational Stage</span>
+        <div class="trick-image-wrap">
+          <img src="images/piaget_trick_2.png" alt="4 steps of Piaget's stages">
+        </div>
+        <div class="trick-title">The 4-Step Staircase</div>
+        <div class="trick-body">
+          Piaget said ALL children climb the same 4 steps in the same order. You can't skip a step!
+          <br><br>
+          <strong>Step 2 = Preoperational (Ages 2–6)</strong><br>
+          Children at this step: use magical thinking, can't do conservation, are egocentric, think in "all or nothing."
+          <span class="say-it">"PRE = BEFORE logic. They think BEFORE they can reason."</span>
+          <span class="remember-it">🔑 KEY: 4 Limitations — Centration · Appearances · Static Reasoning · Irreversibility</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VYGOTSKY -->
+  <div class="theorist-block" id="vygotsky">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">🤝</div>
+      <div>
+        <h3>Lev Vygotsky</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Russian Psychologist · 1896–1934</div>
+      </div>
+      <span class="theory-tag">ZPD &amp; Scaffolding</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Vygotsky believed children learn best WITH HELP from adults or more skilled peers — not alone. He created the Zone of Proximal Development (ZPD) and Scaffolding.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Zone of Proximal Development</span>
+        <div class="trick-image-wrap">
+          <img src="images/vygotsky_trick_1.png" alt="Child on ladder reaching with adult support">
+        </div>
+        <div class="trick-title">The "Almost There" Ladder</div>
+        <div class="trick-body">
+          ZPD = the gap between what a child <strong>CAN do alone</strong> vs. what they <strong>CAN do with help</strong>.
+          <br><br>
+          Think of it as: the child is on a ladder, almost reaching the shelf — but needs just a little boost from an adult.
+          <span class="say-it">"ZPD = Zone of 'Please help me!' Development — I'm SO CLOSE but need a little push!"</span>
+          <span class="remember-it">🔑 KEY: ZPD = the "almost there" zone — can do WITH help, not yet ALONE</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Scaffolding</span>
+        <div class="trick-image-wrap">
+          <img src="images/vygotsky_trick_2.png" alt="Construction scaffold around a building">
+        </div>
+        <div class="trick-title">The Construction Scaffold</div>
+        <div class="trick-body">
+          Scaffolding = temporary support that helps a child build a skill. Once the skill is built, the support comes down — just like real scaffolding on a building!
+          <br><br>
+          <strong>Vygotsky vs. Piaget:</strong><br>
+          Piaget = learns ALONE · Vygotsky = learns WITH OTHERS
+          <span class="say-it">"VY-GOT-SKY = 'Vygotsky's GOT my back' — he helps me learn!"</span>
+          <span class="remember-it">🔑 KEY: Scaffolding = temporary adult help that fades as child grows</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOPNIK -->
+  <div class="theorist-block" id="gopnik">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">🔍</div>
+      <div>
+        <h3>Alison Gopnik</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">American Psychologist · Born 1955</div>
+      </div>
+      <span class="theory-tag">Theory-Theory</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Gopnik created "Theory-Theory" — the idea that children are like little scientists who constantly create theories to explain the world around them.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Theory-Theory</span>
+        <div class="trick-image-wrap">
+          <img src="images/gopnik_trick_1.png" alt="Child detective with magnifying glass making theories">
+        </div>
+        <div class="trick-title">The Tiny Detective</div>
+        <div class="trick-body">
+          Children are like detectives — they see something, make a theory about it, test it, and update it. "The cloud is alive!" → "Wait, clouds don't talk..." → new theory!
+          <br><br>
+          This is called <strong>Theory-Theory</strong> because children make a "theory about theories."
+          <span class="say-it">"THEORY-THEORY = I have a theory about my theory! Kids are mini scientists!"</span>
+          <span class="remember-it">🔑 KEY: Children constantly create and revise theories to explain everything they see</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Who is Gopnik?</span>
+        <div class="trick-image-wrap">
+          <img src="images/gopnik_trick_2.png" alt="Alison Gopnik with baby and curious eyes">
+        </div>
+        <div class="trick-title">The Baby Whisperer</div>
+        <div class="trick-body">
+          Gopnik spent her career studying how babies and toddlers think. She discovered that even very young children are building mental models of the world — they're not blank slates!
+          <br><br>
+          <strong>Remember her name:</strong> "GOP-NICK" — she NICKED (discovered) the idea that children are natural scientists!
+          <span class="say-it">"Gopnik = 'Got it!' — Kids GOT the ability to theorize from day one!"</span>
+          <span class="remember-it">🔑 KEY: Gopnik = FOUNDER of Theory-Theory · Children = natural scientists</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- end ch5 -->
+
+
+<!-- ══════════════════════════════════════════════════
+     CHAPTER 6 — EARLY CHILDHOOD: PSYCHOSOCIAL
+══════════════════════════════════════════════════ -->
+<div class="ch6">
+  <div class="section-header" id="ch6-anchor">
+    <span class="ch-badge">CH. 6</span>
+    <div>
+      <h2>Early Childhood: Psychosocial Development</h2>
+      <p>Ages 2–6 · Emotions, parenting, gender identity</p>
+    </div>
+  </div>
+
+  <!-- ERIKSON CH6 -->
+  <div class="theorist-block" id="erikson-ch6">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">🌱</div>
+      <div>
+        <h3>Erik Erikson</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">German-American Psychologist · 1902–1994</div>
+      </div>
+      <span class="theory-tag">Initiative vs. Guilt (Ages 2–6)</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Erikson's Stage 3 for ages 2–6 is "Initiative vs. Guilt." Children either feel CONFIDENT trying new things (initiative) OR feel BAD about their efforts (guilt).</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Initiative vs. Guilt</span>
+        <div class="trick-image-wrap">
+          <img src="images/erikson_trick_1.png" alt="Two children - one with cape (initiative) one sad (guilt)">
+        </div>
+        <div class="trick-title">The Superhero vs. The Sad Kid</div>
+        <div class="trick-body">
+          <strong>Initiative</strong> = "I can do it! Watch me!" — child tries new things with confidence.<br>
+          <strong>Guilt</strong> = "I messed up... I'm bad." — child feels ashamed of their efforts.
+          <br><br>
+          Good parenting → child develops INITIATIVE. Harsh criticism → child develops GUILT.
+          <span class="say-it">"INI-TIATIVE = 'I INITIATED it!' — I started something new and I'm proud!"</span>
+          <span class="remember-it">🔑 KEY: Ages 2–6 · Goal = develop INITIATIVE · Failure = GUILT</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Who is Erikson?</span>
+        <div class="trick-image-wrap">
+          <img src="images/erikson_trick_2.png" alt="School age children - industry vs inferiority">
+        </div>
+        <div class="trick-title">The 8-Stage Life Map</div>
+        <div class="trick-body">
+          Erikson created a map of 8 stages of life — each stage has a challenge (a "crisis") to resolve. If you succeed, you grow. If you fail, you struggle.
+          <br><br>
+          <strong>Remember Erikson's 2 stages in this course:</strong><br>
+          • Ages 2–6: <strong>Initiative vs. Guilt</strong><br>
+          • Ages 6–12: <strong>Industry vs. Inferiority</strong>
+          <span class="say-it">"ERIKSON = 'Eric's SON grew through 8 stages!' — life is a series of challenges!"</span>
+          <span class="remember-it">🔑 KEY: Erikson = 8 stages · Each stage = a challenge to overcome</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FREUD CH6 -->
+  <div class="theorist-block" id="freud-ch6">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">🛋️</div>
+      <div>
+        <h3>Sigmund Freud</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Austrian Neurologist · 1856–1939</div>
+      </div>
+      <span class="theory-tag">Phallic Stage · Oedipus &amp; Electra Complex (Ages 3–6)</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Freud's Phallic Stage (ages 3–6) — children develop unconscious attraction to the opposite-sex parent. Boys = Oedipus Complex. Girls = Electra Complex.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Oedipus &amp; Electra Complex</span>
+        <div class="trick-image-wrap">
+          <img src="images/freud_trick_1.png" alt="Freud with chalkboard showing Oedipus and Electra">
+        </div>
+        <div class="trick-title">The "Opposite Parent" Attraction</div>
+        <div class="trick-body">
+          <strong>Oedipus Complex</strong> (boys, ages 3–6): Boy unconsciously wants to replace his FATHER to be with his MOTHER.<br>
+          <strong>Electra Complex</strong> (girls, ages 3–6): Girl unconsciously envies her FATHER and feels rivalry with MOTHER.
+          <span class="say-it">"OEDIPUS = 'Oh, I DIPPED US into drama!' — boy is drawn to mom, drama with dad!"</span>
+          <span class="remember-it">🔑 KEY: Oedipus = BOY + MOM · Electra = GIRL + DAD · Both = unconscious, ages 3–6</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Who is Freud?</span>
+        <div class="trick-image-wrap">
+          <img src="images/freud_trick_2.png" alt="Freud with sleeping emotions and padlock">
+        </div>
+        <div class="trick-title">The Sleeping Emotions Doctor</div>
+        <div class="trick-body">
+          Freud believed our behavior is driven by UNCONSCIOUS drives — things we don't even know are affecting us. He's famous for the couch (psychoanalysis).
+          <br><br>
+          <strong>Remember his stages:</strong><br>
+          • Ages 3–6: Phallic Stage (drama with parents)<br>
+          • Ages 6–12: Latency Stage (emotions go to SLEEP)
+          <span class="say-it">"FREUD = 'FREUD-ened of his own unconscious!' — he found hidden drives in everyone!"</span>
+          <span class="remember-it">🔑 KEY: Freud = unconscious drives · Phallic (3–6) · Latency (6–12)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BAUMRIND -->
+  <div class="theorist-block" id="baumrind">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">👨‍👩‍👧</div>
+      <div>
+        <h3>Diana Baumrind</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">American Psychologist · 1927–2018</div>
+      </div>
+      <span class="theory-tag">4 Aspects of Parenting · 5 Parenting Styles</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Baumrind identified 4 aspects of parenting (Warmth, Discipline, Communication, Maturity Expectations) and 5 parenting styles. AUTHORITATIVE = best outcome for children.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — 5 Parenting Styles</span>
+        <div class="trick-image-wrap">
+          <img src="images/baumrind_trick_1.png" alt="4 parent-child pairs showing different parenting styles">
+        </div>
+        <div class="trick-title">The 4 Parent Personalities</div>
+        <div class="trick-body">
+          <strong>AuthoriTATIVE</strong> = warm + firm rules = BEST ✅<br>
+          <strong>AuthoriTARIAN</strong> = strict + cold = "My way or highway" ❌<br>
+          <strong>Permissive</strong> = warm + no rules = "Whatever you want!" ⚠️<br>
+          <strong>Uninvolved</strong> = cold + no rules = neglectful ❌❌
+          <span class="say-it">"AuthoriTATIVE = like a DEMOCRAT (warm + rules). AuthoriTARIAN = like a TYRANT (cold + harsh)!"</span>
+          <span class="remember-it">🔑 KEY: TATIVE = best · TARIAN = worst · Permissive = too easy · Uninvolved = neglect</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — 4 Aspects of Parenting</span>
+        <div class="trick-image-wrap">
+          <img src="images/baumrind_trick_2.png" alt="Baumrind with balance scale showing warmth and discipline">
+        </div>
+        <div class="trick-title">The Balance Scale</div>
+        <div class="trick-body">
+          Baumrind said ALL parenting can be measured on 4 dimensions:
+          <br><br>
+          ❤️ <strong>Warmth</strong> — How loving and supportive?<br>
+          📏 <strong>Discipline</strong> — How are rules enforced?<br>
+          💬 <strong>Communication</strong> — How much do they talk?<br>
+          🎓 <strong>Maturity Expectations</strong> — What do they expect?
+          <span class="say-it">"BAUM-RIND = 'BOOM! REMIND me of the 4 things!' — W-D-C-M"</span>
+          <span class="remember-it">🔑 KEY: W-D-C-M = Warmth · Discipline · Communication · Maturity Expectations</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- end ch6 -->
+
+
+<!-- ══════════════════════════════════════════════════
+     CHAPTER 7 — MIDDLE CHILDHOOD: BODY & MIND
+══════════════════════════════════════════════════ -->
+<div class="ch7">
+  <div class="section-header" id="ch7-anchor">
+    <span class="ch-badge">CH. 7</span>
+    <div>
+      <h2>Middle Childhood: Body &amp; Mind</h2>
+      <p>Ages 6–12 · Concrete thinking, memory, intelligence</p>
+    </div>
+  </div>
+
+  <!-- PIAGET CH7 -->
+  <div class="theorist-block" id="piaget-ch7">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">🔬</div>
+      <div>
+        <h3>Jean Piaget — Concrete Operations</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Chapter 7 Application · Ages 6–12</div>
+      </div>
+      <span class="theory-tag">Concrete Operational Stage</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Ages 6–12 = Piaget's Stage 3 "Concrete Operations." Children can NOW think logically — but ONLY about real, concrete things they can see and touch. No abstract thinking yet!</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Concrete Operations</span>
+        <div class="trick-image-wrap">
+          <img src="images/piaget_concrete_trick.png" alt="Child sorting objects, arranging sticks, and doing transitive inference">
+        </div>
+        <div class="trick-title">The Hard Hat Thinker</div>
+        <div class="trick-body">
+          "Concrete" = real, physical things. Kids ages 6–12 can now think logically — but ONLY if they can see/touch it. They can't yet think abstractly.
+          <br><br>
+          <strong>3 New Skills:</strong><br>
+          🔵 <strong>Classification</strong> — Sort into groups (flowers vs. trees)<br>
+          🔵 <strong>Seriation</strong> — Put in order (shortest to tallest)<br>
+          🔵 <strong>Transitive Inference</strong> — If A &gt; B and B &gt; C, then A &gt; C
+          <span class="say-it">"CONCRETE = 'I need CONCRETE proof!' — show me the real thing and I can think about it!"</span>
+          <span class="remember-it">🔑 KEY: Ages 6–12 · Can think logically about REAL things · 3 skills: Classify, Seriate, Infer</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Piaget vs. Vygotsky Revisited</span>
+        <div class="trick-image-wrap">
+          <img src="images/piaget_trick_1.png" alt="Child learning alone vs with teacher">
+        </div>
+        <div class="trick-title">The Lone Learner vs. The Team Learner</div>
+        <div class="trick-body">
+          This comparison is KEY — it comes up in BOTH Ch5 and Ch7!
+          <br><br>
+          <strong>Piaget</strong> = Child learns through their own EXPERIENCE (doing it themselves)<br>
+          <strong>Vygotsky</strong> = Child learns through INSTRUCTION with others (guided by adults/peers)
+          <span class="say-it">"PIE-AH-JAY made his own PIE (alone). VY-GOT-SKY's friend's GOT his back (with others)!"</span>
+          <span class="remember-it">🔑 KEY: Piaget = EXPERIENCE · Vygotsky = INSTRUCTION — this is a common exam question!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VYGOTSKY CH7 -->
+  <div class="theorist-block" id="vygotsky-ch7">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">💬</div>
+      <div>
+        <h3>Vygotsky — Private Speech</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Chapter 7 Application · Ages 6–12</div>
+      </div>
+      <span class="theory-tag">Private Speech &amp; Social Mediation</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Vygotsky said children talk to THEMSELVES (private speech) to help them think through problems. This is totally normal and actually a sign of good cognitive development!</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Private Speech</span>
+        <div class="trick-image-wrap">
+          <img src="images/vygotsky_private_speech_trick.png" alt="Child talking to themselves while doing homework">
+        </div>
+        <div class="trick-title">The Self-Talker</div>
+        <div class="trick-body">
+          Private speech = talking to yourself out loud while solving a problem. "First I do this... then I check... okay now..."
+          <br><br>
+          Vygotsky said this is how children SELF-CORRECT and guide their own thinking. It's not weird — it's smart!
+          <span class="say-it">"PRIVATE SPEECH = 'I'm having a PRIVATE conversation with myself!' — it helps me think!"</span>
+          <span class="remember-it">🔑 KEY: Private speech = talking to yourself = self-correction = GOOD sign of development</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Social Mediation</span>
+        <div class="trick-image-wrap">
+          <img src="images/vygotsky_trick_2.png" alt="Scaffolding construction with adult support">
+        </div>
+        <div class="trick-title">The Correction Team</div>
+        <div class="trick-body">
+          <strong>Private speech</strong> = YOU correct yourself (internal)<br>
+          <strong>Social mediation</strong> = OTHERS help correct you (external)
+          <br><br>
+          Both are Vygotsky's ways that children learn to regulate their thinking and behavior. The goal is eventually to internalize the corrections so you don't need outside help.
+          <span class="say-it">"MEDIATION = 'Someone MEDIATED the argument in my head!' — others help me think better!"</span>
+          <span class="remember-it">🔑 KEY: Private speech = self-correct · Social mediation = others correct you</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFORMATION PROCESSING THEORY -->
+  <div class="theorist-block" id="info-processing">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">💻</div>
+      <div>
+        <h3>Information Processing Theory</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Multiple Researchers · 1950s–present</div>
+      </div>
+      <span class="theory-tag">Memory Types &amp; Automatization</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Information Processing Theory compares the brain to a COMPUTER. Information flows through 3 memory stores: Sensory → Working (short-term) → Long-term. Automatization = when skills become automatic through practice.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — The 3 Memory Stores</span>
+        <div class="trick-image-wrap">
+          <img src="images/info_processing_trick_1.png" alt="Computer brain with sensory, working, and long-term memory">
+        </div>
+        <div class="trick-title">Your Brain is a Computer</div>
+        <div class="trick-body">
+          <strong>Sensory Memory</strong> = the INBOX — takes in everything you see/hear (very brief)<br>
+          <strong>Working Memory</strong> = the DESKTOP — what you're actively thinking about right now (limited)<br>
+          <strong>Long-Term Memory</strong> = the HARD DRIVE — stores things permanently (unlimited!)
+          <span class="say-it">"SENSORY → WORKING → LONG-TERM = 'See it, Work with it, Store it forever!'"</span>
+          <span class="remember-it">🔑 KEY: 3 stores: Sensory (brief) → Working/Short-term (limited) → Long-term (unlimited)</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Automatization</span>
+        <div class="trick-image-wrap">
+          <img src="images/info_processing_trick_2.png" alt="Child struggling then riding bike automatically">
+        </div>
+        <div class="trick-title">The Bike Rider Transformation</div>
+        <div class="trick-body">
+          Automatization = when a skill becomes so practiced it happens <strong>automatically</strong> — without thinking.
+          <br><br>
+          <strong>Examples:</strong> Reading · Multiplication tables · Writing your name · Tying shoes
+          <br><br>
+          Once automatic → uses LESS brain power → frees up working memory for harder tasks!
+          <span class="say-it">"AUTO-MATIZATION = 'It happens on AUTO-PILOT!' — I don't even have to think about it!"</span>
+          <span class="remember-it">🔑 KEY: Automatization = practice → automatic → frees up brain for harder things</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLYNN EFFECT -->
+  <div class="theorist-block" id="flynn">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">📈</div>
+      <div>
+        <h3>James Flynn — The Flynn Effect</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">New Zealand Philosopher · 1934–2020</div>
+      </div>
+      <span class="theory-tag">IQ Rising Over Generations</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Flynn discovered that IQ scores have been RISING every generation for the past 100 years. Why? Better health, better schools, and smaller families = better-educated children.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — The Flynn Effect</span>
+        <div class="trick-image-wrap">
+          <img src="images/flynn_effect_trick_1.png" alt="Bar graph showing IQ rising over 100 years with rocket">
+        </div>
+        <div class="trick-title">The Rising Rocket</div>
+        <div class="trick-body">
+          The Flynn Effect = IQ scores go UP every generation — like a rocket launching higher and higher.
+          <br><br>
+          <strong>3 Reasons WHY:</strong><br>
+          🍎 Better health<br>
+          🏫 Better schools<br>
+          👨‍👩‍👧 Smaller families (more attention per child)
+          <span class="say-it">"FLYNN EFFECT = 'FLYING UP!' — IQ scores fly up every generation!"</span>
+          <span class="remember-it">🔑 KEY: IQ rising every generation for 100 years · Reasons: health + schools + smaller families</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Who is Flynn?</span>
+        <div class="trick-image-wrap">
+          <img src="images/flynn_effect_trick_2.png" alt="Three generations with rising IQ scores">
+        </div>
+        <div class="trick-title">The 3-Generation IQ Jump</div>
+        <div class="trick-body">
+          Flynn noticed that when he compared IQ tests across generations, each generation scored HIGHER than the last. Grandpa → Dad → You = each smarter on the test!
+          <br><br>
+          <strong>Important:</strong> This doesn't mean people are smarter — it means they're better at taking IQ-style tests due to education and environment.
+          <span class="say-it">"FLYNN = 'FLYIN' higher every generation!' — each generation scores higher!"</span>
+          <span class="remember-it">🔑 KEY: Flynn = discovered IQ rising trend · NOT because people are smarter, but better educated</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- end ch7 -->
+
+
+<!-- ══════════════════════════════════════════════════
+     CHAPTER 8 — MIDDLE CHILDHOOD: PSYCHOSOCIAL
+══════════════════════════════════════════════════ -->
+<div class="ch8">
+  <div class="section-header" id="ch8-anchor">
+    <span class="ch-badge">CH. 8</span>
+    <div>
+      <h2>Middle Childhood: Psychosocial Development</h2>
+      <p>Ages 6–12 · Self-concept, peers, family, morality</p>
+    </div>
+  </div>
+
+  <!-- FREUD CH8 -->
+  <div class="theorist-block" id="freud-ch8">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">😴</div>
+      <div>
+        <h3>Freud — Latency Stage</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Chapter 8 Application · Ages 6–12</div>
+      </div>
+      <span class="theory-tag">Latency Stage (Ages 6–12)</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Freud's Latency Stage (ages 6–12) — emotional and sexual drives go DORMANT (like sleeping). Energy is redirected to learning, friendships, and skills. This is why school-age kids focus on academics and same-sex friendships.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Latency Stage</span>
+        <div class="trick-image-wrap">
+          <img src="images/freud_trick_2.png" alt="Child with padlock on heart doing homework">
+        </div>
+        <div class="trick-title">The Sleeping Emotions</div>
+        <div class="trick-body">
+          LATENCY = emotions go LATENT (hidden/sleeping). The drama of ages 3–6 calms down. Now the child can focus on school and friends.
+          <br><br>
+          <strong>What happens during latency:</strong><br>
+          ✅ Emotional drives = quieter<br>
+          ✅ Sexual drives = dormant<br>
+          ✅ Energy used for: learning + cultural values + same-sex friendships
+          <span class="say-it">"LATENCY = 'LATE-N-SEE' — the emotions are LATE to show up, they're sleeping!"</span>
+          <span class="remember-it">🔑 KEY: Ages 6–12 · Emotions dormant · Energy → learning + skills + same-sex friends</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Freud's Two Stages Compared</span>
+        <div class="trick-image-wrap">
+          <img src="images/freud_trick_1.png" alt="Freud comparing phallic and latency stages">
+        </div>
+        <div class="trick-title">The Before &amp; After</div>
+        <div class="trick-body">
+          <strong>Phallic Stage (ages 3–6):</strong><br>
+          🔥 High drama · Oedipus/Electra complex · Attraction to opposite-sex parent
+          <br><br>
+          <strong>Latency Stage (ages 6–12):</strong><br>
+          😴 Calm · Emotions sleeping · Focus on learning and same-sex peers
+          <span class="say-it">"PHALLIC = FIRE 🔥 · LATENCY = ICE 🧊 — drama cools down at age 6!"</span>
+          <span class="remember-it">🔑 KEY: Phallic (3–6) = drama · Latency (6–12) = calm · Big shift at age 6!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ERIKSON CH8 -->
+  <div class="theorist-block" id="erikson-ch8">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">⚙️</div>
+      <div>
+        <h3>Erikson — Industry vs. Inferiority</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Chapter 8 Application · Ages 6–12</div>
+      </div>
+      <span class="theory-tag">Industry vs. Inferiority (Ages 6–12)</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Erikson's Stage 4 for ages 6–12 is "Industry vs. Inferiority." Children either feel COMPETENT and productive (industry) OR feel inadequate and inferior compared to peers.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Industry vs. Inferiority</span>
+        <div class="trick-image-wrap">
+          <img src="images/erikson_trick_2.png" alt="Two school children - one working hard, one feeling inferior">
+        </div>
+        <div class="trick-title">The Worker vs. The Quitter</div>
+        <div class="trick-body">
+          <strong>Industry</strong> = "I'm good at this! I can do it!" — child works hard, masters skills, feels competent.<br>
+          <strong>Inferiority</strong> = "I'm not as good as them..." — child compares themselves to peers and feels inadequate.
+          <br><br>
+          School is the main arena where this plays out — grades, sports, friendships.
+          <span class="say-it">"INDUSTRY = 'I'm INDUSTRIOUS!' — I work hard like a factory worker and I'm proud!"</span>
+          <span class="remember-it">🔑 KEY: Ages 6–12 · Goal = INDUSTRY (competence) · Failure = INFERIORITY (inadequacy)</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Erikson's Two Stages Side by Side</span>
+        <div class="trick-image-wrap">
+          <img src="images/erikson_trick_1.png" alt="Initiative superhero child vs industry working child">
+        </div>
+        <div class="trick-title">The Two Erikson Stages You Need</div>
+        <div class="trick-body">
+          <strong>Stage 3 — Initiative vs. Guilt (Ages 2–6):</strong><br>
+          "Can I try new things?" → Yes = Initiative · No = Guilt
+          <br><br>
+          <strong>Stage 4 — Industry vs. Inferiority (Ages 6–12):</strong><br>
+          "Am I good at things?" → Yes = Industry · No = Inferiority
+          <span class="say-it">"INITIATIVE = 'I INITIATED a project!' (ages 2–6) · INDUSTRY = 'I INDUSTRIOUSLY finished it!' (ages 6–12)"</span>
+          <span class="remember-it">🔑 KEY: Both stages = about COMPETENCE · Ch6 = trying new things · Ch8 = being good at things</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOCIAL-COGNITIVE THEORY -->
+  <div class="theorist-block" id="social-cognitive">
+    <div class="theorist-name-bar">
+      <div class="theorist-icon">🪞</div>
+      <div>
+        <h3>Social-Cognitive Theory</h3>
+        <div style="font-size:0.82rem;color:#888;font-weight:600;">Albert Bandura · 1925–2021</div>
+      </div>
+      <span class="theory-tag">Maturation + Experience = Self-Understanding</span>
+    </div>
+    <div class="quick-fact">⚡ QUICK FACT: Social-Cognitive Theory (Bandura) says children develop self-understanding through MATURATION (growing up biologically) + EXPERIENCE (what happens to them). Children also learn by WATCHING others — called observational learning.</div>
+    <div class="tricks-row">
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #1 — Maturation + Experience</span>
+        <div class="trick-image-wrap">
+          <img src="images/social_cognitive_trick_1.png" alt="Child with two arrows - maturation and experience combining">
+        </div>
+        <div class="trick-title">The Two-Ingredient Recipe</div>
+        <div class="trick-body">
+          Social-Cognitive Theory = <strong>MATURATION</strong> (biological growing up) + <strong>EXPERIENCE</strong> (what you go through) = self-understanding and competence.
+          <br><br>
+          You can't have one without the other! A child who grows up but has no experiences, or has experiences but hasn't matured, won't develop fully.
+          <span class="say-it">"SOCIAL-COGNITIVE = 'I'm SOCIAL (experience) and I THINK (cognitive/maturation)!' — both needed!"</span>
+          <span class="remember-it">🔑 KEY: Maturation + Experience = self-understanding + competence + effectiveness</span>
+        </div>
+      </div>
+      <div class="trick-card">
+        <span class="trick-number">🧠 Trick #2 — Bandura &amp; Observational Learning</span>
+        <div class="trick-image-wrap">
+          <img src="images/social_cognitive_trick_2.png" alt="Bandura with Bobo doll - child watching and copying">
+        </div>
+        <div class="trick-title">The Bobo Doll Experiment</div>
+        <div class="trick-body">
+          Bandura's famous experiment: A child watched an adult punch a Bobo doll. Then the child was left alone with the doll — and copied the behavior!
+          <br><br>
+          This proved: <strong>Children learn by WATCHING others</strong> (observational learning / modeling).
+          <span class="say-it">"BAN-DURA = 'BAN the DURA-ble bad behavior!' — kids copy what they see, so model good behavior!"</span>
+          <span class="remember-it">🔑 KEY: Bandura = observational learning · Children copy what they SEE · Bobo doll = famous proof</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- end ch8 -->
+
+
+<!-- ══════════════════════════════════════════════════
+     MASTER CHEAT SHEET
+══════════════════════════════════════════════════ -->
+<div class="cheat-sheet">
+  <div class="cheat-header">⭐ MASTER CHEAT SHEET — All Theorists at a Glance</div>
+  <table class="cheat-table">
+    <thead>
+      <tr>
+        <th>Theorist</th>
+        <th>Chapter</th>
+        <th>Theory / Stage</th>
+        <th>Key Idea (One Sentence)</th>
+        <th>Memory Hook</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-red"></span>Piaget</td>
+        <td>Ch 5</td>
+        <td>Preoperational Stage (2–6)</td>
+        <td>Children think magically; can't use logic; fail conservation</td>
+        <td>"PRE = BEFORE logic"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-red"></span>Vygotsky</td>
+        <td>Ch 5</td>
+        <td>ZPD &amp; Scaffolding</td>
+        <td>Children learn WITH help from others; ZPD = "almost there" zone</td>
+        <td>"Vygotsky's GOT my back"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-red"></span>Gopnik</td>
+        <td>Ch 5</td>
+        <td>Theory-Theory</td>
+        <td>Children are natural scientists who create theories to explain everything</td>
+        <td>"Kids GOT theories!"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-purple"></span>Erikson</td>
+        <td>Ch 6</td>
+        <td>Initiative vs. Guilt (2–6)</td>
+        <td>Children either try new things confidently OR feel guilty about efforts</td>
+        <td>"I INITIATED it! (or felt guilty)"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-purple"></span>Freud</td>
+        <td>Ch 6</td>
+        <td>Phallic Stage (3–6)</td>
+        <td>Boys: Oedipus complex (→ mom). Girls: Electra complex (→ dad)</td>
+        <td>"Oedipus = Oh I DIPPED into drama!"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-purple"></span>Baumrind</td>
+        <td>Ch 6</td>
+        <td>Parenting Styles</td>
+        <td>AuthoriTATIVE = best; 4 aspects: Warmth, Discipline, Communication, Maturity</td>
+        <td>"TATIVE = great · TARIAN = tyrant"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-blue"></span>Piaget</td>
+        <td>Ch 7</td>
+        <td>Concrete Operations (6–12)</td>
+        <td>Children can think logically about real/concrete things; 3 skills: classify, seriate, infer</td>
+        <td>"I need CONCRETE proof!"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-blue"></span>Vygotsky</td>
+        <td>Ch 7</td>
+        <td>Private Speech</td>
+        <td>Talking to yourself = self-correction = sign of good development</td>
+        <td>"Private conversation with myself!"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-blue"></span>Info Processing</td>
+        <td>Ch 7</td>
+        <td>Memory &amp; Automatization</td>
+        <td>Brain = computer; 3 memory stores; practice → automatic</td>
+        <td>"See it → Work it → Store it forever"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-blue"></span>Flynn</td>
+        <td>Ch 7</td>
+        <td>Flynn Effect</td>
+        <td>IQ scores rise every generation due to better health, schools, smaller families</td>
+        <td>"FLYING UP every generation!"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-green"></span>Freud</td>
+        <td>Ch 8</td>
+        <td>Latency Stage (6–12)</td>
+        <td>Emotional/sexual drives go dormant; energy used for learning and skills</td>
+        <td>"LATE-N-SEE — emotions are sleeping!"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-green"></span>Erikson</td>
+        <td>Ch 8</td>
+        <td>Industry vs. Inferiority (6–12)</td>
+        <td>Children feel competent (industry) OR inadequate (inferiority) compared to peers</td>
+        <td>"INDUSTRIOUS worker vs. feeling inferior"</td>
+      </tr>
+      <tr>
+        <td class="theorist-cell"><span class="ch-dot dot-green"></span>Bandura</td>
+        <td>Ch 8</td>
+        <td>Social-Cognitive Theory</td>
+        <td>Maturation + Experience = self-understanding; children learn by watching others</td>
+        <td>"BAN bad behavior — kids copy what they see!"</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="page-footer">
+  Lifespan Development · Chapters 5–8 · Memory Tricks Supplement · Print and bring to exam!
+</div>
+
+</body>
+</html>

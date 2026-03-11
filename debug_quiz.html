@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Debug Quiz</title></head>
+<body>
+<div id="qa">Loading...</div>
+<script>
+var DATA = [{"q": "A 3-year-old has a harder time catching a ball, whereas a 9-year-old has an easier time catching a ball. One contributing factor for why the 9-year-old has an easier time catching the ball in contrast to the 3-year-old is:", "options": ["decreased reaction time.", "increased stimulus response.", "decreased stimulus response."], "correct": "decreased reaction time.", "student_errors": ["increased reaction time."], "tricky": true}, {"q": "A child can have autistic symptoms for many reasons. This reflects the developmental principle of:", "options": ["comorbidity.", "equifinality.", "psychopathology."], "correct": "equifinality.", "student_errors": ["multifinality."], "tricky": true}, {"q": "A child having an imaginary friend is an example of:", "options": ["intrinsic motivation.", "protective optimism.", "self-control."], "correct": "intrinsic motivation.", "student_errors": ["extrinsic motivation."], "tricky": true}];
+console.log("Data loaded:", DATA.length);
+document.getElementById("qa").innerHTML = "<p>Q: " + DATA[0].q + "</p>";
+</script>
+</body></html>
