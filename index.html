@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lifespan Exam 2 — Study Hub</title>
+<title>Lifespan Exam 2 — Lulu's Study Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -156,6 +156,68 @@ body {
   line-height: 1.2;
 }
 .home-hero h1 span { color: #f9e400; }
+
+/* ── LULU'S SPARKLE ANIMATION ──────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes sparkle-float {
+  0%, 100% { transform: translateY(0) scale(1); text-shadow: 0 0 8px #ff69b4, 0 0 20px #ff69b4, 0 0 40px #ff1493; }
+  25%       { transform: translateY(-3px) scale(1.04); text-shadow: 0 0 12px #ff69b4, 0 0 30px #ff1493, 0 0 60px #ff69b4, 0 0 80px #ffb6c1; }
+  50%       { transform: translateY(-5px) scale(1.06); text-shadow: 0 0 16px #ff1493, 0 0 40px #ff69b4, 0 0 80px #ffb6c1, 0 0 100px #ff1493; }
+  75%       { transform: translateY(-2px) scale(1.03); text-shadow: 0 0 10px #ff69b4, 0 0 25px #ff1493, 0 0 50px #ff69b4; }
+}
+@keyframes sparkle-pop {
+  0%, 100% { opacity: 1; transform: scale(1) rotate(0deg); }
+  20%       { opacity: 1; transform: scale(1.3) rotate(15deg); }
+  40%       { opacity: 0.7; transform: scale(0.9) rotate(-10deg); }
+  60%       { opacity: 1; transform: scale(1.2) rotate(8deg); }
+  80%       { opacity: 0.9; transform: scale(1.1) rotate(-5deg); }
+}
+.lulus-text {
+  display: inline-block;
+  background: linear-gradient(90deg, #ff69b4 0%, #ff1493 20%, #ffb6c1 40%, #ff69b4 60%, #ff1493 80%, #ffb6c1 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 2.5s linear infinite, sparkle-float 3s ease-in-out infinite;
+  font-style: italic;
+  font-weight: 900;
+  cursor: default;
+}
+.lulus-text::before {
+  content: '✨';
+  -webkit-text-fill-color: initial;
+  font-style: normal;
+  animation: sparkle-pop 2s ease-in-out infinite;
+  display: inline-block;
+  margin-right: 2px;
+  font-size: 0.7em;
+  vertical-align: middle;
+}
+.lulus-text::after {
+  content: '✨';
+  -webkit-text-fill-color: initial;
+  font-style: normal;
+  animation: sparkle-pop 2s ease-in-out infinite 0.5s;
+  display: inline-block;
+  margin-left: 2px;
+  font-size: 0.7em;
+  vertical-align: middle;
+}
+.lulus-logo {
+  display: inline-block;
+  background: linear-gradient(90deg, #ff69b4, #ff1493, #ffb6c1, #ff69b4);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 2s linear infinite;
+  font-style: italic;
+  font-weight: 900;
+}
 .home-hero p { font-size: 1.1em; opacity: 0.85; max-width: 600px; margin: 0 auto 28px; }
 .hero-badges {
   display: flex;
@@ -572,7 +634,7 @@ body {
 
 <!-- TOPBAR -->
 <div class="site-topbar">
-  <div class="site-logo">🎓 Lifespan Exam 2 Study Hub</div>
+  <div class="site-logo">🎓 Lifespan Exam 2 <span class="lulus-logo">Lulu's</span> Study Hub</div>
   <div class="topnav">
     <button class="tnav-btn active" id="tnav-home" onclick="showPage('home')">🏠 Home</button>
     <button class="tnav-btn" id="tnav-sg" onclick="showPage('sg')">📚 Study Guide</button>
@@ -616,7 +678,7 @@ body {
   <!-- HOME PAGE -->
   <div class="page active" id="page-home">
     <div class="home-hero">
-      <h1>Lifespan Exam 2<br><span>Study Hub</span></h1>
+      <h1>Lifespan Exam 2<br><span class="lulus-text">Lulu's</span> <span>Study Hub</span></h1>
       <p>Everything you need for Chapters 5–8 in one place.</p>
       <div class="hero-badges">
         <span class="hero-badge">📚 Chapters 5–8</span>
