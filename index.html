@@ -3,2071 +3,970 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lifespan Development — Chapters 5–8 Study Guide</title>
+<title>Lifespan Exam 2 — Study Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  /* ===== DYSLEXIA-FRIENDLY FONTS & BASE ===== */
-  @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap');
-
-  :root {
-    --ch5-color: #e74c3c;
-    --ch5-light: #fdecea;
-    --ch5-mid: #f1948a;
-    --ch6-color: #8e44ad;
-    --ch6-light: #f5eef8;
-    --ch6-mid: #c39bd3;
-    --ch7-color: #1a6eb5;
-    --ch7-light: #eaf3fb;
-    --ch7-mid: #7fb3d3;
-    --ch8-color: #27ae60;
-    --ch8-light: #eafaf1;
-    --ch8-mid: #82e0aa;
-    --yellow: #f9e400;
-    --orange: #f39c12;
-    --dark: #2c3e50;
-    --gray: #7f8c8d;
-    --white: #ffffff;
-    --box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    font-family: 'Open Sans', 'Arial', sans-serif;
-    font-size: 15px;
-    line-height: 1.8;
-    color: var(--dark);
-    background: #f5f6fa;
-    letter-spacing: 0.02em;
-  }
-
-  /* ===== PRINT STYLES ===== */
-  @media print {
-    body { background: white; font-size: 11pt; }
-    .no-print { display: none; }
-    .chapter-section { page-break-before: always; }
-    .chapter-section:first-of-type { page-break-before: avoid; }
-    .card { break-inside: avoid; }
-    .toc-box { page-break-after: always; }
-  }
-
-  /* ===== HEADER ===== */
-  .main-header {
-    background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
-    color: white;
-    padding: 30px 40px;
-    text-align: center;
-    border-bottom: 6px solid var(--yellow);
-  }
-
-  .main-header h1 {
-    font-family: 'Nunito', sans-serif;
-    font-size: 2.4em;
-    font-weight: 900;
-    letter-spacing: -0.5px;
-    margin-bottom: 8px;
-  }
-
-  .main-header .subtitle {
-    font-size: 1.1em;
-    opacity: 0.9;
-    font-weight: 600;
-  }
-
-  .tip-banner {
-    background: var(--yellow);
-    color: var(--dark);
-    padding: 12px 30px;
-    text-align: center;
-    font-weight: 700;
-    font-size: 1em;
-    border-bottom: 3px solid var(--orange);
-  }
-
-  /* ===== TABLE OF CONTENTS ===== */
-  .toc-box {
-    background: white;
-    margin: 30px auto;
-    max-width: 900px;
-    border-radius: 16px;
-    padding: 28px 36px;
-    box-shadow: var(--box-shadow);
-    border-top: 6px solid var(--dark);
-  }
-
-  .toc-box h2 {
-    font-family: 'Nunito', sans-serif;
-    font-size: 1.5em;
-    font-weight: 900;
-    margin-bottom: 16px;
-    color: var(--dark);
-  }
-
-  .toc-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-  }
-
-  .toc-item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 16px;
-    border-radius: 10px;
-    font-weight: 700;
-    font-size: 0.95em;
-    text-decoration: none;
-    color: white;
-    transition: opacity 0.2s;
-  }
-
-  .toc-item:hover { opacity: 0.85; }
-  .toc-item.ch5 { background: var(--ch5-color); }
-  .toc-item.ch6 { background: var(--ch6-color); }
-  .toc-item.ch7 { background: var(--ch7-color); }
-  .toc-item.ch8 { background: var(--ch8-color); }
-
-  .toc-num {
-    background: rgba(255,255,255,0.3);
-    border-radius: 50%;
-    width: 28px;
-    height: 28px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.9em;
-    flex-shrink: 0;
-  }
-
-  /* ===== HOW TO USE BOX ===== */
-  .how-to-use {
-    background: white;
-    max-width: 900px;
-    margin: 0 auto 30px;
-    border-radius: 16px;
-    padding: 24px 36px;
-    box-shadow: var(--box-shadow);
-    border-left: 8px solid var(--orange);
-  }
-
-  .how-to-use h3 {
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    font-size: 1.2em;
-    color: var(--orange);
-    margin-bottom: 12px;
-  }
-
-  .how-to-use ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  .how-to-use ul li {
-    padding: 4px 0;
-    padding-left: 28px;
-    position: relative;
-  }
-
-  .how-to-use ul li::before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: var(--orange);
-    font-weight: 900;
-  }
-
-  /* ===== CHAPTER SECTIONS ===== */
-  .chapter-section {
-    max-width: 900px;
-    margin: 0 auto 40px;
-    padding: 0 20px;
-  }
-
-  .chapter-header {
-    border-radius: 16px 16px 0 0;
-    padding: 22px 32px;
-    color: white;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-  }
-
-  .chapter-header.ch5 { background: linear-gradient(135deg, var(--ch5-color), #c0392b); }
-  .chapter-header.ch6 { background: linear-gradient(135deg, var(--ch6-color), #6c3483); }
-  .chapter-header.ch7 { background: linear-gradient(135deg, var(--ch7-color), #154360); }
-  .chapter-header.ch8 { background: linear-gradient(135deg, var(--ch8-color), #1e8449); }
-
-  .chapter-badge {
-    background: rgba(255,255,255,0.25);
-    border-radius: 12px;
-    padding: 6px 16px;
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    font-size: 1.1em;
-    white-space: nowrap;
-  }
-
-  .chapter-title-block h2 {
-    font-family: 'Nunito', sans-serif;
-    font-size: 1.6em;
-    font-weight: 900;
-  }
-
-  .chapter-title-block p {
-    font-size: 0.9em;
-    opacity: 0.9;
-    margin-top: 2px;
-  }
-
-  .chapter-body {
-    background: white;
-    border-radius: 0 0 16px 16px;
-    padding: 28px 32px;
-    box-shadow: var(--box-shadow);
-  }
-
-  /* ===== TOPIC CARDS ===== */
-  .topic-section {
-    margin-bottom: 28px;
-  }
-
-  .topic-label {
-    display: inline-block;
-    font-family: 'Nunito', sans-serif;
-    font-size: 1.15em;
-    font-weight: 900;
-    padding: 6px 18px;
-    border-radius: 20px;
-    color: white;
-    margin-bottom: 14px;
-    letter-spacing: 0.3px;
-  }
-
-  .topic-label.ch5 { background: var(--ch5-color); }
-  .topic-label.ch6 { background: var(--ch6-color); }
-  .topic-label.ch7 { background: var(--ch7-color); }
-  .topic-label.ch8 { background: var(--ch8-color); }
-
-  /* ===== CARDS ===== */
-  .card-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
-    margin-bottom: 16px;
-  }
-
-  .card-grid.single { grid-template-columns: 1fr; }
-  .card-grid.three { grid-template-columns: 1fr 1fr 1fr; }
-
-  .card {
-    border-radius: 12px;
-    padding: 16px 18px;
-    border-left: 5px solid transparent;
-  }
-
-  .card.ch5 { background: var(--ch5-light); border-left-color: var(--ch5-color); }
-  .card.ch6 { background: var(--ch6-light); border-left-color: var(--ch6-color); }
-  .card.ch7 { background: var(--ch7-light); border-left-color: var(--ch7-color); }
-  .card.ch8 { background: var(--ch8-light); border-left-color: var(--ch8-color); }
-  .card.yellow { background: #fffde7; border-left-color: var(--orange); }
-  .card.gray { background: #f8f9fa; border-left-color: #bdc3c7; }
-
-  .card h4 {
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    font-size: 1em;
-    margin-bottom: 8px;
-    color: var(--dark);
-  }
-
-  .card p, .card li {
-    font-size: 0.9em;
-    line-height: 1.7;
-    color: #34495e;
-  }
-
-  .card ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  .card ul li {
-    padding-left: 20px;
-    position: relative;
-    margin-bottom: 3px;
-  }
-
-  .card ul li::before {
-    content: "▶";
-    position: absolute;
-    left: 0;
-    font-size: 0.65em;
-    top: 5px;
-    color: var(--gray);
-  }
-
-  /* ===== HIGHLIGHT BOXES ===== */
-  .highlight-box {
-    border-radius: 12px;
-    padding: 16px 20px;
-    margin: 14px 0;
-    border: 2px solid transparent;
-  }
-
-  .highlight-box.remember {
-    background: #fff9c4;
-    border-color: #f9e400;
-  }
-
-  .highlight-box.important {
-    background: #fce4ec;
-    border-color: #e91e63;
-  }
-
-  .highlight-box.definition {
-    background: #e8f5e9;
-    border-color: #4caf50;
-  }
-
-  .highlight-box.example {
-    background: #e3f2fd;
-    border-color: #2196f3;
-  }
-
-  .highlight-box .hb-label {
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    font-size: 0.85em;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 6px;
-  }
-
-  .highlight-box.remember .hb-label { color: #f57f17; }
-  .highlight-box.important .hb-label { color: #c62828; }
-  .highlight-box.definition .hb-label { color: #2e7d32; }
-  .highlight-box.example .hb-label { color: #1565c0; }
-
-  .highlight-box p, .highlight-box li {
-    font-size: 0.9em;
-    line-height: 1.7;
-  }
-
-  .highlight-box ul {
-    list-style: none;
-    padding: 0;
-    margin-top: 6px;
-  }
-
-  .highlight-box ul li {
-    padding-left: 22px;
-    position: relative;
-    margin-bottom: 4px;
-  }
-
-  .highlight-box ul li::before {
-    content: "★";
-    position: absolute;
-    left: 0;
-    font-size: 0.75em;
-    top: 4px;
-  }
-
-  .highlight-box.remember ul li::before { color: #f57f17; }
-  .highlight-box.important ul li::before { color: #c62828; }
-  .highlight-box.definition ul li::before { color: #2e7d32; }
-  .highlight-box.example ul li::before { color: #1565c0; }
-
-  /* ===== COMPARISON TABLE ===== */
-  .compare-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 14px 0;
-    font-size: 0.88em;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-  }
-
-  .compare-table th {
-    padding: 10px 14px;
-    text-align: left;
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    color: white;
-    font-size: 0.95em;
-  }
-
-  .compare-table td {
-    padding: 9px 14px;
-    border-bottom: 1px solid #ecf0f1;
-    line-height: 1.6;
-    vertical-align: top;
-  }
-
-  .compare-table tr:last-child td { border-bottom: none; }
-  .compare-table tr:nth-child(even) td { background: #f8f9fa; }
-
-  .compare-table.ch5 th { background: var(--ch5-color); }
-  .compare-table.ch6 th { background: var(--ch6-color); }
-  .compare-table.ch7 th { background: var(--ch7-color); }
-  .compare-table.ch8 th { background: var(--ch8-color); }
-
-  /* ===== NUMBERED STEPS ===== */
-  .steps-list {
-    list-style: none;
-    padding: 0;
-    margin: 10px 0;
-  }
-
-  .steps-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    margin-bottom: 10px;
-    font-size: 0.9em;
-    line-height: 1.65;
-  }
-
-  .step-num {
-    flex-shrink: 0;
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    font-size: 0.9em;
-    color: white;
-    margin-top: 1px;
-  }
-
-  .step-num.ch5 { background: var(--ch5-color); }
-  .step-num.ch6 { background: var(--ch6-color); }
-  .step-num.ch7 { background: var(--ch7-color); }
-  .step-num.ch8 { background: var(--ch8-color); }
-
-  /* ===== MEMORY TRICKS ===== */
-  .memory-trick {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
-    border-radius: 12px;
-    padding: 16px 20px;
-    margin: 14px 0;
-  }
-
-  .memory-trick .mt-label {
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    font-size: 0.85em;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    opacity: 0.85;
-    margin-bottom: 6px;
-  }
-
-  .memory-trick p, .memory-trick li {
-    font-size: 0.9em;
-    line-height: 1.7;
-  }
-
-  .memory-trick ul {
-    list-style: none;
-    padding: 0;
-    margin-top: 6px;
-  }
-
-  .memory-trick ul li {
-    padding-left: 22px;
-    position: relative;
-    margin-bottom: 4px;
-  }
-
-  .memory-trick ul li::before {
-    content: "🧠";
-    position: absolute;
-    left: 0;
-    font-size: 0.8em;
-  }
-
-  /* ===== BIG CONCEPT BANNER ===== */
-  .big-concept {
-    border-radius: 12px;
-    padding: 18px 22px;
-    margin: 14px 0;
-    text-align: center;
-  }
-
-  .big-concept.ch5 { background: var(--ch5-color); color: white; }
-  .big-concept.ch6 { background: var(--ch6-color); color: white; }
-  .big-concept.ch7 { background: var(--ch7-color); color: white; }
-  .big-concept.ch8 { background: var(--ch8-color); color: white; }
-
-  .big-concept .bc-term {
-    font-family: 'Nunito', sans-serif;
-    font-size: 1.4em;
-    font-weight: 900;
-    margin-bottom: 6px;
-  }
-
-  .big-concept .bc-def {
-    font-size: 0.9em;
-    opacity: 0.92;
-    line-height: 1.6;
-  }
-
-  /* ===== DIVIDER ===== */
-  .section-divider {
-    border: none;
-    height: 3px;
-    border-radius: 3px;
-    margin: 24px 0;
-    opacity: 0.3;
-  }
-
-  .section-divider.ch5 { background: var(--ch5-color); }
-  .section-divider.ch6 { background: var(--ch6-color); }
-  .section-divider.ch7 { background: var(--ch7-color); }
-  .section-divider.ch8 { background: var(--ch8-color); }
-
-  /* ===== QUICK REFERENCE STRIP ===== */
-  .quick-ref {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin: 14px 0;
-  }
-
-  .qr-pill {
-    border-radius: 20px;
-    padding: 6px 14px;
-    font-size: 0.82em;
-    font-weight: 700;
-    color: white;
-    white-space: nowrap;
-  }
-
-  .qr-pill.ch5 { background: var(--ch5-mid); }
-  .qr-pill.ch6 { background: var(--ch6-mid); }
-  .qr-pill.ch7 { background: var(--ch7-mid); }
-  .qr-pill.ch8 { background: var(--ch8-mid); }
-
-  /* ===== FOOTER ===== */
-  .main-footer {
-    background: var(--dark);
-    color: rgba(255,255,255,0.7);
-    text-align: center;
-    padding: 20px;
-    font-size: 0.85em;
-    margin-top: 40px;
-  }
-
-  /* ===== RESPONSIVE ===== */
-  @media (max-width: 600px) {
-    .card-grid { grid-template-columns: 1fr; }
-    .toc-grid { grid-template-columns: 1fr; }
-    .card-grid.three { grid-template-columns: 1fr; }
-    .chapter-body { padding: 20px 18px; }
-  }
-
-  /* ===== KEY TERM INLINE ===== */
-  .kterm {
-    font-weight: 800;
-    text-decoration: underline;
-    text-decoration-style: dotted;
-    text-decoration-color: var(--orange);
-  }
-
-  strong { font-weight: 800; }
-
-  /* ===== ALERT BOX ===== */
-  .alert-box {
-    background: #fff3cd;
-    border: 2px solid var(--orange);
-    border-radius: 10px;
-    padding: 14px 18px;
-    margin: 12px 0;
-    font-size: 0.9em;
-    line-height: 1.65;
-  }
-
-  .alert-box .alert-label {
-    font-family: 'Nunito', sans-serif;
-    font-weight: 900;
-    color: var(--orange);
-    font-size: 0.85em;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 5px;
-  }
+/* ── RESET & BASE ──────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #2c3e50;
+  background: #f0f4ff;
+  overflow-x: hidden;
+}
+
+/* ── TOPBAR ────────────────────────────────────────────────────────────── */
+.site-topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 54px;
+  background: #1a1a2e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+.site-logo {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 1.1em;
+  color: #f9e400;
+  white-space: nowrap;
+}
+.topnav {
+  display: flex;
+  gap: 4px;
+}
+.tnav-btn {
+  background: transparent;
+  border: 2px solid transparent;
+  color: rgba(255,255,255,0.75);
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.82em;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.tnav-btn:hover { color: white; border-color: rgba(255,255,255,0.3); }
+.tnav-btn.active { background: #f9e400; color: #1a1a2e; border-color: #f9e400; }
+
+/* ── SIDEBAR ───────────────────────────────────────────────────────────── */
+.site-sidebar {
+  position: fixed;
+  top: 54px; left: 0; bottom: 0;
+  width: 210px;
+  background: #1e2a45;
+  overflow-y: auto;
+  z-index: 900;
+  padding: 16px 0 40px;
+}
+.sidebar-section {
+  padding: 10px 16px 4px;
+  font-size: 0.7em;
+  font-weight: 700;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+.sl-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: rgba(255,255,255,0.75);
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.88em;
+  font-weight: 600;
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: all 0.15s;
+  border-left: 3px solid transparent;
+}
+.sl-btn:hover { background: rgba(255,255,255,0.07); color: white; }
+.sl-btn.active { background: rgba(249,228,0,0.12); color: #f9e400; border-left-color: #f9e400; }
+.sl-sub-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: rgba(255,255,255,0.55);
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.8em;
+  font-weight: 600;
+  padding: 5px 18px 5px 32px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.sl-sub-btn:hover { color: rgba(255,255,255,0.9); background: rgba(255,255,255,0.05); }
+.sl-badge {
+  display: inline-block;
+  background: rgba(249,228,0,0.2);
+  color: #f9e400;
+  font-size: 0.75em;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 10px;
+  margin-left: 6px;
+}
+
+/* ── MAIN CONTENT ──────────────────────────────────────────────────────── */
+.main-content {
+  margin-left: 210px;
+  margin-top: 54px;
+  min-height: calc(100vh - 54px);
+  background: #f0f4ff;
+}
+
+/* ── PAGES ─────────────────────────────────────────────────────────────── */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ── IFRAME PAGES ──────────────────────────────────────────────────────── */
+.iframe-page {
+  width: 100%;
+  height: calc(100vh - 54px);
+  border: none;
+  display: block;
+}
+
+/* ── HOME PAGE ─────────────────────────────────────────────────────────── */
+.home-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: white;
+  text-align: center;
+  padding: 60px 40px 50px;
+}
+.home-hero h1 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 2.8em;
+  font-weight: 900;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+.home-hero h1 span { color: #f9e400; }
+.home-hero p { font-size: 1.1em; opacity: 0.85; max-width: 600px; margin: 0 auto 28px; }
+.hero-badges {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+.hero-badge {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.88em;
+  font-weight: 600;
+}
+.hero-cta {
+  display: inline-block;
+  background: #f9e400;
+  color: #1a1a2e;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 1.1em;
+  padding: 14px 36px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 20px rgba(249,228,0,0.4);
+}
+.hero-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(249,228,0,0.5); }
+.home-tip {
+  background: #f9e400;
+  color: #1a1a2e;
+  padding: 14px 32px;
+  font-weight: 700;
+  font-size: 0.95em;
+  text-align: center;
+}
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  padding: 36px 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.home-card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  border-top: 5px solid #059669;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.home-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(0,0,0,0.12); }
+.home-card.blue { border-top-color: #2563eb; }
+.home-card.purple { border-top-color: #7c3aed; }
+.home-card.red { border-top-color: #ef4444; }
+.home-card-icon { font-size: 2.2em; margin-bottom: 12px; }
+.home-card h3 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.3em;
+  font-weight: 900;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+.home-card p { font-size: 0.9em; color: #555; margin-bottom: 14px; }
+.home-card-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.home-tag {
+  background: #f0f4ff;
+  color: #2563eb;
+  font-size: 0.78em;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+/* ── QUIZ PAGE ─────────────────────────────────────────────────────────── */
+.qz-header {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: white;
+  padding: 28px 36px;
+  border-bottom: 4px solid #f9e400;
+}
+.qz-header h2 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.9em;
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+.qz-header p { opacity: 0.9; font-size: 0.95em; }
+.qz-controls {
+  background: white;
+  padding: 14px 24px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid #d1fae5;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.qz-btn {
+  padding: 9px 18px;
+  border: 2px solid #059669;
+  background: white;
+  color: #059669;
+  border-radius: 24px;
+  font-size: 0.88em;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: 'Open Sans', sans-serif;
+}
+.qz-btn:hover { background: #ecfdf5; }
+.qz-btn.active { background: #059669; color: white; }
+.qz-btn.red { border-color: #ef4444; color: #ef4444; }
+.qz-btn.red:hover { background: #fff0f0; }
+.qz-btn.red.active { background: #ef4444; color: white; }
+.qz-progress {
+  background: white;
+  padding: 10px 24px;
+  border-bottom: 2px solid #d1fae5;
+}
+.qz-prog-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8em;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 5px;
+}
+.qz-prog-bg {
+  background: #d1fae5;
+  border-radius: 8px;
+  height: 10px;
+  overflow: hidden;
+}
+.qz-prog-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #059669, #34d399);
+  border-radius: 8px;
+  transition: width 0.3s;
+}
+.qz-scorebar {
+  background: white;
+  padding: 8px 24px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #d1fae5;
+}
+.qz-pill {
+  padding: 5px 14px;
+  border-radius: 16px;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+.qz-pill.g { background: #d1fae5; color: #065f46; }
+.qz-pill.r { background: #fee2e2; color: #991b1b; }
+.qz-pill.p { background: #ede9fe; color: #5b21b6; }
+.qz-main {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 0 20px 60px;
+}
+.qcard {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+  margin-bottom: 20px;
+  border-top: 5px solid #059669;
+}
+.qcard.tricky { border-top-color: #ef4444; }
+.qcard-badge {
+  display: inline-block;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 0.78em;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #fca5a5;
+}
+.qcard-num {
+  font-size: 0.75em;
+  font-weight: 700;
+  color: #888;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.qcard-text {
+  font-size: 1.05em;
+  font-weight: 600;
+  color: #1a1a2e;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.qcard-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.qopt {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fafafa;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-size: 0.95em;
+  text-align: left;
+  font-family: 'Open Sans', sans-serif;
+  color: #2c3e50;
+  width: 100%;
+}
+.qopt:hover { border-color: #059669; background: #f0fdf4; }
+.qopt.correct { border-color: #059669; background: #d1fae5; color: #065f46; font-weight: 700; }
+.qopt.wrong { border-color: #ef4444; background: #fee2e2; color: #991b1b; }
+.qopt.prev-wrong { border-color: #f97316; background: #fff7ed; }
+.qopt-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  font-weight: 700;
+  font-size: 0.85em;
+  flex-shrink: 0;
+  color: #555;
+}
+.qopt.correct .qopt-letter { background: #059669; color: white; }
+.qopt.wrong .qopt-letter { background: #ef4444; color: white; }
+.qcard-explain {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #f0fdf4;
+  border-left: 4px solid #059669;
+  border-radius: 8px;
+  font-size: 0.9em;
+  color: #065f46;
+  display: none;
+}
+.qcard-explain.show { display: block; }
+.qcard-explain.wrong-explain {
+  background: #fff7ed;
+  border-left-color: #f97316;
+  color: #7c2d12;
+}
+.qcard-next {
+  display: none;
+  margin-top: 16px;
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 24px;
+  font-weight: 700;
+  font-size: 0.95em;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  transition: background 0.15s;
+}
+.qcard-next:hover { background: #047857; }
+.qcard-next.show { display: inline-block; }
+.qz-done {
+  text-align: center;
+  padding: 60px 20px;
+  display: none;
+}
+.qz-done.show { display: block; }
+.qz-done h2 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 2.2em;
+  font-weight: 900;
+  color: #059669;
+  margin-bottom: 12px;
+}
+.qz-done-score {
+  font-size: 3em;
+  font-weight: 900;
+  font-family: 'Nunito', sans-serif;
+  color: #1a1a2e;
+  margin: 16px 0;
+}
+.qz-restart {
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 24px;
+  font-weight: 700;
+  font-size: 1em;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  margin-top: 20px;
+}
+
+/* ── ANSWER KEY PAGE ───────────────────────────────────────────────────── */
+.ak-header {
+  background: linear-gradient(135deg, #ef4444 0%, #f97316 100%);
+  color: white;
+  padding: 28px 36px;
+  border-bottom: 4px solid #f9e400;
+}
+.ak-header h2 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.9em;
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+.ak-header p { opacity: 0.9; font-size: 0.95em; }
+.ak-controls {
+  background: white;
+  padding: 14px 24px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid #fee2e2;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.ak-btn {
+  padding: 9px 18px;
+  border: 2px solid #ef4444;
+  background: white;
+  color: #ef4444;
+  border-radius: 24px;
+  font-size: 0.88em;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: 'Open Sans', sans-serif;
+}
+.ak-btn:hover { background: #fff0f0; }
+.ak-btn.active { background: #ef4444; color: white; }
+.ak-main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 20px 60px;
+}
+.ak-item {
+  background: white;
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  border-left: 5px solid #059669;
+}
+.ak-item.tricky { border-left-color: #ef4444; }
+.ak-item-num { font-size: 0.75em; font-weight: 700; color: #888; margin-bottom: 6px; }
+.ak-item-q { font-weight: 600; color: #1a1a2e; margin-bottom: 10px; font-size: 0.95em; }
+.ak-correct {
+  display: inline-block;
+  background: #d1fae5;
+  color: #065f46;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.88em;
+  margin-right: 8px;
+}
+.ak-wrong {
+  display: inline-block;
+  background: #fee2e2;
+  color: #991b1b;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.88em;
+  text-decoration: line-through;
+}
+.ak-tricky-badge {
+  display: inline-block;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 0.72em;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 8px;
+  margin-left: 8px;
+  border: 1px solid #fca5a5;
+}
+
+/* ── RESPONSIVE ────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .site-sidebar { display: none; }
+  .main-content { margin-left: 0; }
+  .topnav { gap: 2px; }
+  .tnav-btn { font-size: 0.72em; padding: 5px 10px; }
+  .home-cards { padding: 20px 16px; }
+  .qz-main, .ak-main { padding: 0 12px 40px; }
+}
 </style>
 </head>
 <body>
 
-<!-- ===== HEADER ===== -->
-<div class="main-header">
-  <h1>📚 Lifespan Development — Study Guide</h1>
-  <div class="subtitle">Chapters 5 · 6 · 7 · 8 &nbsp;|&nbsp; Early &amp; Middle Childhood</div>
-</div>
-
-<div class="tip-banner">
-  ⭐ BRING THIS TO YOUR EXAM — Everything you need is right here! ⭐
-</div>
-
-<!-- ===== HOW TO USE ===== -->
-<div class="how-to-use">
-  <h3>📌 How to Use This Guide</h3>
-  <ul>
-    <li>Each chapter has its own <strong>color</strong> — Red = Ch5, Purple = Ch6, Blue = Ch7, Green = Ch8</li>
-    <li>Look for <strong>⭐ REMEMBER</strong> boxes — these are the most likely exam topics</li>
-    <li>Look for <strong>🧠 MEMORY TRICK</strong> boxes — these help you remember tricky concepts</li>
-    <li>Look for <strong>📖 DEFINITION</strong> boxes — these have the exact terms you need to know</li>
-    <li>Look for <strong>💡 EXAMPLE</strong> boxes — these make abstract ideas real and concrete</li>
-    <li>Tables compare things side-by-side so you don't have to hold it all in your head</li>
-    <li>Print this out and highlight as you review — color-coding helps your brain organize!</li>
-  </ul>
-</div>
-
-<!-- ===== TABLE OF CONTENTS ===== -->
-<div class="toc-box">
-  <h2>📋 Table of Contents</h2>
-  <div class="toc-grid">
-    <a href="#ch5" class="toc-item ch5"><span class="toc-num">5</span> Early Childhood: Body &amp; Mind (Ages 2–6)</a>
-    <a href="#ch6" class="toc-item ch6"><span class="toc-num">6</span> Early Childhood: Psychosocial (Ages 2–6)</a>
-    <a href="#ch7" class="toc-item ch7"><span class="toc-num">7</span> Middle Childhood: Body &amp; Mind (Ages 6–12)</a>
-    <a href="#ch8" class="toc-item ch8"><span class="toc-num">8</span> Middle Childhood: Psychosocial (Ages 6–12)</a>
+<!-- TOPBAR -->
+<div class="site-topbar">
+  <div class="site-logo">🎓 Lifespan Exam 2 Study Hub</div>
+  <div class="topnav">
+    <button class="tnav-btn active" id="tnav-home" onclick="showPage('home')">🏠 Home</button>
+    <button class="tnav-btn" id="tnav-sg" onclick="showPage('sg')">📚 Study Guide</button>
+    <button class="tnav-btn" id="tnav-mt" onclick="showPage('mt')">🧠 Memory Tricks</button>
+    <button class="tnav-btn" id="tnav-qz" onclick="showPage('qz')">🎓 Practice Quiz</button>
+    <button class="tnav-btn" id="tnav-ak" onclick="showPage('ak')">📋 Answer Key</button>
   </div>
 </div>
 
-
-<!-- ============================================================ -->
-<!--  CHAPTER 5                                                   -->
-<!-- ============================================================ -->
-<div class="chapter-section" id="ch5">
-  <div class="chapter-header ch5">
-    <div class="chapter-badge">CH. 5</div>
-    <div class="chapter-title-block">
-      <h2>Early Childhood: Body &amp; Mind</h2>
-      <p>Ages 2 to 6 years — Physical growth, brain development, thinking &amp; language</p>
-    </div>
-  </div>
-  <div class="chapter-body">
-
-    <!-- BODY CHANGES -->
-    <div class="topic-section">
-      <div class="topic-label ch5">📏 Body Changes</div>
-      <div class="card-grid">
-        <div class="card ch5">
-          <h4>Height &amp; Weight</h4>
-          <ul>
-            <li>Grow about <strong>3 inches per year</strong></li>
-            <li>Gain about <strong>4.5 lbs per year</strong></li>
-            <li>Body becomes <strong>longer and leaner</strong></li>
-            <li>By age 7: brain is <strong>almost fully grown</strong></li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>What Affects Growth?</h4>
-          <ul>
-            <li><strong>Genetic background</strong></li>
-            <li><strong>Health</strong></li>
-            <li><strong>Nutrition</strong></li>
-            <li>Growth slows → <strong>appetite decreases</strong> (normal!)</li>
-            <li>Parents worry, but "Clean Plate Club" = unhealthy message</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Common Nutritional Deficiencies</h4>
-          <ul>
-            <li><strong>Iron</strong></li>
-            <li><strong>Calcium</strong></li>
-            <li><strong>Zinc</strong></li>
-            <li>Multi-vitamin is a good idea</li>
-            <li>US kids: too many sweets, not enough fruits/veggies</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Obesity &amp; Overfeeding</h4>
-          <ul>
-            <li>More common in <strong>lower-income families</strong></li>
-            <li>Causes: overfeeding, fast food, too many starches</li>
-            <li>Problems can continue into <strong>adolescence</strong></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="highlight-box example">
-        <div class="hb-label">💡 Example — "Just Right" Phenomenon</div>
-        <p>Children under 6 often <strong>must have things a certain way</strong> — sandwich cut in triangles not squares, foods not touching on the plate, only certain clothes. This is <strong>completely normal</strong> — it's their way of bringing order to their world. Be patient; it goes away as they grow.</p>
-      </div>
-    </div>
-
-    <hr class="section-divider ch5">
-
-    <!-- MOTOR SKILLS -->
-    <div class="topic-section">
-      <div class="topic-label ch5">🏃 Motor Skills</div>
-      <div class="card-grid">
-        <div class="card ch5">
-          <h4>Gross Motor Skills (Big movements)</h4>
-          <ul>
-            <li>Running, climbing, jumping, throwing</li>
-            <li>Improve greatly between ages <strong>2–6</strong></li>
-            <li>Practice is spontaneous and frequent</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Fine Motor Skills (Small movements)</h4>
-          <ul>
-            <li>Pouring without spilling, using utensils</li>
-            <li>Holding a crayon, drawing</li>
-            <li><strong>Difficult</strong> because: short fat fingers, incomplete myelination, lack of patience</li>
-          </ul>
-        </div>
-      </div>
-      <div class="memory-trick">
-        <div class="mt-label">🧠 Memory Trick</div>
-        <p><strong>GROSS = BIG (like gross = big/large)</strong> → Gross motor = big body movements (running, jumping)<br>
-        <strong>FINE = SMALL (like fine detail)</strong> → Fine motor = small precise movements (writing, drawing)</p>
-      </div>
-    </div>
-
-    <hr class="section-divider ch5">
-
-    <!-- BRAIN DEVELOPMENT -->
-    <div class="topic-section">
-      <div class="topic-label ch5">🧠 Brain Development</div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — Brain Growth Facts</div>
-        <ul>
-          <li>Brain develops <strong>faster than any other body part</strong></li>
-          <li>By age 2: <strong>75%</strong> of adult weight</li>
-          <li>By age 6: <strong>90%</strong> of adult weight</li>
-          <li>By age 7: <strong>almost fully grown</strong></li>
-        </ul>
-      </div>
-
-      <div class="card-grid three">
-        <div class="card ch5">
-          <h4>Myelination</h4>
-          <ul>
-            <li>Insulates nerves</li>
-            <li>Speeds up neural communication</li>
-            <li>Child can <strong>think and react quicker</strong></li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Corpus Callosum</h4>
-          <ul>
-            <li>Nerve fibers connecting the <strong>two halves of the brain</strong></li>
-            <li>Grows and myelinates</li>
-            <li>Helps coordinate both sides of body</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Prefrontal Cortex</h4>
-          <ul>
-            <li><strong>Last part of brain to fully mature</strong></li>
-            <li>Controls: planning, self-control, self-regulation</li>
-            <li>Underdeveloped = impulsive, poor emotional control</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="compare-table-wrapper">
-        <table class="compare-table ch5">
-          <thead>
-            <tr>
-              <th>Brain Side</th>
-              <th>Controls</th>
-              <th>Specializes In</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Left Brain</strong></td>
-              <td>Right side of body</td>
-              <td>Logic, analysis, language, details</td>
-            </tr>
-            <tr>
-              <td><strong>Right Brain</strong></td>
-              <td>Left side of body</td>
-              <td>Emotional impulses, creative impulses, Big Picture</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Definition — Lateralization</div>
-        <p>The brain's two halves <strong>specializing in different tasks</strong>. They look identical but house different functions. Influenced by genetics, prenatal hormones, and early experiences.</p>
-      </div>
-
-      <div class="alert-box">
-        <div class="alert-label">⚠️ Underdeveloped Prefrontal Cortex Causes:</div>
-        Impulsiveness · Poor emotional control · Poor classroom learning · Poor peer relationships · Perseveration (getting "stuck" on things)
-      </div>
-    </div>
-
-    <hr class="section-divider ch5">
-
-    <!-- PIAGET & THINKING -->
-    <div class="topic-section">
-      <div class="topic-label ch5">💭 Piaget's Preoperational Stage (Ages 2–6)</div>
-
-      <div class="big-concept ch5">
-        <div class="bc-term">Preoperational Thought</div>
-        <div class="bc-def">Piaget's Stage 2 — Children think more <strong>subjectively than objectively</strong>. They have 4 key limitations in thinking.</div>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch5">
-          <h4>1️⃣ Centration</h4>
-          <p>Focuses on <strong>only ONE aspect</strong> of a situation at a time.</p>
-          <p>Example: "Daddy is a daddy, not a brother" — can't see he can be both</p>
-          <p>Also causes <strong>Egocentrism</strong> — can only see from their own point of view</p>
-        </div>
-        <div class="card ch5">
-          <h4>2️⃣ Appearances</h4>
-          <p>Judges things by <strong>how they look</strong>, not what they actually are.</p>
-          <p>If it looks different, it must BE different.</p>
-        </div>
-        <div class="card ch5">
-          <h4>3️⃣ Static Reasoning</h4>
-          <p>Sees the world as <strong>either/or, not in-between</strong>.</p>
-          <p>Believes the world is <strong>unchanging</strong> — things are always as they appear right now.</p>
-        </div>
-        <div class="card ch5">
-          <h4>4️⃣ Irreversibility</h4>
-          <p>Cannot understand that things can <strong>go back to how they were</strong>.</p>
-          <p>Believes things will <strong>always remain as they are</strong>.</p>
-        </div>
-      </div>
-
-      <div class="highlight-box important">
-        <div class="hb-label">🔴 IMPORTANT — Conservation</div>
-        <p><strong>Conservation</strong> = the principle that a substance is <strong>unaffected by a change in its appearance</strong>.</p>
-        <p>Preoperational children <strong>FAIL conservation</strong> because they use centration, focus on appearances, see the world as static, and can't understand reversibility.</p>
-        <p><strong>Classic Example:</strong> Pour water from a short wide glass into a tall thin glass → child thinks there is MORE water now because it looks taller.</p>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Definition — Animism</div>
-        <p>Belief that <strong>natural objects are alive</strong>. Children give names to inanimate objects and believe trees, clouds, and pets can understand them.</p>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Definition — Theory-Theory</div>
-        <p>Children create a <strong>theory to explain everything they see and hear</strong>. Created by Gopnik.</p>
-      </div>
-    </div>
-
-    <hr class="section-divider ch5">
-
-    <!-- VYGOTSKY -->
-    <div class="topic-section">
-      <div class="topic-label ch5">🤝 Vygotsky's Ideas</div>
-
-      <div class="card-grid">
-        <div class="card ch5">
-          <h4>Vygotsky's Core Belief</h4>
-          <ul>
-            <li>Cognitive growth is <strong>guided by adults</strong></li>
-            <li>Children are <strong>"apprentices in thinking"</strong></li>
-            <li>Social experiences and exploration are key</li>
-            <li>Adults should: present challenges, offer assistance, provide instruction &amp; motivation</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Zone of Proximal Development (ZPD)</h4>
-          <p>The range of skills a person <strong>can do WITH help</strong> but <strong>NOT yet alone</strong>.</p>
-          <p>Think of it as: the "almost there" zone — with a little help, they can do it!</p>
-        </div>
-        <div class="card ch5">
-          <h4>Scaffolding</h4>
-          <p>Sensitively structuring a child's participation in learning.</p>
-          <p>Example: When reading together, adults explain, point, and listen.</p>
-          <ul>
-            <li><strong>Private speech:</strong> talking to yourself to self-correct</li>
-            <li><strong>Social mediation:</strong> others help correct you</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Theory of Mind</h4>
-          <p>Attempt to understand <strong>how other people think</strong> — their thoughts, emotions, beliefs, motives.</p>
-          <p>By age 4, children understand:</p>
-          <ul>
-            <li>Mental ideas may not be real</li>
-            <li>People have different beliefs</li>
-            <li>People can fool or trick others</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="memory-trick">
-        <div class="mt-label">🧠 Memory Trick — Piaget vs. Vygotsky</div>
-        <ul>
-          <li><strong>Piaget</strong> = child learns through <strong>EXPERIENCE</strong> (doing things themselves)</li>
-          <li><strong>Vygotsky</strong> = child learns through <strong>INSTRUCTION</strong> (guided by others)</li>
-        </ul>
-      </div>
-    </div>
-
-    <hr class="section-divider ch5">
-
-    <!-- LANGUAGE -->
-    <div class="topic-section">
-      <div class="topic-label ch5">🗣️ Language Development</div>
-      <div class="card-grid">
-        <div class="card ch5">
-          <h4>Vocabulary Growth</h4>
-          <ul>
-            <li>Age 2: knows about <strong>500 words</strong></li>
-            <li>Age 6: knows more than <strong>10,000 words</strong></li>
-            <li><strong>Fast-Mapping:</strong> categorize new words after hearing them <strong>just once</strong></li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Overregularization</h4>
-          <p>Tendency to <strong>overuse grammar rules</strong>.</p>
-          <p>This is actually a <strong>sign of verbal sophistication</strong> — they learned the rule!</p>
-          <p>Examples:</p>
-          <ul>
-            <li>"She <strong>hurted</strong> her hand" (not hurt)</li>
-            <li>"She <strong>won-ed</strong> the game" (not won)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch5">
-
-    <!-- EDUCATION -->
-    <div class="topic-section">
-      <div class="topic-label ch5">🏫 Early Childhood Education</div>
-      <div class="card-grid">
-        <div class="card ch5">
-          <h4>Montessori Schools</h4>
-          <ul>
-            <li>First structured preschool for <strong>poor children</strong></li>
-            <li>Children learn at <strong>own pace</strong></li>
-            <li>May stress academics</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Head Start Program</h4>
-          <ul>
-            <li>Started by <strong>President LBJ in 1965</strong></li>
-            <li>Gave disadvantaged children a "head start"</li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Benefits of Early Education</h4>
-          <ul>
-            <li>Score higher on <strong>math and reasoning</strong></li>
-            <li>More likely to <strong>attend college</strong></li>
-            <li>Less likely to <strong>go to jail</strong></li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>High-Quality Preschool Has:</h4>
-          <ul>
-            <li>Safe environment, <strong>low teacher-child ratio</strong></li>
-            <li>Well-trained staff</li>
-            <li>Emphasizes <strong>cognitive growth</strong>, not behavioral control</li>
-            <li>Space for creative and constructive play</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch5">
-
-    <!-- ACCIDENTS & MALTREATMENT -->
-    <div class="topic-section">
-      <div class="topic-label ch5">⚠️ Accidents &amp; Child Maltreatment</div>
-
-      <div class="card-grid">
-        <div class="card ch5">
-          <h4>Accidents</h4>
-          <ul>
-            <li><strong>Most common cause of death</strong> in early childhood</li>
-            <li>Boys have more injuries than girls</li>
-            <li>Accidents are <strong>income-related</strong></li>
-            <li>Safety laws are <strong>more effective than education</strong></li>
-          </ul>
-        </div>
-        <div class="card ch5">
-          <h4>Child Maltreatment</h4>
-          <p>All intentional harm or avoidable endangerment of someone under 18.</p>
-          <ul>
-            <li><strong>Child Abuse:</strong> deliberately harmful actions</li>
-            <li><strong>Child Neglect:</strong> failure to meet basic needs (physical, medical, educational)</li>
-            <li><strong>Failure to Thrive:</strong> sign of neglect — child gains little/no weight</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="card-grid">
-        <div class="card yellow">
-          <h4>PTSD Signs in Children</h4>
-          <ul>
-            <li><strong>Hypervigilance:</strong> too nervous to concentrate, always expects something bad</li>
-            <li><strong>Hyperactivity:</strong> cannot be still</li>
-            <li><strong>Shaken Baby Syndrome:</strong> most serious abuse — can break neck, damage brain, cause blindness/death</li>
-          </ul>
-        </div>
-        <div class="card yellow">
-          <h4>Long-Term Effects of Maltreatment</h4>
-          <ul>
-            <li>Less friendly, more aggressive, more isolated</li>
-            <li>See others as hostile and exploitive</li>
-            <li>Difficulty learning (abnormal brain waves)</li>
-            <li>Depressed mothers → child's right prefrontal cortex overdevelops → depression more likely</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — 3 Types of Prevention</div>
-        <table class="compare-table ch5" style="margin-top:8px;">
-          <thead>
-            <tr><th>Type</th><th>When</th><th>What It Does</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Primary Prevention</strong></td>
-              <td>BEFORE harm occurs</td>
-              <td>Public policy to prevent maltreatment</td>
-            </tr>
-            <tr>
-              <td><strong>Secondary Prevention</strong></td>
-              <td>First signs appear</td>
-              <td>Recognize and treat first symptoms</td>
-            </tr>
-            <tr>
-              <td><strong>Tertiary Prevention</strong></td>
-              <td>AFTER harm occurred</td>
-              <td>Remove child, jail perpetrator</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Options for Maltreated Children</div>
-        <ul>
-          <li><strong>Foster Care:</strong> long-term solution for mistreated children</li>
-          <li><strong>Kinship Care:</strong> foster care with a family member</li>
-          <li><strong>Adoption:</strong> legal, final option</li>
-          <li><strong>Terminating Parental Rights:</strong> parent legally loses all rights to the child</li>
-        </ul>
-      </div>
-    </div>
-
-  </div><!-- end chapter-body -->
-</div><!-- end ch5 -->
-
-
-<!-- ============================================================ -->
-<!--  CHAPTER 6                                                   -->
-<!-- ============================================================ -->
-<div class="chapter-section" id="ch6">
-  <div class="chapter-header ch6">
-    <div class="chapter-badge">CH. 6</div>
-    <div class="chapter-title-block">
-      <h2>Early Childhood: Psychosocial Development</h2>
-      <p>Ages 2 to 6 years — Emotions, play, parenting, gender</p>
-    </div>
-  </div>
-  <div class="chapter-body">
-
-    <!-- EMOTIONAL DEVELOPMENT -->
-    <div class="topic-section">
-      <div class="topic-label ch6">😊 Emotional Development</div>
-
-      <div class="big-concept ch6">
-        <div class="bc-term">Erikson's Stage: Initiative vs. Guilt</div>
-        <div class="bc-def">Children are <strong>eager to take on new tasks</strong> OR feel guilty about their efforts. They develop a positive sense of abilities and tend to <strong>overestimate</strong> what they can do.</div>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch6">
-          <h4>Emotional Regulation</h4>
-          <p>Begins with control of impulses. Can go two ways:</p>
-          <ul>
-            <li><strong>Externalizing:</strong> acting out (tantrums, aggression)</li>
-            <li><strong>Internalizing:</strong> holding it in (anxiety, withdrawal)</li>
-          </ul>
-        </div>
-        <div class="card ch6">
-          <h4>Genetics &amp; Emotions</h4>
-          <ul>
-            <li><strong>Fearful children:</strong> more activity in <strong>right</strong> prefrontal lobe</li>
-            <li><strong>Less fearful children:</strong> more activity in <strong>left</strong> prefrontal lobe</li>
-          </ul>
-        </div>
-        <div class="card ch6">
-          <h4>Extreme Stress Effects</h4>
-          <ul>
-            <li>Can <strong>kill neurons</strong></li>
-            <li>May make it impossible to regulate emotions</li>
-            <li>Affects release of stress hormone <strong>cortisol</strong></li>
-            <li>Cortisol levels become <strong>lower than normal</strong></li>
-          </ul>
-        </div>
-        <div class="card ch6">
-          <h4>Empathy vs. Antipathy</h4>
-          <ul>
-            <li><strong>Empathy:</strong> ability to understand another's emotions → leads to <strong>prosocial behavior</strong></li>
-            <li><strong>Antipathy:</strong> dislike or hatred for another → leads to <strong>deliberate acts to hurt</strong></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch6">
-
-    <!-- AGGRESSION & PLAY -->
-    <div class="topic-section">
-      <div class="topic-label ch6">⚽ Aggression, Play &amp; Peers</div>
-
-      <div class="card-grid">
-        <div class="card ch6">
-          <h4>Gender Differences</h4>
-          <ul>
-            <li><strong>Boys:</strong> more aggressive</li>
-            <li><strong>Girls:</strong> more anxious</li>
-          </ul>
-        </div>
-        <div class="card ch6">
-          <h4>3 Types of Aggression</h4>
-          <ol style="padding-left:18px; font-size:0.9em; line-height:1.7;">
-            <li><strong>Instrumental:</strong> used to get or keep a toy</li>
-            <li><strong>Reactive:</strong> used as retaliation/revenge</li>
-            <li><strong>Relational:</strong> causes emotional/psychological pain (social exclusion)</li>
-          </ol>
-          <p style="margin-top:8px; font-size:0.88em;"><strong>Bullying:</strong> an unprovoked attack</p>
-        </div>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — Types of Play</div>
-        <table class="compare-table ch6" style="margin-top:8px;">
-          <thead>
-            <tr><th>Type of Play</th><th>What the Child Does</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><strong>Solitary</strong></td><td>Plays <strong>alone</strong></td></tr>
-            <tr><td><strong>On-Looker</strong></td><td><strong>Watches</strong> others play</td></tr>
-            <tr><td><strong>Parallel</strong></td><td>Plays <strong>beside</strong> another child (not with)</td></tr>
-            <tr><td><strong>Associative</strong></td><td><strong>Interacts</strong> with others</td></tr>
-            <tr><td><strong>Cooperative</strong></td><td><strong>Cooperates</strong> with others toward a goal</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch6">
-          <h4>Rough and Tumble Play</h4>
-          <ul>
-            <li>Aggression is <strong>faked</strong> (play fighting)</li>
-            <li>More common in <strong>boys</strong></li>
-            <li>Is <strong>universal</strong> across cultures</li>
-            <li>Seen in socially experienced children</li>
-          </ul>
-        </div>
-        <div class="card ch6">
-          <h4>Sociodramatic Play</h4>
-          <p>Children <strong>create their own story and act it out</strong>. More frequent and complex.</p>
-          <p>Allows children to:</p>
-          <ul>
-            <li>Rehearse social skills</li>
-            <li>Convince others</li>
-            <li>Regulate emotions</li>
-            <li>Develop self-concept</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch6">
-
-    <!-- PARENTING -->
-    <div class="topic-section">
-      <div class="topic-label ch6">👨‍👩‍👧 Parenting Styles</div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Baumrind's 4 Aspects of Parenting</div>
-        <div class="quick-ref">
-          <span class="qr-pill ch6">1. Warmth</span>
-          <span class="qr-pill ch6">2. Discipline</span>
-          <span class="qr-pill ch6">3. Communication</span>
-          <span class="qr-pill ch6">4. Maturity Expectations</span>
-        </div>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — 5 Parenting Styles</div>
-        <table class="compare-table ch6" style="margin-top:8px;">
-          <thead>
-            <tr><th>Style</th><th>Nickname</th><th>Key Traits</th><th>Child Outcome</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Authoritarian</strong></td>
-              <td>The Dictator</td>
-              <td>Word is law, low communication, high demands</td>
-              <td>Obedient but <strong>unhappy</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Permissive</strong></td>
-              <td>The Pushover</td>
-              <td>Few demands, nurturing, lax discipline</td>
-              <td>Lacks <strong>self-control</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Authoritative</strong></td>
-              <td>The Democrat</td>
-              <td>High demands, explains rules, flexible, nurturing</td>
-              <td>Successful, happy, <strong>intelligent</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Neglectful</strong></td>
-              <td>The Absent</td>
-              <td>Uninvolved parents</td>
-              <td>Poor outcomes</td>
-            </tr>
-            <tr>
-              <td><strong>Indulgent</strong></td>
-              <td>The Yes-Parent</td>
-              <td>Gives in to every desire</td>
-              <td>Spoiled, entitled</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="memory-trick">
-        <div class="mt-label">🧠 Memory Trick — Best Parenting Style</div>
-        <p><strong>AuthoriTATIVE</strong> (not authorITARIAN) = the BEST one. Think: "TATIVE" sounds like "creative" and "positive" — the best outcomes!</p>
-        <p>AuthoriTARIAN = TYRANT. Authoritative = DEMOCRATIC.</p>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch6">
-          <h4>Discipline Tips</h4>
-          <ul>
-            <li>Less punitive, more <strong>proactive and preventive</strong></li>
-            <li>Physical punishment may = aggression in child</li>
-            <li><strong>Time-Out:</strong> remove child briefly — <strong>1 minute per year of age</strong></li>
-            <li><strong>Psychological Control</strong> (threatening to withdraw love) = <strong>NEVER healthy</strong></li>
-          </ul>
-        </div>
-        <div class="card ch6">
-          <h4>TV &amp; Screen Time</h4>
-          <ul>
-            <li>Ages 2–4: more than <strong>3 hours/day</strong></li>
-            <li>Ages 5–6: about <strong>2 hours/day</strong></li>
-            <li>Violent TV → lower grades (especially girls)</li>
-            <li>Educational TV → more reading (especially boys)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch6">
-
-    <!-- GENDER -->
-    <div class="topic-section">
-      <div class="topic-label ch6">⚧ Gender Development</div>
-
-      <div class="card-grid">
-        <div class="card ch6">
-          <h4>Sex vs. Gender</h4>
-          <ul>
-            <li><strong>Biological Sex:</strong> what body parts they have</li>
-            <li><strong>Gender:</strong> role and behavior differences</li>
-            <li>Saying: <strong>"Sex is between your legs; gender is between your ears"</strong></li>
-          </ul>
-        </div>
-        <div class="card ch6">
-          <h4>Gender Timeline</h4>
-          <ul>
-            <li>Most <strong>2-year-olds</strong> can say if they are boy or girl</li>
-            <li>Can identify strangers as boys or girls</li>
-            <li>By age <strong>4</strong>: criticize those who are gender-inappropriate</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — 4 Gender Theories</div>
-        <table class="compare-table ch6" style="margin-top:8px;">
-          <thead>
-            <tr><th>Theory</th><th>Core Belief</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Freud (Psychoanalytic)</strong></td>
-              <td>Phallic Stage (ages 3–6): Oedipus complex (boys want mom), Electra complex (penis envy in girls)</td>
-            </tr>
-            <tr>
-              <td><strong>Behaviorist</strong></td>
-              <td>Gender roles are <strong>learned</strong> — behaviors reinforced or punished, learned by observation</td>
-            </tr>
-            <tr>
-              <td><strong>Cognitive Theory</strong></td>
-              <td>Understanding is key — children use <strong>mental categories</strong> to understand gender</td>
-            </tr>
-            <tr>
-              <td><strong>Sociocultural Theory</strong></td>
-              <td>Each culture teaches its own values — varies by region, SES, historical period</td>
-            </tr>
-            <tr>
-              <td><strong>Epigenetic Theory</strong></td>
-              <td>Gender results from <strong>genes AND environment</strong> together</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Freud's Phallic Stage Terms</div>
-        <ul>
-          <li><strong>Phallic Stage:</strong> ages 3–6, children become aware of their bodies</li>
-          <li><strong>Oedipus Complex:</strong> boys want to replace their fathers to be with their mothers</li>
-          <li><strong>Electra Complex:</strong> girls experience "penis envy"</li>
-        </ul>
-      </div>
-    </div>
-
-  </div><!-- end chapter-body -->
-</div><!-- end ch6 -->
-
-
-<!-- ============================================================ -->
-<!--  CHAPTER 7                                                   -->
-<!-- ============================================================ -->
-<div class="chapter-section" id="ch7">
-  <div class="chapter-header ch7">
-    <div class="chapter-badge">CH. 7</div>
-    <div class="chapter-title-block">
-      <h2>Middle Childhood: Body &amp; Mind</h2>
-      <p>Ages 6 to 12 years — Health, brain, cognition, learning disabilities</p>
-    </div>
-  </div>
-  <div class="chapter-body">
-
-    <!-- BODY & HEALTH -->
-    <div class="topic-section">
-      <div class="topic-label ch7">💪 Physical Health (Ages 6–12)</div>
-
-      <div class="card-grid">
-        <div class="card ch7">
-          <h4>Normal Growth</h4>
-          <ul>
-            <li>Growth is <strong>smooth, uneventful, slower</strong></li>
-            <li>Weight: <strong>5–7 lbs per year</strong></li>
-            <li>Height: <strong>2 inches per year</strong></li>
-            <li>Average 10-year-old: 70 lbs / 4.5 ft tall</li>
-            <li>Bodies become <strong>slimmer</strong> (limbs lengthen, muscles stronger)</li>
-          </ul>
-        </div>
-        <div class="card ch7">
-          <h4>Weight Issues</h4>
-          <ul>
-            <li><strong>Overweight:</strong> 20% above ideal weight for age/height</li>
-            <li><strong>Obese:</strong> 30% above ideal weight for age/height</li>
-            <li>1/3 of North American children are obese</li>
-            <li>Obesity ↑ blood pressure, ↓ exercise</li>
-            <li>If not addressed → more physical AND psychological problems in adolescence</li>
-          </ul>
-        </div>
-        <div class="card ch7">
-          <h4>Childhood Obesity Facts</h4>
-          <ul>
-            <li>U.S. obesity has <strong>increased 4x in last 30 years</strong></li>
-            <li>Heaviest children become even heavier</li>
-            <li>All ethnic groups and SES levels affected</li>
-            <li>30–40% of daily calories go toward growth</li>
-            <li><strong>Focus should be on HEALTH, not weight loss</strong></li>
-          </ul>
-        </div>
-        <div class="card ch7">
-          <h4>Eating Disorders</h4>
-          <ul>
-            <li>Too much stress about weight can lead to:</li>
-            <li><strong>Anorexia:</strong> not eating enough</li>
-            <li><strong>Bulimia:</strong> binge eating then purging</li>
-          </ul>
-          <p style="margin-top:8px; font-size:0.88em;">Healthy approach: increase physical activity + family-based programs</p>
-        </div>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Definition — Asthma</div>
-        <p><strong>Chronic inflammation of the airways.</strong> Increasing in developed countries. 10% of U.S. children have at least one asthma attack. Environmental factors are key.</p>
-        <p style="margin-top:8px;"><strong>Treatment:</strong> injections, inhalers, pills &nbsp;|&nbsp; <strong>Prevention:</strong> proper ventilation, decreased pollution, safe outdoor play spaces</p>
-      </div>
-    </div>
-
-    <hr class="section-divider ch7">
-
-    <!-- BRAIN DEVELOPMENT -->
-    <div class="topic-section">
-      <div class="topic-label ch7">🧠 Brain Development (Ages 7–11)</div>
-
-      <div class="card-grid">
-        <div class="card ch7">
-          <h4>Brain Milestones</h4>
-          <ul>
-            <li>Brain reaches <strong>adult size around age 7</strong></li>
-            <li>Better control of body movements and emotions</li>
-            <li>Prefrontal cortex maturity → better thinking and analyzing</li>
-          </ul>
-        </div>
-        <div class="card ch7">
-          <h4>Automatization</h4>
-          <p>A process where <strong>thoughts and actions are repeated until they become automatic</strong> — less effort required.</p>
-          <p>First step in a sequence causes a <strong>chain reaction</strong>.</p>
-          <p>Examples: reading, multiplication tables, writing your name, speaking a second language</p>
-        </div>
-        <div class="card ch7">
-          <h4>Selective Attention</h4>
-          <p>Ability to <strong>focus on one stimulus</strong> while ignoring others.</p>
-          <p>Improves significantly in middle childhood.</p>
-        </div>
-        <div class="card ch7">
-          <h4>Reaction Time</h4>
-          <p>Improves as brain matures due to <strong>myelination</strong>.</p>
-          <p>Play time is good for brain development!</p>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch7">
-
-    <!-- PIAGET CONCRETE OPERATIONS -->
-    <div class="topic-section">
-      <div class="topic-label ch7">💭 Piaget's Concrete Operations (Ages 7–11)</div>
-
-      <div class="big-concept ch7">
-        <div class="bc-term">Concrete Operational Stage</div>
-        <div class="bc-def">Children can now think <strong>logically about concrete objects</strong> (things they can see and touch). They move past the limitations of preoperational thought.</div>
-      </div>
-
-      <div class="card-grid three">
-        <div class="card ch7">
-          <h4>1️⃣ Classification</h4>
-          <p>Understanding that objects can be <strong>classified into groups</strong>.</p>
-          <p>Example: flowers vs. trees — both are plants, but different categories</p>
-        </div>
-        <div class="card ch7">
-          <h4>2️⃣ Transitive Inference</h4>
-          <p>Around age 7, children can <strong>infer answers</strong> from what they know.</p>
-          <p>Example: If A &gt; B and B &gt; C, then A &gt; C</p>
-        </div>
-        <div class="card ch7">
-          <h4>3️⃣ Seriation</h4>
-          <p>Understanding that things can be <strong>arranged in a series</strong>.</p>
-          <p>Examples: alphabet, number sequences, biggest to smallest</p>
-        </div>
-      </div>
-
-      <div class="memory-trick">
-        <div class="mt-label">🧠 Memory Trick — Concrete Operations</div>
-        <p>Think <strong>CTS</strong>: <strong>C</strong>lassification, <strong>T</strong>ransitive Inference, <strong>S</strong>eriation = "Children Think Smarter"</p>
-      </div>
-    </div>
-
-    <hr class="section-divider ch7">
-
-    <!-- INFORMATION PROCESSING -->
-    <div class="topic-section">
-      <div class="topic-label ch7">💾 Information Processing Theory</div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — 3 Types of Memory</div>
-        <table class="compare-table ch7" style="margin-top:8px;">
-          <thead>
-            <tr><th>Memory Type</th><th>What It Does</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Sensory Memory</strong></td>
-              <td>Takes in incoming information → transfers to working memory</td>
-            </tr>
-            <tr>
-              <td><strong>Working Memory</strong> (Short-Term)</td>
-              <td>Holds <strong>conscious, current information</strong> you're actively using</td>
-            </tr>
-            <tr>
-              <td><strong>Long-Term Memory</strong></td>
-              <td><strong>Limitless</strong> storage — holds memories until retrieval</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch7">
-          <h4>Metacognition</h4>
-          <p><strong>"Thinking about thinking"</strong></p>
-          <p>When you determine <strong>how best to accomplish a task</strong> and make adjustments as needed.</p>
-        </div>
-        <div class="card ch7">
-          <h4>Metamemory</h4>
-          <p>Understanding <strong>how memory works</strong> so you can use it well.</p>
-          <p>Knowing your own memory strengths and weaknesses.</p>
-        </div>
-      </div>
-
-      <div class="memory-trick">
-        <div class="mt-label">🧠 Memory Trick — Meta = "About"</div>
-        <p><strong>Meta</strong>cognition = thinking <strong>about</strong> thinking<br>
-        <strong>Meta</strong>memory = thinking <strong>about</strong> memory<br>
-        "Meta" always means stepping back and thinking about the thing itself!</p>
-      </div>
-    </div>
-
-    <hr class="section-divider ch7">
-
-    <!-- SCHOOL & IQ -->
-    <div class="topic-section">
-      <div class="topic-label ch7">🏫 School &amp; Intelligence</div>
-
-      <div class="card-grid">
-        <div class="card ch7">
-          <h4>Hidden Curriculum</h4>
-          <p><strong>"The unrecognized lessons and values children learn at school"</strong></p>
-          <p>Examples: being grouped by ability, discipline, outside activities, student government</p>
-        </div>
-        <div class="card ch7">
-          <h4>Types of Intelligence Tests</h4>
-          <ul>
-            <li><strong>Aptitude Tests:</strong> measure your <strong>ability to learn</strong></li>
-            <li><strong>Achievement Tests:</strong> measure what you <strong>have already learned</strong></li>
-          </ul>
-        </div>
-        <div class="card ch7">
-          <h4>The Flynn Effect</h4>
-          <p>IQ scores have <strong>steadily increased over the past 100 years</strong>.</p>
-          <p>Why? Better health, better schools, smaller families → all lead to better education.</p>
-        </div>
-        <div class="card ch7">
-          <h4>Piaget vs. Vygotsky (Reminder)</h4>
-          <ul>
-            <li><strong>Piaget:</strong> child learns through <strong>experience</strong></li>
-            <li><strong>Vygotsky:</strong> child learns through <strong>instruction with others</strong></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch7">
-
-    <!-- DEVELOPMENTAL PSYCHOPATHOLOGY -->
-    <div class="topic-section">
-      <div class="topic-label ch7">🔬 Developmental Psychopathology</div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 4 Basic Premises of Developmental Psychopathology</div>
-        <ol style="padding-left:18px; font-size:0.9em; line-height:1.8;">
-          <li>Abnormality is <strong>common</strong></li>
-          <li>Disability <strong>changes over time</strong></li>
-          <li>Adolescence or adulthood may be <strong>better or worse</strong></li>
-          <li>Consider <strong>culture before making a diagnosis</strong></li>
-        </ol>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — Learning Disabilities &amp; Disorders</div>
-        <table class="compare-table ch7" style="margin-top:8px;">
-          <thead>
-            <tr><th>Condition</th><th>Key Characteristics</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Autism</strong></td>
-              <td>Does not communicate well, seems self-absorbed, often scores in mentally retarded range for IQ</td>
-            </tr>
-            <tr>
-              <td><strong>Asperger Syndrome</strong></td>
-              <td>Impaired social skills, <strong>near-normal intelligence</strong>, high-functioning autism</td>
-            </tr>
-            <tr>
-              <td><strong>Pervasive Developmental Disorder</strong></td>
-              <td>Severe disturbance: inadequate communication, social skills, imaginative play. Weakest skill = social cognition (can't read social cues)</td>
-            </tr>
-            <tr>
-              <td><strong>ADHD</strong></td>
-              <td>Inattentive, impulsive, overactive</td>
-            </tr>
-            <tr>
-              <td><strong>Dyslexia</strong></td>
-              <td>Most common learning disability. Difficulty reading. ½ of children with learning disabilities also have poor social skills</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Educational Options for Special Needs</div>
-        <ul>
-          <li><strong>Mainstreaming:</strong> child is included in the <strong>main classroom</strong></li>
-          <li><strong>Resource Room:</strong> child spends <strong>part of the day</strong> in another room with resource teachers</li>
-          <li><strong>Inclusion:</strong> stays in <strong>main classroom with an aide</strong></li>
-        </ul>
-      </div>
-    </div>
-
-  </div><!-- end chapter-body -->
-</div><!-- end ch7 -->
-
-
-<!-- ============================================================ -->
-<!--  CHAPTER 8                                                   -->
-<!-- ============================================================ -->
-<div class="chapter-section" id="ch8">
-  <div class="chapter-header ch8">
-    <div class="chapter-badge">CH. 8</div>
-    <div class="chapter-title-block">
-      <h2>Middle Childhood: Psychosocial Development</h2>
-      <p>Ages 6 to 12 years — Self-esteem, peers, bullying, family, resilience</p>
-    </div>
-  </div>
-  <div class="chapter-body">
-
-    <!-- NATURE OF THE CHILD -->
-    <div class="topic-section">
-      <div class="topic-label ch8">🌱 The Nature of the Child</div>
-
-      <div class="card-grid">
-        <div class="card ch8">
-          <h4>Freud's View (Latency Stage)</h4>
-          <ul>
-            <li>Child is in <strong>latency</strong></li>
-            <li>Emotional and sexual drives are <strong>quieter/dormant</strong></li>
-            <li>Energy used to: advance cognitive skills, assimilate cultural values</li>
-          </ul>
-        </div>
-        <div class="card ch8">
-          <h4>Erikson's Stage: Industry vs. Inferiority</h4>
-          <ul>
-            <li>Children strive to be <strong>competent</strong> in skills their culture values</li>
-            <li>Either become <strong>productive/industrious</strong> OR feel <strong>inadequate/inferior</strong></li>
-            <li>Acquire new skills and new self-understanding</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="big-concept ch8">
-        <div class="bc-term">Industry vs. Inferiority</div>
-        <div class="bc-def">The key question of middle childhood: <strong>"Am I good at things?"</strong> Children who succeed feel industrious. Children who fail feel inferior.</div>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch8">
-          <h4>Self-Esteem Changes</h4>
-          <ul>
-            <li>Children become <strong>more self-critical</strong></li>
-            <li>Self-esteem often <strong>drops</strong> in middle childhood</li>
-            <li>Due to <strong>Social Comparison:</strong> comparing themselves to peers and feeling responsible for their shortcomings</li>
-          </ul>
-        </div>
-        <div class="card ch8">
-          <h4>Epigenetic Perspective</h4>
-          <ul>
-            <li>Genetically driven to master skills needed in adulthood</li>
-            <li>Boys and girls have <strong>different role models</strong> and visions for adulthood</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="memory-trick">
-        <div class="mt-label">🧠 Memory Trick — Erikson's Stages So Far</div>
-        <ul>
-          <li>Early Childhood (Ch. 6): <strong>Initiative vs. Guilt</strong> — "Can I do new things?"</li>
-          <li>Middle Childhood (Ch. 8): <strong>Industry vs. Inferiority</strong> — "Am I good at things?"</li>
-        </ul>
-      </div>
-    </div>
-
-    <hr class="section-divider ch8">
-
-    <!-- PEER GROUP -->
-    <div class="topic-section">
-      <div class="topic-label ch8">👥 The Peer Group</div>
-
-      <div class="card-grid">
-        <div class="card ch8">
-          <h4>Why Peers Matter</h4>
-          <ul>
-            <li>Peers have the <strong>most influence</strong> in forming self-concept</li>
-            <li>Peers teach: self-understanding, how to relate to others</li>
-            <li>Personal <strong>friendships</strong> are even more important than general peer group</li>
-            <li>As children mature, friendships become more important, more intense, more intimate</li>
-          </ul>
-        </div>
-        <div class="card ch8">
-          <h4>Best Friends</h4>
-          <ul>
-            <li>Have similar <strong>backgrounds</strong></li>
-            <li>Have similar <strong>interests</strong></li>
-            <li>Have similar <strong>values</strong></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — Peer Status Types</div>
-        <table class="compare-table ch8" style="margin-top:8px;">
-          <thead>
-            <tr><th>Status</th><th>What It Means</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Neglected</strong></td>
-              <td>Ignored by peers — not necessarily rejected, just overlooked</td>
-            </tr>
-            <tr>
-              <td><strong>Rejected</strong></td>
-              <td>Unpopular most of the time — two types:</td>
-            </tr>
-            <tr>
-              <td>&nbsp;&nbsp;↳ <strong>Aggressive-Rejected</strong></td>
-              <td>Antagonistic and confrontational</td>
-            </tr>
-            <tr>
-              <td>&nbsp;&nbsp;↳ <strong>Withdrawn-Rejected</strong></td>
-              <td>Timid and anxious</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="card ch8" style="margin-top:12px;">
-        <h4>Both Rejected Types Share These Traits:</h4>
-        <ul>
-          <li>Mistrust others' words and actions</li>
-          <li>Are poor listeners</li>
-          <li>Avoid social situations</li>
-          <li>Tend to be clumsy, awkward, socially inept</li>
-        </ul>
-      </div>
-    </div>
-
-    <hr class="section-divider ch8">
-
-    <!-- BULLYING -->
-    <div class="topic-section">
-      <div class="topic-label ch8">🛑 Bullying</div>
-
-      <div class="highlight-box important">
-        <div class="hb-label">🔴 IMPORTANT — Definition of Bullying</div>
-        <p><strong>Repeated, systematic attempts to harm a child through physical, verbal, or social attack.</strong> Seems to be universal. Harms <strong>both the victim AND the aggressor</strong>.</p>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch8">
-          <h4>Who Gets Bullied?</h4>
-          <ul>
-            <li>Both <strong>withdrawn-rejected</strong> and <strong>aggressive-rejected</strong> children</li>
-            <li>Withdrawn-rejected are <strong>especially vulnerable</strong></li>
-            <li><strong>Bully-victims:</strong> children targeted by bullies, usually same gender as bully</li>
-          </ul>
-        </div>
-        <div class="card ch8">
-          <h4>Effects on Bullied Children</h4>
-          <ul>
-            <li>Anxious and depressed</li>
-            <li>Underachieving</li>
-            <li>Damaged self-esteem</li>
-            <li>Painful memories</li>
-          </ul>
-        </div>
-        <div class="card ch8">
-          <h4>3 Factors in Bullying</h4>
-          <ol style="padding-left:18px; font-size:0.9em; line-height:1.7;">
-            <li>Culture</li>
-            <li>Changes in children's social status and behavior</li>
-            <li>Extent and type of bullying</li>
-          </ol>
-        </div>
-        <div class="card ch8">
-          <h4>Origins of Bullying</h4>
-          <ul>
-            <li>May be present <strong>at birth</strong></li>
-            <li>May be in <strong>brain abnormalities</strong></li>
-            <li>Strengthened by: insecure attachment, poor emotional regulation, other deficits</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — Best Way to Stop Bullying</div>
-        <p><strong>Change the social climate within schools.</strong> Teachers AND students must stop it before it begins. It is difficult to change because origins may be biological.</p>
-      </div>
-    </div>
-
-    <hr class="section-divider ch8">
-
-    <!-- FAMILIES -->
-    <div class="topic-section">
-      <div class="topic-label ch8">🏠 Families &amp; Children</div>
-
-      <div class="card-grid">
-        <div class="card ch8">
-          <h4>Family Function</h4>
-          <p>How well a family <strong>nurtures its children to reach their full potential</strong>.</p>
-          <p>Both <strong>nature AND nurture</strong> are important in psychosocial development.</p>
-        </div>
-        <div class="card ch8">
-          <h4>5 Ways Healthy Families Nurture</h4>
-          <ol style="padding-left:18px; font-size:0.9em; line-height:1.7;">
-            <li>Meet <strong>basic needs</strong></li>
-            <li>Encourage <strong>learning</strong></li>
-            <li>Develop <strong>healthy self-esteem</strong></li>
-            <li>Nurture <strong>peer friendships</strong></li>
-            <li>Provide environment of <strong>harmony and stability</strong></li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 Family Structure vs. Family Function</div>
-        <p><strong>Family Structure:</strong> the legal and genetic relationships between family members.</p>
-        <p><strong>Key Point:</strong> Structure does NOT determine function or dysfunction. <strong>Children can thrive in many different family structures.</strong></p>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — 10 Family Structure Types</div>
-        <div class="quick-ref">
-          <span class="qr-pill ch8">1. Extended</span>
-          <span class="qr-pill ch8">2. Nuclear</span>
-          <span class="qr-pill ch8">3. One Parent</span>
-          <span class="qr-pill ch8">4. Blended</span>
-          <span class="qr-pill ch8">5. Grandparents Alone</span>
-          <span class="qr-pill ch8">6. Adoptive</span>
-          <span class="qr-pill ch8">7. Step-Parent</span>
-          <span class="qr-pill ch8">8. Polygamous</span>
-          <span class="qr-pill ch8">9. Same-Sex Parents</span>
-          <span class="qr-pill ch8">10. Foster</span>
-        </div>
-      </div>
-
-      <div class="card-grid">
-        <div class="card ch8">
-          <h4>2 Biggest Factors Impacting Children</h4>
-          <ol style="padding-left:18px; font-size:0.9em; line-height:1.7;">
-            <li><strong>Family income</strong></li>
-            <li><strong>Warmth or conflict</strong> in the home</li>
-          </ol>
-        </div>
-        <div class="card ch8">
-          <h4>Other Factors</h4>
-          <ul>
-            <li>Parenting styles</li>
-            <li>How <strong>isolated or supported</strong> the family is</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <hr class="section-divider ch8">
-
-    <!-- RESILIENCE & STRESS -->
-    <div class="topic-section">
-      <div class="topic-label ch8">💪 Resilience &amp; Coping With Stress</div>
-
-      <div class="big-concept ch8">
-        <div class="bc-term">Resilience</div>
-        <div class="bc-def">A dynamic process encompassing <strong>positive adaptation within the context of significant adversity</strong>. Thought to be somewhat genetic and part of personality.</div>
-      </div>
-
-      <div class="highlight-box remember">
-        <div class="hb-label">⭐ REMEMBER — 6 Factors That Determine How Stress Impacts a Child</div>
-        <ol style="padding-left:18px; font-size:0.9em; line-height:1.8;">
-          <li>Number of <strong>stressors happening together</strong></li>
-          <li>Degree they <strong>affect the child's daily life</strong></li>
-          <li>Child's <strong>interpretation</strong> of the stress</li>
-          <li>Child's <strong>personality</strong></li>
-          <li>Child's <strong>appraisal</strong> (how they evaluate the situation)</li>
-          <li>Impact on <strong>daily routine</strong></li>
-        </ol>
-      </div>
-
-      <div class="highlight-box definition">
-        <div class="hb-label">📖 What Helps a Child Deal With Stress</div>
-        <ul>
-          <li><strong>Support from friends and relatives</strong></li>
-          <li><strong>Pets</strong></li>
-          <li><strong>Religious faith and practice</strong></li>
-        </ul>
-      </div>
-    </div>
-
-  </div><!-- end chapter-body -->
-</div><!-- end ch8 -->
-
-
-<!-- ============================================================ -->
-<!--  MASTER QUICK REFERENCE                                      -->
-<!-- ============================================================ -->
-<div class="chapter-section" id="quickref">
-  <div class="chapter-header" style="background: linear-gradient(135deg, #2c3e50, #4a6fa5); border-radius:16px 16px 0 0;">
-    <div class="chapter-badge" style="background:rgba(255,255,255,0.2);">★</div>
-    <div class="chapter-title-block">
-      <h2>Master Quick Reference — All 4 Chapters</h2>
-      <p>The most important theorists, terms, and comparisons — all in one place</p>
-    </div>
-  </div>
-  <div class="chapter-body">
-
-    <div class="topic-section">
-      <div class="topic-label" style="background:#2c3e50;">🎓 Key Theorists — Who Said What?</div>
-      <table class="compare-table" style="margin-top:8px;">
-        <thead style="background:#2c3e50;">
-          <tr>
-            <th style="background:#2c3e50;">Theorist</th>
-            <th style="background:#2c3e50;">Key Idea</th>
-            <th style="background:#2c3e50;">Chapter</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Piaget</strong></td>
-            <td>Children learn through EXPERIENCE. Preoperational (Ch5) → Concrete Operations (Ch7)</td>
-            <td>Ch 5, 7</td>
-          </tr>
-          <tr>
-            <td><strong>Vygotsky</strong></td>
-            <td>Children learn through INSTRUCTION with others. ZPD + Scaffolding</td>
-            <td>Ch 5</td>
-          </tr>
-          <tr>
-            <td><strong>Erikson</strong></td>
-            <td>Early Childhood: Initiative vs. Guilt | Middle Childhood: Industry vs. Inferiority</td>
-            <td>Ch 6, 8</td>
-          </tr>
-          <tr>
-            <td><strong>Freud</strong></td>
-            <td>Early Childhood: Phallic Stage (Oedipus/Electra) | Middle Childhood: Latency Stage</td>
-            <td>Ch 6, 8</td>
-          </tr>
-          <tr>
-            <td><strong>Baumrind</strong></td>
-            <td>4 Aspects of Parenting + 5 Parenting Styles</td>
-            <td>Ch 6</td>
-          </tr>
-          <tr>
-            <td><strong>Gopnik</strong></td>
-            <td>Theory-Theory: children create theories to explain what they see</td>
-            <td>Ch 5</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="topic-section" style="margin-top:24px;">
-      <div class="topic-label" style="background:#2c3e50;">📊 Piaget's Stages — Side by Side</div>
-      <table class="compare-table" style="margin-top:8px;">
-        <thead>
-          <tr>
-            <th style="background:#e74c3c;">Stage</th>
-            <th style="background:#e74c3c;">Ages</th>
-            <th style="background:#e74c3c;">Key Abilities</th>
-            <th style="background:#e74c3c;">Key Limitations</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Preoperational</strong> (Ch 5)</td>
-            <td>2–6 yrs</td>
-            <td>Language, symbolic thinking, animism</td>
-            <td>Centration, egocentrism, can't conserve</td>
-          </tr>
-          <tr>
-            <td><strong>Concrete Operations</strong> (Ch 7)</td>
-            <td>7–11 yrs</td>
-            <td>Classification, seriation, transitive inference, conservation</td>
-            <td>Can only think logically about concrete things</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="topic-section" style="margin-top:24px;">
-      <div class="topic-label" style="background:#2c3e50;">🔑 Most Important Terms — All Chapters</div>
-      <div class="card-grid">
-        <div class="card gray">
-          <h4>Chapter 5 Key Terms</h4>
-          <ul>
-            <li><strong>Myelination</strong> — insulates nerves, speeds thinking</li>
-            <li><strong>Corpus Callosum</strong> — connects brain halves</li>
-            <li><strong>Prefrontal Cortex</strong> — last to mature, controls impulses</li>
-            <li><strong>Conservation</strong> — substance unchanged by appearance</li>
-            <li><strong>ZPD</strong> — skills done with help but not alone</li>
-            <li><strong>Scaffolding</strong> — structured learning support</li>
-            <li><strong>Overregularization</strong> — over-applying grammar rules</li>
-            <li><strong>Primary/Secondary/Tertiary Prevention</strong></li>
-          </ul>
-        </div>
-        <div class="card gray">
-          <h4>Chapter 6 Key Terms</h4>
-          <ul>
-            <li><strong>Initiative vs. Guilt</strong> — Erikson's early childhood stage</li>
-            <li><strong>Empathy</strong> — understanding others' emotions</li>
-            <li><strong>Antipathy</strong> — dislike/hatred leading to harm</li>
-            <li><strong>Authoritative Parenting</strong> — best outcomes</li>
-            <li><strong>Sociodramatic Play</strong> — acting out stories</li>
-            <li><strong>Phallic Stage</strong> — Freud ages 3–6</li>
-            <li><strong>Oedipus/Electra Complex</strong> — Freud's gender theory</li>
-          </ul>
-        </div>
-        <div class="card gray">
-          <h4>Chapter 7 Key Terms</h4>
-          <ul>
-            <li><strong>Automatization</strong> — repeated until automatic</li>
-            <li><strong>Metacognition</strong> — thinking about thinking</li>
-            <li><strong>Metamemory</strong> — understanding your own memory</li>
-            <li><strong>Flynn Effect</strong> — IQ rising over 100 years</li>
-            <li><strong>Hidden Curriculum</strong> — unrecognized school lessons</li>
-            <li><strong>ADHD</strong> — inattentive, impulsive, overactive</li>
-            <li><strong>Dyslexia</strong> — most common learning disability</li>
-            <li><strong>Mainstreaming/Resource Room/Inclusion</strong></li>
-          </ul>
-        </div>
-        <div class="card gray">
-          <h4>Chapter 8 Key Terms</h4>
-          <ul>
-            <li><strong>Industry vs. Inferiority</strong> — Erikson's middle childhood</li>
-            <li><strong>Latency Stage</strong> — Freud's middle childhood</li>
-            <li><strong>Social Comparison</strong> — comparing self to peers</li>
-            <li><strong>Neglected vs. Rejected</strong> — peer status types</li>
-            <li><strong>Aggressive-Rejected</strong> — confrontational</li>
-            <li><strong>Withdrawn-Rejected</strong> — timid and anxious</li>
-            <li><strong>Resilience</strong> — positive adaptation despite adversity</li>
-            <li><strong>Family Function vs. Structure</strong></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-  </div>
+<!-- SIDEBAR -->
+<div class="site-sidebar">
+  <div class="sidebar-section">Navigation</div>
+  <button class="sl-btn active" id="sl-home" onclick="showPage('home')">🏠 Home</button>
+  <button class="sl-btn" id="sl-sg" onclick="showPage('sg')">📚 Study Guide</button>
+  <button class="sl-btn" id="sl-mt" onclick="showPage('mt')">🧠 Memory Tricks</button>
+  <button class="sl-btn" id="sl-qz" onclick="showPage('qz')">🎓 Practice Quiz</button>
+  <button class="sl-btn" id="sl-ak" onclick="showPage('ak')">📋 Answer Key</button>
+
+  <div class="sidebar-section">Study Guide</div>
+  <button class="sl-sub-btn" onclick="showPage('sg')">🔴 Ch. 5 Body &amp; Mind</button>
+  <button class="sl-sub-btn" onclick="showPage('sg')">🟣 Ch. 6 Psychosocial</button>
+  <button class="sl-sub-btn" onclick="showPage('sg')">🔵 Ch. 7 Body &amp; Mind</button>
+  <button class="sl-sub-btn" onclick="showPage('sg')">🟢 Ch. 8 Psychosocial</button>
+
+  <div class="sidebar-section">Memory Tricks</div>
+  <button class="sl-sub-btn" onclick="showPage('mt')">🔴 Ch. 5 Theorists</button>
+  <button class="sl-sub-btn" onclick="showPage('mt')">🟣 Ch. 6 Theorists</button>
+  <button class="sl-sub-btn" onclick="showPage('mt')">🔵 Ch. 7 Theorists</button>
+  <button class="sl-sub-btn" onclick="showPage('mt')">🟢 Ch. 8 Theorists</button>
+
+  <div class="sidebar-section">Practice Quiz</div>
+  <button class="sl-sub-btn" onclick="showPage('qz'); setQMode('all')">📚 All 259 Questions <span class="sl-badge">259</span></button>
+  <button class="sl-sub-btn" onclick="showPage('qz'); setQMode('tricky')">⚠ Tricky Only <span class="sl-badge">106</span></button>
+  <button class="sl-sub-btn" onclick="showPage('qz'); setQMode('q20')">🎲 Quick 20</button>
+  <button class="sl-sub-btn" onclick="showPage('qz'); setQMode('q40')">🎲 Quick 40</button>
 </div>
 
+<!-- MAIN CONTENT -->
+<div class="main-content">
 
-<!-- ===== FOOTER ===== -->
-<div class="main-footer">
-  <p>Lifespan Development — Chapters 5–8 Study Guide &nbsp;|&nbsp; You've got this! 💪</p>
-  <p style="margin-top:6px; font-size:0.85em; opacity:0.6;">Bring this to your exam. Color-coded by chapter: 🔴 Ch5 · 🟣 Ch6 · 🔵 Ch7 · 🟢 Ch8</p>
-</div>
+  <!-- HOME PAGE -->
+  <div class="page active" id="page-home">
+    <div class="home-hero">
+      <h1>Lifespan Exam 2<br><span>Study Hub</span></h1>
+      <p>Everything you need for Chapters 5–8 in one place.</p>
+      <div class="hero-badges">
+        <span class="hero-badge">📚 Chapters 5–8</span>
+        <span class="hero-badge">🧠 13 Theorists</span>
+        <span class="hero-badge">🎓 259 Practice Questions</span>
+        <span class="hero-badge">⚠ 106 Tricky Questions</span>
+        <span class="hero-badge">📷 Visual Memory Tricks</span>
+      </div>
+      <button class="hero-cta" onclick="showPage('qz'); setQMode('tricky')">⚠ Start with Tricky Questions →</button>
+    </div>
+    <div class="home-tip">
+      ⭐ <strong>TIP:</strong> Start with Tricky Questions — those are the ones you got wrong before. Then review the Memory Tricks for any theories you're unsure about.
+    </div>
+    <div class="home-cards">
+      <div class="home-card blue" onclick="showPage('sg')">
+        <div class="home-card-icon">📚</div>
+        <h3>Study Guide</h3>
+        <p>Complete notes for all 4 chapters. Color-coded, ADHD-friendly, with definitions, examples, memory tricks, and comparison tables.</p>
+        <div class="home-card-tags">
+          <span class="home-tag">Ch. 5 – Early Childhood Body &amp; Mind</span>
+          <span class="home-tag">Ch. 6 – Psychosocial</span>
+          <span class="home-tag">Ch. 7 – Middle Childhood Body &amp; Mind</span>
+          <span class="home-tag">Ch. 8 – Psychosocial</span>
+        </div>
+      </div>
+      <div class="home-card purple" onclick="showPage('mt')">
+        <div class="home-card-icon">🧠</div>
+        <h3>Memory Tricks</h3>
+        <p>AI-generated visual memory cards for every theory and founder. 2 tricks per theorist with images to make concepts stick.</p>
+        <div class="home-card-tags">
+          <span class="home-tag">13 Theorists</span>
+          <span class="home-tag">26 Memory Tricks</span>
+          <span class="home-tag">AI Images</span>
+        </div>
+      </div>
+      <div class="home-card" onclick="showPage('qz')">
+        <div class="home-card-icon">🎓</div>
+        <h3>Practice Quiz</h3>
+        <p>All 259 professor quiz questions with shuffled answers. Tracks your score and flags questions you've gotten wrong before.</p>
+        <div class="home-card-tags">
+          <span class="home-tag">259 Questions</span>
+          <span class="home-tag">106 Tricky</span>
+          <span class="home-tag">Instant Feedback</span>
+        </div>
+      </div>
+      <div class="home-card red" onclick="showPage('ak')">
+        <div class="home-card-icon">📋</div>
+        <h3>Answer Key</h3>
+        <p>All correct answers in one place. Shows what you picked wrong vs. the right answer. Filter by tricky or easy questions.</p>
+        <div class="home-card-tags">
+          <span class="home-tag">Tricky First</span>
+          <span class="home-tag">All 259 Answers</span>
+        </div>
+      </div>
+    </div>
+  </div>
 
+  <!-- STUDY GUIDE PAGE (iframe) -->
+  <div class="page" id="page-sg">
+    <iframe class="iframe-page" id="sg-iframe" src="index.html" title="Study Guide"></iframe>
+  </div>
+
+  <!-- MEMORY TRICKS PAGE (iframe) -->
+  <div class="page" id="page-mt">
+    <iframe class="iframe-page" id="mt-iframe" src="memory_tricks.html" title="Memory Tricks"></iframe>
+  </div>
+
+  <!-- PRACTICE QUIZ PAGE -->
+  <div class="page" id="page-qz">
+    <div class="qz-header">
+      <h2>🎓 Practice Quiz</h2>
+      <p>259 questions from the professor's quizzes. Questions you got wrong before are marked ⚠ Watch Out.</p>
+    </div>
+    <div class="qz-controls">
+      <button class="qz-btn active" id="qbtn-all" onclick="setQMode('all')">📚 All 259</button>
+      <button class="qz-btn red" id="qbtn-tricky" onclick="setQMode('tricky')">⚠ Tricky (106)</button>
+      <button class="qz-btn" id="qbtn-q20" onclick="setQMode('q20')">🎲 Random 20</button>
+      <button class="qz-btn" id="qbtn-q40" onclick="setQMode('q40')">🎲 Random 40</button>
+    </div>
+    <div class="qz-progress">
+      <div class="qz-prog-info">
+        <span id="qz-prog-label">Question 1 of 259</span>
+        <span id="qz-prog-pct">0%</span>
+      </div>
+      <div class="qz-prog-bg">
+        <div class="qz-prog-fill" id="qz-prog-fill" style="width:0%"></div>
+      </div>
+    </div>
+    <div class="qz-scorebar">
+      <span class="qz-pill g" id="qz-correct">✅ Correct: 0</span>
+      <span class="qz-pill r" id="qz-wrong">❌ Wrong: 0</span>
+      <span class="qz-pill p" id="qz-score">📊 Score: —</span>
+    </div>
+    <div class="qz-main">
+      <div id="qz-qa"></div>
+      <div class="qz-done" id="qz-done">
+        <h2>🎉 Quiz Complete!</h2>
+        <div class="qz-done-score" id="qz-done-score">—</div>
+        <p>Great work! Review any questions you missed, then try again.</p>
+        <button class="qz-restart" onclick="restartQuiz()">🔄 Try Again</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANSWER KEY PAGE -->
+  <div class="page" id="page-ak">
+    <div class="ak-header">
+      <h2>📋 Answer Key</h2>
+      <p>All correct answers. Tricky questions (ones you got wrong before) are shown first and highlighted in red.</p>
+    </div>
+    <div class="ak-controls">
+      <button class="ak-btn active" id="akbtn-all" onclick="setAKMode('all')">📚 All 259</button>
+      <button class="ak-btn" id="akbtn-tricky" onclick="setAKMode('tricky')">⚠ Tricky (106)</button>
+      <button class="ak-btn" id="akbtn-easy" onclick="setAKMode('easy')">✅ Got Right</button>
+    </div>
+    <div class="ak-main" id="ak-list"></div>
+  </div>
+
+</div><!-- end main-content -->
+
+<script>
+// ── QUIZ DATA ─────────────────────────────────────────────────────────────
+const QD = [{"q": "A 3-year-old has a harder time catching a ball, whereas a 9-year-old has an easier time catching a ball. One contributing factor for why the 9-year-old has an easier time catching the ball in contrast to the 3-year-old is:", "options": ["decreased reaction time.", "increased stimulus response.", "decreased stimulus response."], "correct": "decreased reaction time.", "student_errors": ["increased reaction time."], "tricky": true}, {"q": "A child can have autistic symptoms for many reasons. This reflects the developmental principle of:", "options": ["comorbidity.", "equifinality.", "psychopathology."], "correct": "equifinality.", "student_errors": ["multifinality."], "tricky": true}, {"q": "A child having an imaginary friend is an example of:", "options": ["intrinsic motivation.", "protective optimism.", "self-control."], "correct": "intrinsic motivation.", "student_errors": ["extrinsic motivation."], "tricky": true}, {"q": "A child's appetite _____ between the ages of 2 and 6.", "options": ["decreases", "stays the same", "increases slightly"], "correct": "decreases", "student_errors": ["increases dramatically"], "tricky": true}, {"q": "A detailed study of Mexican American mothers of preschoolers found that their parenting style was:", "options": ["not identified by Baumrind.", "permissive.", "authoritative."], "correct": "not identified by Baumrind.", "student_errors": ["authoritarian."], "tricky": true}, {"q": "A document for children with special needs that specifies their educational goals is known as a(n):", "options": ["IEP.", "RTI.", "LRE."], "correct": "IEP.", "student_errors": ["IFSP."], "tricky": true}, {"q": "A federally sponsored test in the United States is the:", "options": ["NAEP.", "TIMSS.", "NCLB."], "correct": "NAEP.", "student_errors": ["PIRLS."], "tricky": true}, {"q": "Abby's BMI is in the 79th percentile, which is associated with being:", "options": ["underweight", "obese", "normal weight"], "correct": "normal weight", "student_errors": ["overweight"], "tricky": true}, {"q": "According to Erik Erikson's theory, children in middle childhood tend to judge themselves as either:", "options": ["suppressed or superior.", "industrious or inferior.", "competent or awkward."], "correct": "industrious or inferior.", "student_errors": ["intelligent or stupid."], "tricky": true}, {"q": "According to Erikson's theory, which factor(s) help(s) young children demonstrate initiative?", "options": ["neurological maturity and a longer attention span", "a child's sense of guilt and shame", "a decrease in the child's emotional regulation"], "correct": "neurological maturity and a longer attention span", "student_errors": ["apprenticeship opportunities offered by a child's parents"], "tricky": true}, {"q": "According to Erikson, if 9-year-old Carla is successful in solving her psychosocial conflict, she should be developing a(n) _____ view of herself.", "options": ["emotionally mature", "industrious", "latent"], "correct": "industrious", "student_errors": ["inept", "emotionally mature"], "tricky": true}, {"q": "According to Freud's psychoanalytic theory, little boys cope with the guilt of wanting to kill their fathers by:", "options": ["developing a superego.", "becoming angry with their fathers.", "becoming envious of their father's penis.", "wanting to kill themselves."], "correct": "developing a superego.", "student_errors": ["becoming angry with their fathers."], "tricky": true}, {"q": "According to Freud's psychoanalytic theory, the Electra complex causes girls to:", "options": ["adore their father and resent their mother.", "prefer their mother to their father.", "try to make peace when parents fight."], "correct": "adore their father and resent their mother.", "student_errors": ["resent their father because he has a penis."], "tricky": true}, {"q": "According to Lev Vygotsky's sociocultural framework, every experience after _____ teaches individuals something.", "options": ["birth", "childhood", "adulthood", "adolescence"], "correct": "birth", "student_errors": ["adolescence"], "tricky": true}, {"q": "According to Vygotsky, the internal dialogue that people have with themselves either silently or aloud is referred to as:", "options": ["apprenticeship.", "guided participation.", "private speech."], "correct": "private speech.", "student_errors": ["theory of mind."], "tricky": true}, {"q": "According to Vygotsky, within the context of cognition, language is a tool:", "options": ["to express oneself.", "to advance thought.", "to regulate behavior."], "correct": "to advance thought.", "student_errors": ["to make oneself understood."], "tricky": true}, {"q": "According to theory-theory, children overimitate adults because they:", "options": ["derive pleasure from correctly imitating behaviors of all sorts.", "theorize that the adult will reward them for correct imitation.", "theorize that the irrelevant behavior must be important."], "correct": "theorize that the irrelevant behavior must be important.", "student_errors": ["mindlessly copy everything adults do."], "tricky": true}, {"q": "According to your text, some researchers believe that autism spectrum disorder may be due to:", "options": ["abnormal development of the corpus callosum.", "incomplete axon cords.", "lesions in the prefrontal cortex."], "correct": "abnormal development of the corpus callosum.", "student_errors": ["rigid myelination."], "tricky": true}, {"q": "After seeing her new haircut for the first time, Tamara began crying inconsolably. She cried, \"You turned me into a boy!\" Tamara's statement is an example of:", "options": ["egocentrism.", "symbolic thinking.", "a focus on appearance."], "correct": "a focus on appearance.", "student_errors": ["static thinking."], "tricky": true}, {"q": "Alanna is a nurturing parent and has good communication with her children, whom she never disciplines. Her parenting style is:", "options": ["authoritarian.", "authoritative.", "neglectful.", "permissive."], "correct": "permissive.", "student_errors": ["neglectful."], "tricky": true}, {"q": "All of the following have been identified as problems with diagnosis of and treatment for ADHD EXCEPT:", "options": ["helpful treatment for children who are difficult to parent or teach due to ADHD.", "the diagnosis of typical behavior as ADHD.", "the overuse of medication to treat ADHD."], "correct": "helpful treatment for children who are difficult to parent or teach due to ADHD.", "student_errors": ["high rates of misdiagnosis."], "tricky": true}, {"q": "Although all of the objects of a culture guide children, _____ believed that language is pivotal.", "options": ["Vygotsky", "Ainsworth", "Erikson"], "correct": "Vygotsky", "student_errors": ["Skinner"], "tricky": true}, {"q": "Approximately _____ percent of all U.S. children are currently home-schooled.", "options": ["1", "25", "4"], "correct": "4", "student_errors": ["10"], "tricky": true}, {"q": "As Shawn and his father, Carlos, put together a puzzle for the first time, Carlos begins by showing Shawn how to locate the outside pieces of the puzzle first. Once Shawn starts to get the idea, Carlos gradually withdraws his support, allowing Shawn to take more responsibility. Carlos is demonstrating Vygotsky's concept of:", "options": ["optimal reinforcement.", "overimitation.", "scaffolding."], "correct": "scaffolding.", "student_errors": ["sensorimotor support."], "tricky": true}, {"q": "Brianna understands that her father is crying because his best friend died. This shows that Brianna has developed:", "options": ["a script for crying.", "conservation.", "theory of mind."], "correct": "theory of mind.", "student_errors": ["egocentrism."], "tricky": true}, {"q": "Bruce suffered a brain injury as a result of an automobile accident. His abilities to speak and to process language were severely affected. His injury was to the:", "options": ["amygdala.", "left side of his brain.", "right side of his brain."], "correct": "left side of his brain.", "student_errors": ["prefrontal cortex."], "tricky": true}, {"q": "By the time children are 10 years old, which statement is TRUE?", "options": ["Both boys and girls want to have best friends.", "Girls are more interested than boys in maintaining long-term friendships.", "Mutual loyalty is more important to boys than it is to girls."], "correct": "Both boys and girls want to have best friends.", "student_errors": ["Boys prefer to be popular among peer groups; girls want to have best friends."], "tricky": true}, {"q": "Carl's aggressive behavior could be due to genetic inheritance, exposure to violent media, or living in a violent neighborhood. This reflects the developmental principle of:", "options": ["multifinality.", "equifinality.", "psychopathology."], "correct": "equifinality.", "student_errors": ["comorbidity."], "tricky": true}, {"q": "Child neglect in the United States is _____ times more common than overt abuse.", "options": ["6", "3", "12"], "correct": "3", "student_errors": ["10"], "tricky": true}, {"q": "Deedra lives in a three-generation household with her children and her mother. Which situation is LEAST likely to be true?", "options": ["Deedra has financial stability.", "Deedra is often depressed.", "Deedra's children are disobedient."], "correct": "Deedra has financial stability.", "student_errors": ["Deedra's mother is stressed."], "tricky": true}, {"q": "Diana Baumrind is known for her work on:", "options": ["parenting styles.", "gender roles.", "cognitive stages."], "correct": "parenting styles.", "student_errors": ["types of play."], "tricky": true}, {"q": "Dr. Tess is doing a study to determine how 9-year-olds think. Based on theory, he believes that the 9-year-olds should be able to reason logically about concrete situations\u2014situations that are real, tangible, and visible. Dr. Tess's belief is based on:", "options": ["Jean Piaget's theory of cognitive development.", "the information processing perspective.", "Lev Vygotsky's theory of cognitive development."], "correct": "Jean Piaget's theory of cognitive development.", "student_errors": ["Erik Erikson's theory of psychosocial development."], "tricky": true}, {"q": "Each state in the U.S. selects and educates gifted and talented students. Across the country:", "options": ["the selection and education process can be different.", "the selection process can be different, but the education process is the same.", "the selection and education process is the same."], "correct": "the selection and education process can be different.", "student_errors": ["the selection process is the same, but the education process can be different."], "tricky": true}, {"q": "Executive functioning involves three components:", "options": ["short-term memory, habituation, and theory of mind.", "working memory, cognitive flexibility, and inhibitory control.", "perspective taking, concrete thinking, and cognitive flexibility."], "correct": "working memory, cognitive flexibility, and inhibitory control.", "student_errors": ["information processing, emotional reactivity, and social awareness."], "tricky": true}, {"q": "Family function refers to:", "options": ["how a family cares for its members.", "how the various generations interact.", "how the family's house is constructed."], "correct": "how a family cares for its members.", "student_errors": ["the legal and genetic relationships of people in a household."], "tricky": true}, {"q": "In 1975 the Education of All Handicapped Children Act stipulated that children with special needs must be educated in the:", "options": ["mainstreamed classroom.", "resource room.", "least restrictive environment."], "correct": "least restrictive environment.", "student_errors": ["inclusion classroom."], "tricky": true}, {"q": "In 1980, the dominant idea about resilience was that:", "options": ["nothing inevitably causes harm.", "strengths vary by cultural and national values.", "differential susceptibility means identical stressors can benefit one child and harm another."], "correct": "nothing inevitably causes harm.", "student_errors": ["all children have the same needs for healthy development."], "tricky": true}, {"q": "In _____, the dominant idea about resilience was that communities are responsible for child resilience.", "options": ["2010", "2008", "2015"], "correct": "2015", "student_errors": ["2000"], "tricky": true}, {"q": "In neuroscience terms, neurons have two types of impulses:", "options": ["right\u2013left.", "activate\u2013inhibit.", "in\u2013out."], "correct": "activate\u2013inhibit.", "student_errors": ["myelinate\u2013lateralize."], "tricky": true}, {"q": "In recent years, Finland has gained a great deal of attention for its very successful educational system. Which statement about Finland's educational reform is FALSE?", "options": ["Only the top 3 percent of high school students gain admittance to teachers' colleges.", "Teachers are encouraged to work collaboratively.", "Students are given a series of high-stakes tests at each level."], "correct": "Students are given a series of high-stakes tests at each level.", "student_errors": ["Teachers are encouraged to foster collaboration among students."], "tricky": true}, {"q": "In the United States, less than _____ percent of children under age 11 study a language other than English in school.", "options": ["5", "10", "15"], "correct": "5", "student_errors": ["20"], "tricky": true}, {"q": "Instead of accident prevention, health workers prefer the term:", "options": ["injury control.", "CPR.", "federal laws."], "correct": "injury control.", "student_errors": ["perceptual oversight."], "tricky": true}, {"q": "James sees his friends Evan and Liam playing a quiet game of blocks. James wants to engage in some rough-and-tumble play, so he grabs one of the blocks and runs a few feet away, looking over his shoulder and displaying a play face. How are Evan and Liam likely to respond?", "options": ["They will ignore James and continue playing with their blocks.", "They will chase James and play wrestle.", "They will tell an adult that James disrupted their game."], "correct": "They will chase James and play wrestle.", "student_errors": ["They will cry and demand their block back."], "tricky": true}, {"q": "John is at a toy store and sees a construction set. He asks his dad if he can have it for his birthday. His dad asks him if he thinks he would be able to use it. John reminds his dad that he is good at building with blocks. What does this example demonstrate?", "options": ["John has a positive self-concept.", "John's dad is undermining his initiative.", "John has a sense of shame and doubt."], "correct": "John has a positive self-concept.", "student_errors": ["John needs to prove himself worthy to his father."], "tricky": true}, {"q": "Karla experienced neglect as an infant while her mother suffered from severe depression. The outcome on Karla's development could manifest itself in many different ways. This reflects the developmental principle of:", "options": ["comorbidity.", "multifinality.", "equifinality."], "correct": "multifinality.", "student_errors": ["psychopathology."], "tricky": true}, {"q": "Language shift occurs when _____ leads children to conclude that their first language is inferior to another one.", "options": ["a differentiated self-concept", "adult scaffolding", "theory-theory"], "correct": "theory-theory", "student_errors": ["pragmatic development"], "tricky": true}, {"q": "Lateralization is also called:", "options": ["reverse specialization.", "white matter.", "sidedness."], "correct": "sidedness.", "student_errors": ["myelination."], "tricky": true}, {"q": "Lawrence Kohlberg's concept of preconventional morality involves:", "options": ["the careful consideration of all options.", "trying to gain the approval of others.", "seeking pleasure and avoiding punishment."], "correct": "seeking pleasure and avoiding punishment.", "student_errors": ["an emphasis on laws and social order."], "tricky": true}, {"q": "MOST children with autism spectrum disorder show signs in:", "options": ["adulthood.", "infancy.", "middle childhood."], "correct": "infancy.", "student_errors": ["adolescence."], "tricky": true}, {"q": "MOST developmentalists advocate _____ preschool programs.", "options": ["public", "child-centered", "private"], "correct": "child-centered", "student_errors": ["teacher-directed"], "tricky": true}, {"q": "MOST teacher-directed preschool programs stress:", "options": ["dual-language learning.", "social skills.", "academics."], "correct": "academics.", "student_errors": ["arts and music."], "tricky": true}, {"q": "Maddie, age 4, has recently begun coordinating the two sides of her body more efficiently. This improvement can be attributed to:", "options": ["the growth of her corpus callosum.", "her arms and legs growing longer.", "adequate calcium in her diet."], "correct": "the growth of her corpus callosum.", "student_errors": ["her brain's lateralization."], "tricky": true}, {"q": "Maltreated children suffering from PTSD may show all of the following signs EXCEPT being:", "options": ["easily startled by noise.", "fearful.", "offensive."], "correct": "offensive.", "student_errors": ["quick to attack."], "tricky": true}, {"q": "Michael has struggled with finding employment as an adult. It may be that he comes from a family that included:", "options": ["increased income.", "impaired emotional control.", "more education."], "correct": "impaired emotional control.", "student_errors": ["secure parent-child attachment."], "tricky": true}, {"q": "One of Vygotsky's most influential concepts was the \"zone of proximal development.\" According to this concept,:", "options": ["children can only reach a certain level of intelligence.", "children can master challenging tasks with the help of others.", "there is a certain place in a school where most learning occurs."], "correct": "children can master challenging tasks with the help of others.", "student_errors": ["certain parts of the brain need to be activated during sensitive periods."], "tricky": true}, {"q": "One's mental age divided by one's chronological age and multiplied by 100 results in one's:", "options": ["measure of mastery.", "intelligence quotient.", "achievement quotient."], "correct": "intelligence quotient.", "student_errors": ["proficiency score."], "tricky": true}, {"q": "Originally, a person's mental age and chronological age were factors used to determine his or her:", "options": ["multiple intelligences.", "achievement on the WPPSI.", "intelligence quotient."], "correct": "intelligence quotient.", "student_errors": ["achievement on the WAIS."], "tricky": true}, {"q": "Parents of a typical 5-year-old girl in America are MOST likely to say:", "options": ["\"She isn't eating enough.\"", "\"She eats too much.\"", "\"She is suffering from malnutrition.\""], "correct": "\"She isn't eating enough.\"", "student_errors": ["\"She has no control over her appetite.\""], "tricky": true}, {"q": "Piaget believed that until about age 6, it is difficult for children to think:", "options": ["egocentrically.", "logically.", "about animism."], "correct": "logically.", "student_errors": ["subjectively."], "tricky": true}, {"q": "Preoperational intelligence:", "options": ["allows children to think in symbols.", "is characterized by reversibility of thought.", "relies primarily on children's motor skills and senses."], "correct": "allows children to think in symbols.", "student_errors": ["includes logical reasoning."], "tricky": true}, {"q": "Research indicates that a child who demonstrates positive adaptation in the face of stressors such as poverty and neglect is showing resilience and:", "options": ["will only show resilience if the child's current experiences remain the same.", "will only show resilience if the child's current experiences get worse.", "may or may not show resilience in the future."], "correct": "may or may not show resilience in the future.", "student_errors": ["will always show resilience no matter how the child's life changes."], "tricky": true}, {"q": "Rough-and-tumble play has been associated with the development of the _____ area of the brain since it helps children to regulate their emotions, practice social skills, and strengthen their bodies.", "options": ["prefrontal cortex", "hippocampus", "brain stem"], "correct": "prefrontal cortex", "student_errors": ["frontal lobe"], "tricky": true}, {"q": "Sam wants to wear only name-brand clothes to school and is concerned with having the latest smartphone. This is related to the development of _____ during middle childhood.", "options": ["concrete thinking", "industry", "preoperational thinking"], "correct": "concrete thinking", "student_errors": ["inferiority"], "tricky": true}, {"q": "School buses have flashing lights on them as a form of _____ prevention.", "options": ["quaternary", "tertiary", "secondary"], "correct": "secondary", "student_errors": ["primary"], "tricky": true}, {"q": "Scientists agree that brain development:", "options": ["depends on experience.", "is complete by age 6.", "is the same in all children, gifted and not gifted."], "correct": "depends on experience.", "student_errors": ["reflects unusual patterns in children with various disorders."], "tricky": true}, {"q": "Seven-year-old Iona can arrange ten buttons in order from smallest to largest. Her understanding of _____ allows her to accomplish this.", "options": ["transitive inference", "conservation", "seriation"], "correct": "seriation", "student_errors": ["abstract reasoning"], "tricky": true}, {"q": "Some children in the United States are classified as _____ based on their proficiency in English.", "options": ["ELL", "PIRLS", "TIMSS"], "correct": "ELL", "student_errors": ["NAEP", "PIRLS"], "tricky": true}, {"q": "Stacey is always friendly. When someone tells her a secret she does not tell other friends. She also is helpful and cooperates with others to get class projects done. Other students like working with Stacey. Stacey could be defined as a(n) _____ child.", "options": ["popular", "aggressive-rejected", "spoiled"], "correct": "popular", "student_errors": ["moral"], "tricky": true}, {"q": "The Piagetian period of development that is similar to Lawrence Kohlberg's stage of preconventional morality is:", "options": ["concrete operations.", "the preoperational period.", "formal operations."], "correct": "the preoperational period.", "student_errors": ["the sensorimotor period."], "tricky": true}, {"q": "The average 6-year-old child from a developed nation weighs between _____ pounds.", "options": ["40 and 50", "20 and 30", "50 and 60"], "correct": "40 and 50", "student_errors": ["30 and 40"], "tricky": true}, {"q": "The belief that children's immune systems need to be exposed to viruses and bacteria in order to strengthen them, but that children are overprotected from this exposure, is called the:", "options": ["sterile environment theory.", "spore theory.", "hygiene hypothesis."], "correct": "hygiene hypothesis.", "student_errors": ["immunity hypothesis."], "tricky": true}, {"q": "The fact that some children in middle childhood care for younger children, others do housework, some use power tools, and others are supervised for everything represents:", "options": ["the absence of cultural standards for child rearing.", "cohort and context changes.", "consistency in development."], "correct": "cohort and context changes.", "student_errors": ["variations in developmental processes."], "tricky": true}, {"q": "The family stress model illustrates that:", "options": ["a high income can overcome the effects of stress.", "even a middle-class income cannot overcome the effects of stress.", "the reaction to family poverty is crucial."], "correct": "the reaction to family poverty is crucial.", "student_errors": ["poverty itself is quite harmful to children."], "tricky": true}, {"q": "The field that uses insights into typical development to understand and remediate developmental disorders is developmental:", "options": ["practice.", "psychopathology.", "abnormality."], "correct": "psychopathology.", "student_errors": ["psychology."], "tricky": true}, {"q": "The four dimensions of a parenting style described by Diana Baumrind are warmth, discipline, communication, and:", "options": ["physical contact.", "expectations for maturity.", "supportiveness."], "correct": "expectations for maturity.", "student_errors": ["trust."], "tricky": true}, {"q": "The kind of bully who is the MOST strongly disliked by peers is called a \"____\"; he or she rarely has friends or sympathizers.", "options": ["bully-victim", "modeled bully", "familial bully"], "correct": "bully-victim", "student_errors": ["rejected bully"], "tricky": true}, {"q": "The process through which axons become coated with a fatty substance that speeds up the transmission of nerve impulses is called:", "options": ["action potential.", "myelination.", "lateralization."], "correct": "myelination.", "student_errors": ["transmission."], "tricky": true}, {"q": "The ratio of reported maltreatment cases to substantiated maltreatment cases is:", "options": ["2 to 1", "1 to 1", "5 to 1"], "correct": "5 to 1", "student_errors": ["3 to 1"], "tricky": true}, {"q": "Three girls spread a rumor that 7-year-old Brenda is a bed-wetter who still uses a pacifier. This is an example of _____ aggression.", "options": ["reactive", "instrumental", "relational"], "correct": "relational", "student_errors": ["bullying"], "tricky": true}, {"q": "What factors generally determine whether a child is well liked by his or her peers?", "options": ["culture and race", "culture and cohort", "age and gender"], "correct": "culture and cohort", "student_errors": ["cohort and SES"], "tricky": true}, {"q": "What is the hallmark of prosocial behavior?", "options": ["It is done to hurt another in order to benefit oneself.", "It is done to help another without any benefit for oneself.", "It is a neutral action that does not hurt or benefit anyone."], "correct": "It is done to help another without any benefit for oneself.", "student_errors": ["It is done to promote one's social standing within a group."], "tricky": true}, {"q": "What is the main international test of reading given to students?", "options": ["PIRLS", "Stanford-Binet", "WJ III"], "correct": "PIRLS", "student_errors": ["TIMSS"], "tricky": true}, {"q": "What is the primary advantage of a stepparent household?", "options": ["financial gains", "prolonged family stability", "improved health care coverage"], "correct": "financial gains", "student_errors": ["relationship benefits"], "tricky": true}, {"q": "When Raul, age 3, sees a little boy fall and hurt himself, a look of concern appears on his face. He is probably experiencing:", "options": ["frustration.", "sadness.", "empathy."], "correct": "empathy.", "student_errors": ["fear."], "tricky": true}, {"q": "When child culture conflicts with adult morality, children will:", "options": ["be unable to make decisions.", "align themselves with their peers.", "make their own decisions."], "correct": "align themselves with their peers.", "student_errors": ["listen to what the adults say."], "tricky": true}, {"q": "Which element is important for self-esteem during middle childhood?", "options": ["academic achievement", "teacher admiration", "family income"], "correct": "academic achievement", "student_errors": ["peer status"], "tricky": true}, {"q": "Which is NOT a self-conscious emotion?", "options": ["anger", "shame", "guilt"], "correct": "anger", "student_errors": ["pride"], "tricky": true}, {"q": "Which is NOT one of the types of play identified by Mildred Parten?", "options": ["parallel play", "personal play", "onlooker play"], "correct": "personal play", "student_errors": ["associative play"], "tricky": true}, {"q": "Which of the following factors does NOT facilitate increases in the knowledge base?", "options": ["personal motivation", "past experience", "high intelligence"], "correct": "high intelligence", "student_errors": ["current opportunity"], "tricky": true}, {"q": "Which of the following highlights the \"difference is not deficit\" idea?", "options": ["multifinality", "neurodiversity", "dyslexia"], "correct": "neurodiversity", "student_errors": ["equifinality"], "tricky": true}, {"q": "Which of these is NOT an example of a control process?", "options": ["emotional regulation", "selective attention", "pragmatics"], "correct": "pragmatics", "student_errors": ["metacognition"], "tricky": true}, {"q": "Which statement about exposure to stress is TRUE?", "options": ["High levels of stress activate hormones that are necessary in helping young children to cope.", "Even low to moderate forms of stress interfere with children's day-to-day functioning.", "Some stress, but not too much, aids cognition."], "correct": "Some stress, but not too much, aids cognition.", "student_errors": ["Stress, in any form, is damaging to children's cognitive and social development."], "tricky": true}, {"q": "Which statement about treatment for autism is TRUE?", "options": ["Risperidone has been found to cure autism.", "No biological test is effective in diagnosing autism.", "Some vaccinations can cause autism."], "correct": "No biological test is effective in diagnosing autism.", "student_errors": ["Hyperbaric treatments have been found to be harmful to children with autism spectrum disorders."], "tricky": true}, {"q": "Which statement is FALSE regarding bullying in middle childhood?", "options": ["Boys who are thought to be gay by their peers are likely to be targets of bullies.", "Young boys never bully girls.", "Girl bullies demean shyer, more soft-spoken girls."], "correct": "Young boys never bully girls.", "student_errors": ["Boys are more likely to be bullies than girls."], "tricky": true}, {"q": "Which strategy predicts reading achievement in children from all income levels, languages, and ethnicities?", "options": ["use of digital media apps", "child-directed programs", "code-focused teaching"], "correct": "code-focused teaching", "student_errors": ["daily exposure to the \"Hooked on Phonics\" program"], "tricky": true}, {"q": "Which theorist strongly emphasized the importance of play during childhood?", "options": ["Freud", "Vygotsky", "Pavlov"], "correct": "Vygotsky", "student_errors": ["Skinner"], "tricky": true}, {"q": "Which type of injury prevention begins after an injury and is done to limit the damage caused by the injury?", "options": ["tertiary", "quaternary", "primary"], "correct": "tertiary", "student_errors": ["secondary"], "tricky": true}, {"q": "With respect to child maltreatment, permanency planning is a _____ level of prevention.", "options": ["tertiary", "secondary", "supplemental"], "correct": "tertiary", "student_errors": ["primary"], "tricky": true}, {"q": "Young children have great difficulty with:", "options": ["coping.", "empathy.", "sharing."], "correct": "sharing.", "student_errors": ["fairness."], "tricky": true}, {"q": "Young children usually play BEST with:", "options": ["their peers.", "their younger siblings.", "older children."], "correct": "their peers.", "student_errors": ["their parents."], "tricky": true}, {"q": "Yuri is the mother of 3-year-old Decha. Yuri shows Decha two equal balls of Play-Doh and determines that he views them as both the same. She then rolls one of the balls into a long \"snake\" and asks Decha if the amounts of clay are still the same or if one is different. Decha replies, \"The snake has more Play-Doh now!\" Decha's reply indicates that he does not yet understand:", "options": ["animism.", "symbolic language.", "conservation."], "correct": "conservation.", "student_errors": ["centration."], "tricky": true}, {"q": "_____ is a discipline technique that involves a parent talking to the child and helping the child to understand what he or she did wrong.", "options": ["Induction", "Behaviorism", "Time-out"], "correct": "Induction", "student_errors": ["Psychoanalysis"], "tricky": true}, {"q": "_____ is an advantage in some professions, including those involving creativity and split-second actions.", "options": ["Left lateralization", "Reverse myelination", "Right lateralization"], "correct": "Left lateralization", "student_errors": ["Cross myelination"], "tricky": true}, {"q": "_____ is both a cause and consequence of feeling inferior.", "options": ["Effortful control", "Self-concept", "Social rejection"], "correct": "Social rejection", "student_errors": ["Social comparison"], "tricky": true}, {"q": "_____ is one of the leading theorists of the information-processing perspective.", "options": ["P. A. Silva", "Robert Siegler", "Lev Vygotsky"], "correct": "Robert Siegler", "student_errors": ["Jean Piaget"], "tricky": true}, {"q": "_____ makes children believe that they will be good at anything they try to do.", "options": ["Intrinsic motivation", "Extrinsic motivation", "Protective optimism"], "correct": "Protective optimism", "student_errors": ["Overwhelming pride"], "tricky": true}, {"q": "A 2-year-old human's brain is _____ percent of the adult brain's weight.", "options": ["80", "55", "75", "65"], "correct": "75", "student_errors": [], "tricky": false}, {"q": "A cause can have many final manifestations. This is referred to as:", "options": ["psychopathology.", "equifinality.", "comorbidity.", "multifinality."], "correct": "multifinality.", "student_errors": [], "tricky": false}, {"q": "A child is shown a large box and a small box. The large box contains a 5-pound weight and the small box contains a 10-pound weight. The child picks up the boxes and looks at them closely, and then is asked which weighs more. The child is no longer focused only on appearances, so he answers that the small box weighs more. Jean Piaget would say that this child is in the _____ stage of cognitive development.", "options": ["sensorimotor", "preoperational", "metacognitive", "concrete operational"], "correct": "concrete operational", "student_errors": [], "tricky": false}, {"q": "A child's active play during the childhood years correlates with:", "options": ["increased aggression.", "decreased competitiveness.", "increased peer acceptance.", "increased bullying."], "correct": "increased peer acceptance.", "student_errors": [], "tricky": false}, {"q": "A child's cognitive understanding of sex differences would be his or her:", "options": ["gender schema.", "Oedipal complex.", "superego.", "Electra complex."], "correct": "gender schema.", "student_errors": [], "tricky": false}, {"q": "A child's inability to understand that undoing a sequence of events will bring about the original situation is called:", "options": ["conservation.", "irreversibility.", "symbolic thought.", "concrete operations."], "correct": "irreversibility.", "student_errors": [], "tricky": false}, {"q": "A common food to which young children are allergic is:", "options": ["oats.", "soy.", "bananas.", "rice."], "correct": "soy.", "student_errors": [], "tricky": false}, {"q": "A feeling of dislike or even hatred for another person is called:", "options": ["antipathy.", "antisocial.", "prosocial.", "empathy."], "correct": "antipathy.", "student_errors": [], "tricky": false}, {"q": "A magician's goal is to get the audience to focus on one aspect of his show while he manipulates another. This is easy to do with preoperational children, as they are fooled by their tendency to:", "options": ["think logically.", "equilibrate.", "reverse things in their minds.", "demonstrate centration."], "correct": "demonstrate centration.", "student_errors": [], "tricky": false}, {"q": "A school funded by tuition charges, endowments, and often religious or other nonprofit sponsors is a _____ school.", "options": ["religious", "voucher", "private", "charter"], "correct": "private", "student_errors": [], "tricky": false}, {"q": "A study conducted in the slums of Mumbai, India, found that school age children in _____ families had more psychological disorders than school age children in _____ families.", "options": ["divorced; same-sex", "nuclear; extended", "single-parent; divorced", "extended; nuclear"], "correct": "nuclear; extended", "student_errors": [], "tricky": false}, {"q": "Abbreviations (such as LOL, BTW, and RU) in text messages and e-mails is an example of:", "options": ["grammar.", "informal linguistic code.", "metaphors.", "similes."], "correct": "informal linguistic code.", "student_errors": [], "tricky": false}, {"q": "Abigail is beginning to learn how to write. She can hold a pencil in one hand and steady the paper with her other hand. This new ability to coordinate the duties of her right and left hands is likely due to:", "options": ["adequate calcium in her diet.", "her arms and legs growing longer.", "her brain's lateralization.", "the growth of her corpus callosum."], "correct": "the growth of her corpus callosum.", "student_errors": [], "tricky": false}, {"q": "About _____ percent of students in the U.S. attend private schools.", "options": ["7", "19", "11", "14"], "correct": "11", "student_errors": [], "tricky": false}, {"q": "Abraham has unrealistically high self-esteem. Which is NOT likely a result of this?", "options": ["lower academic achievement", "reduced sense of pride", "increased aggression", "reduced effortful control"], "correct": "reduced sense of pride", "student_errors": [], "tricky": false}, {"q": "According to Jean Piaget, a child between the ages of 6 and 11 can apply logical principles to:", "options": ["questions of social justice and equality.", "chemistry and physics.", "abstractions, such as truth and liberty.", "concrete situations (real, tangible, visible)."], "correct": "concrete situations (real, tangible, visible).", "student_errors": [], "tricky": false}, {"q": "According to Lawrence Kohlberg, _____ is what advances a person's morality.", "options": ["experience", "social development", "ethnicity", "intellectual maturation"], "correct": "intellectual maturation", "student_errors": [], "tricky": false}, {"q": "According to Vygotsky, a child's first guided participation is provided by a mentor who is MOST likely a:", "options": ["classmate.", "parent.", "younger sibling.", "pediatrician."], "correct": "parent.", "student_errors": [], "tricky": false}, {"q": "Achievement tests are to aptitude tests as _____ is to _____.", "options": ["long; short", "intelligence; creativity", "fruit; apple", "knowledge; potential"], "correct": "knowledge; potential", "student_errors": [], "tricky": false}, {"q": "Age 40 is notable because it is the first age at which:", "options": ["lateralization is complete.", "the limbic system begins to override the cortex.", "the frontal lobe fully matures.", "any specific disease overtakes accidents as a cause for human mortality."], "correct": "any specific disease overtakes accidents as a cause for human mortality.", "student_errors": [], "tricky": false}, {"q": "All of the following factors drive children's growing interest in moral issues EXCEPT:", "options": ["empathy.", "education.", "antipathy.", "child culture."], "correct": "antipathy.", "student_errors": [], "tricky": false}, {"q": "Amanda is proud that she is a girl. According to your text, she is likely to", "options": ["desire to be a boy.", "develop an unrealistic self-concept.", "want to have friends that are both boys and girls.", "develop healthy self-esteem."], "correct": "develop healthy self-esteem.", "student_errors": [], "tricky": false}, {"q": "Amber is an extremely timid and anxious 8-year-old girl. Other children seem to dislike her. She appears to be a(n):", "options": ["controversial child.", "aggressive-rejected child.", "neglected child.", "withdrawn-rejected child."], "correct": "withdrawn-rejected child.", "student_errors": [], "tricky": false}, {"q": "Andrew demonstrates warmth and nurturance towards his children. He does not believe in punishment of any sort and does not have any rules for his children. His parenting style is:", "options": ["authoritative.", "authoritarian.", "neglectful.", "permissive."], "correct": "permissive.", "student_errors": [], "tricky": false}, {"q": "As a father, Aiden rates low on nurturance and communication and high on maturity demands. He exhibits the _____ style of parenting.", "options": ["neglectful", "authoritative", "authoritarian", "permissive"], "correct": "authoritarian", "student_errors": [], "tricky": false}, {"q": "Asthma is a disorder caused by _____ the airways.", "options": ["inflammation of", "holes in", "destruction of", "enlargement of"], "correct": "inflammation of", "student_errors": [], "tricky": false}, {"q": "At what age do MOST children with older siblings start developing theory of mind?", "options": ["3 years", "1 year", "2 years", "4 years"], "correct": "3 years", "student_errors": [], "tricky": false}, {"q": "At what age does any specific disease overtake accidents as a cause for human mortality?", "options": ["50", "60", "20", "40"], "correct": "40", "student_errors": [], "tricky": false}, {"q": "Austin's parents neglected him, and the court determined that he needed to be removed from their care while his parents dealt with the issues that led to his neglect. He was placed with his aunt, who provided:", "options": ["day care.", "foster care.", "kinship care.", "adoptive care."], "correct": "kinship care.", "student_errors": [], "tricky": false}, {"q": "Based on what you know about the immaturity of the amygdala in early childhood, what is a likely experience that many young children have?", "options": ["increased susceptibility to disease", "frightening nightmares", "extreme, violent tantrums", "a language delay"], "correct": "frightening nightmares", "student_errors": [], "tricky": false}, {"q": "Between the ages of 2 and 6, a well-nourished child will gain about _____ pounds and grow about _____ inches per year.", "options": ["5.5; 4.5", "5; 6", "4.5; 3", "2; 3"], "correct": "4.5; 3", "student_errors": [], "tricky": false}, {"q": "Brenda's family is experiencing multiple problems, including her mother's illness, her father's loss of employment, and two relatives moving into their home. Despite the stress of home life, Brenda does attend weekly church and feels welcomed by the congregation. Overall, Brenda seems to be doing fairly well despite her home life. Brenda may be:", "options": ["relying on egocentric tendencies.", "hoping to go to college after high school.", "using religion as a source of support.", "indifferent to her family's problems."], "correct": "using religion as a source of support.", "student_errors": [], "tricky": false}, {"q": "By the age of _____ year(s), children are convinced certain toys are appropriate for one gender but not the other.", "options": ["3", "2", "4", "1"], "correct": "4", "student_errors": [], "tricky": false}, {"q": "Caleb has repeatedly been calling Joe names. Caleb also teases Joe about his haircut and his clothes. The type of bullying that Caleb is displaying is:", "options": ["physical.", "relational.", "verbal.", "cyberbullying."], "correct": "verbal.", "student_errors": [], "tricky": false}, {"q": "Children are considered overweight when they have BMIs above the _____ percentile.", "options": ["75th", "65th", "95th", "85th"], "correct": "85th", "student_errors": [], "tricky": false}, {"q": "Children who have peers to actively play with tend to:", "options": ["tattle on their playmates.", "develop physical skills.", "get overwhelmed.", "fight with them"], "correct": "develop physical skills.", "student_errors": [], "tricky": false}, {"q": "Children with a parent who does not have an optimal balance between emotional expression and emotional control may be likely to:", "options": ["struggle with emotional regulation.", "demonstrate characteristics of autism spectrum disorder.", "experience high levels of pride.", "develop a sense of shame."], "correct": "struggle with emotional regulation.", "student_errors": [], "tricky": false}, {"q": "Clarissa's mother has recently remarried. Which behavior is NOT a way in which Clarissa may impede the functioning of her new family structure?", "options": ["Clarissa may fight with friends.", "Clarissa may follow the family rules.", "Clarissa may struggle at school.", "Clarissa may be angry or sad."], "correct": "Clarissa may follow the family rules.", "student_errors": [], "tricky": false}, {"q": "Compared with nuclear families, extended families typically:", "options": ["feature less structure.", "include grandparents.", "are better for children.", "are more chaotic."], "correct": "include grandparents.", "student_errors": [], "tricky": false}, {"q": "Deliberately modifying one's impulses and emotions is referred to as:", "options": ["social comparison.", "effortful control.", "inferiority.", "peer regulation."], "correct": "effortful control.", "student_errors": [], "tricky": false}, {"q": "Demetrius's family recently immigrated to the United States from the Ukraine. After he attended kindergarten, his parents noticed that his English was more fluent than his native language. Demetrius was exhibiting:", "options": ["linguistic egocentrism.", "a vocabulary explosion.", "a language shift.", "accelerated bilingualism."], "correct": "a language shift.", "student_errors": [], "tricky": false}, {"q": "Dr. Stott is conducting a study to determine what 9-year-olds know. Based on theory, he believes that the 9-year-olds will advance in knowledge based on instructions. Dr. Stott's belief is based on:", "options": ["Lev Vygotsky's theory of cognitive development.", "Erik Erikson's theory of psychosocial development.", "Jean Piaget's theory of cognitive development.", "the information processing perspective."], "correct": "Lev Vygotsky's theory of cognitive development.", "student_errors": [], "tricky": false}, {"q": "Each of the following is a general principle of developmental psychopathology EXCEPT:", "options": ["disability does not change year by year.", "diagnosis and treatment reflect the social context.", "life may be better or worse in adulthood.", "abnormality is normal."], "correct": "disability does not change year by year.", "student_errors": [], "tricky": false}, {"q": "Eric has been married before and has two biological children. He has just married Natasha, who has also been married before and has a biological son. Their family is an example of a _____ family.", "options": ["nuclear", "stepparent", "traditional", "polygamous"], "correct": "stepparent", "student_errors": [], "tricky": false}, {"q": "Erik is excitable, impulsive, and very energetic. He also has great difficulty concentrating. He MOST likely has:", "options": ["mental retardation.", "attention-deficit/hyperactivity disorder.", "a sensory deficit.", "childhood schizophrenia."], "correct": "attention-deficit/hyperactivity disorder.", "student_errors": [], "tricky": false}, {"q": "Extended families are often:", "options": ["poor.", "conflicted.", "neither poor nor conflicted.", "both poor and conflicted."], "correct": "both poor and conflicted.", "student_errors": [], "tricky": false}, {"q": "Ezra is 3 years old. He ignores people when they are in the room, and if people speak to him he does not make eye contact. He also will not initiate communication, but rather just repeats what someone has said. Finally, Ezra plays with a spinning top for hours. He just spins it, watches it, and when it stops spins it again. Ezra may be showing signs of:", "options": ["bipolar disorder.", "autism.", "a learning disability.", "ADHD."], "correct": "autism.", "student_errors": [], "tricky": false}, {"q": "Family structure refers to:", "options": ["the way in which a family raises its children.", "the legal and genetic relationships of people in a household.", "how the family's house is constructed.", "how the various generations interact."], "correct": "the legal and genetic relationships of people in a household.", "student_errors": [], "tricky": false}, {"q": "Far more children die from ____ than from any specific disease.", "options": ["obesity", "violence", "lead poisoning", "medical errors"], "correct": "violence", "student_errors": [], "tricky": false}, {"q": "For an English-speaking child, which word pair is especially difficult to understand?", "options": ["teacher/friend", "mommy/daddy", "mine/yours", "here/there"], "correct": "here/there", "student_errors": [], "tricky": false}, {"q": "Four-year-old Amelia wants to play with her brother Tom's trucks. Tom is 6, and he tells her she can't play with them because she's a girl. Tom's refusal is based on his:", "options": ["androgyny.", "Oedipus complex.", "gender schema.", "humanism."], "correct": "gender schema.", "student_errors": [], "tricky": false}, {"q": "Four-year-old Colin thinks a tall 20-year-old man is older than a short 40-year-old man. Which Piagetian error characterizes Colin's thinking?", "options": ["static thinking", "symbolic thinking", "a focus on appearance", "egocentrism"], "correct": "a focus on appearance", "student_errors": [], "tricky": false}, {"q": "How do abused children come to view other people?", "options": ["as uninteresting and difficult to understand", "as kind and nurturing, in contrast to their abuser's behavior", "as amusing and appealing", "as hostile and ready to take advantage of them"], "correct": "as hostile and ready to take advantage of them", "student_errors": [], "tricky": false}, {"q": "How long it takes to respond to a stimulus is referred to as:", "options": ["unconditioned response.", "stimulus response.", "reaction time.", "waiting period."], "correct": "reaction time.", "student_errors": [], "tricky": false}, {"q": "Howard Gardner proposed that:", "options": ["IQ tests are the best way to measure intelligence.", "there are multiple intelligences.", "everyone is equal in all types of intelligence.", "there is only one intelligence."], "correct": "there are multiple intelligences.", "student_errors": [], "tricky": false}, {"q": "In childhood, how children react to a serious stressor depends primarily on:", "options": ["accumulated stressors.", "whether the stressor affects other siblings too.", "whether the stressor is economic.", "what the stressor is."], "correct": "accumulated stressors.", "student_errors": [], "tricky": false}, {"q": "In most nations other than the United States, _____ make(s) decisions regarding public education.", "options": ["religious institutions", "parents", "local jurisdictions", "the central government"], "correct": "the central government", "student_errors": [], "tricky": false}, {"q": "In order to be substantiated child maltreatment, _____ must be verified by the authorities.", "options": ["sexual abuse", "multiple incidences", "abuse or neglect", "abandonment"], "correct": "abuse or neglect", "student_errors": [], "tricky": false}, {"q": "In terms of early childhood learning, research has found that if the home educational quality is poor, then:", "options": ["a child-centered program will be more beneficial than another approach.", "day care will be more beneficial than preschool.", "a quality preschool is especially beneficial.", "attendance at preschool is detrimental."], "correct": "a quality preschool is especially beneficial.", "student_errors": [], "tricky": false}, {"q": "In the U.S., about one father in _____ has physical custody of his children and raises them without their mother or a new wife.", "options": ["fifty", "five", "twenty-five", "fifteen"], "correct": "twenty-five", "student_errors": [], "tricky": false}, {"q": "In the United States, low-income children are offered a free preschool education through:", "options": ["the Public Broadcasting System.", "the Women, Infants, and Children Program.", "the War on Poverty.", "Head Start."], "correct": "Head Start.", "student_errors": [], "tricky": false}, {"q": "Ingrid is taking the PIRLS, which is the main international test of:", "options": ["creative problem solving.", "reading.", "IQ.", "science and math."], "correct": "reading.", "student_errors": [], "tricky": false}, {"q": "Irreversibility refers to the preoperational child's tendency to:", "options": ["focus on something other than appearances.", "believe that what has been done cannot be undone.", "use deductive reasoning to solve a problem.", "engage in centration when another solution is needed."], "correct": "believe that what has been done cannot be undone.", "student_errors": [], "tricky": false}, {"q": "James and Jeanette are brother and sister who live with their biological parents. They live in a(n) _____ family.", "options": ["nuclear", "blended", "foster", "extended"], "correct": "nuclear", "student_errors": [], "tricky": false}, {"q": "Janet is reading a storybook aloud to her 2-year-old daughter, Abigail. Abigail's father says, \"Why are you bothering? It's not like she's going to learn to read from that.\" What would you tell Abigail's father about reading to preschoolers?", "options": ["He's right; children whose parents read aloud to them too early lose interest in books.", "He's wrong; children whose parents read to them as preschoolers tend to be better readers in elementary school.", "He's wrong; children whose parents read to them by age 2 are skilled readers by age 4.", "He's right; it doesn't matter whether parents read to their preschoolers."], "correct": "He's wrong; children whose parents read to them as preschoolers tend to be better readers in elementary school.", "student_errors": [], "tricky": false}, {"q": "Janice's parents are wealthy. When she was a child they pressured her to excel. This may lead Janice to engage in all of the following behaviors EXCEPT:", "options": ["poor academic performance.", "maternal care.", "drug abuse.", "delinquency."], "correct": "maternal care.", "student_errors": [], "tricky": false}, {"q": "Jefferson High School has a student council to guarantee student representation in school affairs. Sam, a senior, has learned that the administration of this high school wants obedience. Obedience at Sam's school is an example of a hidden:", "options": ["curriculum.", "assumption.", "value.", "agenda."], "correct": "curriculum.", "student_errors": [], "tricky": false}, {"q": "Jim is close with his father. Which of the following are they NOT likely to engage in together?", "options": ["physical care", "dialogue", "shared activities", "discussion"], "correct": "physical care", "student_errors": [], "tricky": false}, {"q": "Jobe told his grandma, \"I catched two mouses in a trap.\" Jobe's speech errors are an example of:", "options": ["literal translation.", "egocentric speech.", "past imperfect tense.", "overregularization."], "correct": "overregularization.", "student_errors": [], "tricky": false}, {"q": "Knowledge of _____ is essential for learning how to speak, read, and write.", "options": ["grammar", "code-switching", "social gestures", "pragmatics"], "correct": "grammar", "student_errors": [], "tricky": false}, {"q": "Learning Circle Preschool emphasizes individual pride and achievement while focusing on teaching young children literacy-related tasks. Learning Circle's approach seems to MOST closely resemble a(n) _____ program.", "options": ["Reggio Emilia", "bilingual", "Montessori", "intervention"], "correct": "Montessori", "student_errors": [], "tricky": false}, {"q": "Lee runs around the classroom, can't seem to sit still or concentrate, and is easily excited. With which disorder might Lee be diagnosed?", "options": ["mental retardation", "childhood schizophrenia", "attention-deficit/hyperactivity disorder", "a sensory deficit"], "correct": "attention-deficit/hyperactivity disorder", "student_errors": [], "tricky": false}, {"q": "Leroy is in a teacher-directed preschool. Which activity would his parents NOT expect him to be doing?", "options": ["working on a long-term individual project about birds", "forming the letter M in a tray filled with shaving cream", "gluing pieces of macaroni on a paper plate to form a number", "listening to a story read aloud during circle time"], "correct": "working on a long-term individual project about birds", "student_errors": [], "tricky": false}, {"q": "Lev Vygotsky might argue that all of the following could be an instructor to a 6-year-old child EXCEPT:", "options": ["a 3-year-old sibling.", "a grandparent.", "an art teacher.", "a 10-year-old friend."], "correct": "a 3-year-old sibling.", "student_errors": [], "tricky": false}, {"q": "Lev Vygotsky viewed _____ as being crucial to children's development of skills and knowledge.", "options": ["passive learning", "exploration", "independence", "instruction"], "correct": "instruction", "student_errors": [], "tricky": false}, {"q": "MOST bullies pick on:", "options": ["people they barely know.", "members of the other sex.", "members of their own sex.", "their little brothers and sisters."], "correct": "members of their own sex.", "student_errors": [], "tricky": false}, {"q": "Many developmentalists are concerned that modern children spend too little time:", "options": ["playing alone.", "imitating adults.", "engaged in active play.", "engaging in parallel play."], "correct": "engaged in active play.", "student_errors": [], "tricky": false}, {"q": "Many developmentalists believe that _____ is the most productive as well as the most enjoyable activity that children undertake.", "options": ["drawing", "play", "watching digital media", "preschool"], "correct": "play", "student_errors": [], "tricky": false}, {"q": "Marla and Claire are 3-year-olds at free play in their preschool. Marla has a lacy apron tied around her head like a wedding veil, and Claire has a sheer curtain tied over her shoulders like a cape. Each of them is holding a wand\u2014one is a stick with a star on the end, and the other is a long Tinker Toy stick with one wheel connector at the end. When asked what they're doing, Marla says, \"We're playing fairy. We're both fairies.\" What kind of play are they engaging in?", "options": ["rough-and-tumble play", "sociodramatic play", "bullying play", "parallel play"], "correct": "sociodramatic play", "student_errors": [], "tricky": false}, {"q": "Mastery of pragmatics allows children to change styles of speech, or \"codes,\" depending on the audience. What code are children likely to use with their teachers?", "options": ["extreme code", "informal code", "moderate code", "formal code"], "correct": "formal code", "student_errors": [], "tricky": false}, {"q": "Maturation of the _____ is crucial to the development of theory of mind.", "options": ["amygdala", "prefrontal cortex", "hypothalamus", "limbic system"], "correct": "prefrontal cortex", "student_errors": [], "tricky": false}, {"q": "Melissa has an IQ score of 135. According to the distribution of IQ scores, Melissa's IQ falls into what category?", "options": ["average", "slow learner", "gifted", "superior"], "correct": "gifted", "student_errors": [], "tricky": false}, {"q": "Metacognition is:", "options": ["the process of putting information into long-term memory.", "thinking about thinking.", "the process of recalling information.", "the ability to process multiple stimuli."], "correct": "thinking about thinking.", "student_errors": [], "tricky": false}, {"q": "Mildred Parten described play as:", "options": ["intrinsic.", "neurotypical.", "extrinsic.", "immature."], "correct": "intrinsic.", "student_errors": [], "tricky": false}, {"q": "Monica is in the third grade but reads at the level of a preschooler. Monica's teacher thinks that she reverses letters and may have:", "options": ["dyslexia.", "dyscalculia.", "autism spectrum disorder.", "ADHD."], "correct": "dyslexia.", "student_errors": [], "tricky": false}, {"q": "Most nations have exhibited substantial increases in IQ scores during the past century. This phenomenon is called the:", "options": ["Brain Leap.", "Flynn Effect.", "Intelligence Surge.", "Stanford Swell."], "correct": "Flynn Effect.", "student_errors": [], "tricky": false}, {"q": "Mr. and Mrs. Scott want to instill a sense of intrinsic motivation in their 5-year-old daughter Yin. Yin brings home a drawing of her school and classroom. How should the Scotts respond?", "options": ["\"You really should have worked harder on this.\"", "\"Why didn't you color your picture?\"", "\"You really worked hard on this drawing!\"", "\"Wow! You are the best artist at school!\""], "correct": "\"You really worked hard on this drawing!\"", "student_errors": [], "tricky": false}, {"q": "New concepts are BEST learned when they are connected to:", "options": ["a child-centered curriculum.", "current events.", "what is already known about a subject.", "a teacher-directed curriculum."], "correct": "what is already known about a subject.", "student_errors": [], "tricky": false}, {"q": "Nicole is a 3-year-old who is working on a craft project at preschool. She has to be repeatedly reminded to sit still, to continue working on the craft, and to stop grabbing her peers' supplies. What is the MOST likely explanation for Nicole's behavior?", "options": ["She is displaying normal lack of impulse control.", "She has ADHD.", "She is not yet mature enough to be in preschool.", "She is not artistically inclined."], "correct": "She is displaying normal lack of impulse control.", "student_errors": [], "tricky": false}, {"q": "Nine-year-old Brandon has no problem understanding that the 20-year-old woman who sometimes stays with him is both a student and a babysitter. According to Piaget, this is because Brandon's thinking has moved beyond:", "options": ["object permanence.", "overregularization.", "centration.", "conservation."], "correct": "centration.", "student_errors": [], "tricky": false}, {"q": "Nine-year-old David writes, \"My brother eats like a hungry pig.\" This statement demonstrates his understanding of:", "options": ["syntax.", "simile.", "a second language.", "logic."], "correct": "simile.", "student_errors": [], "tricky": false}, {"q": "Obesity has increased because it is common for:", "options": ["babies to be breast-fed.", "children to walk to school.", "young children to watch TV and drink soda.", "young children to attend preschool."], "correct": "young children to watch TV and drink soda.", "student_errors": [], "tricky": false}, {"q": "One criticism of Diana Baumrind's classification of parenting styles is that she:", "options": ["considered children's temperamental differences.", "overlooked the fact that most authoritative parents are lax in discipline.", "focused more on parental attitudes than on the daily interactions between parent and child.", "did not realize that many permissive parents love their children."], "correct": "focused more on parental attitudes than on the daily interactions between parent and child.", "student_errors": [], "tricky": false}, {"q": "One of the benefits of children having imaginary friends is that:", "options": ["parents can use the imaginary friend to convince their child to obey.", "the child will always be happy because he has someone to talk to at all times.", "the child has an intrinsic motivation to converse with imaginary friends.", "there is less pressure to develop friendships with real peers."], "correct": "the child has an intrinsic motivation to converse with imaginary friends.", "student_errors": [], "tricky": false}, {"q": "One study of 807 mistreated children found that as adults, they had a higher risk of being _____ than their same-sex peers from the same ethnicity, neighborhood, and SES.", "options": ["unemployed", "diabetic", "accident prone", "deaf"], "correct": "unemployed", "student_errors": [], "tricky": false}, {"q": "Only after a child has developed theory of mind can he or she:", "options": ["feel anger.", "offer comfort to a crying playmate.", "tell a lie.", "take turns sharing."], "correct": "tell a lie.", "student_errors": [], "tricky": false}, {"q": "Over the past few decades, the rates of ADHD have _____ in the United States.", "options": ["remained stable", "not been measured", "decreased", "increased"], "correct": "increased", "student_errors": [], "tricky": false}, {"q": "Over time, the consequences of bullying:", "options": ["may lead to problems primarily for the victims.", "typically vanish by the time children enter high school.", "may lead to problems primarily for the bullies themselves.", "may lead to problems for the bullies and their victims."], "correct": "may lead to problems for the bullies and their victims.", "student_errors": [], "tricky": false}, {"q": "Overregularization occurs because children:", "options": ["tend to regress briefly before progressing to new forms of language.", "assume that the language is less regular than it actually is.", "assume their language always follows the rules they already know.", "have no understanding of past, present, and future verb tenses."], "correct": "assume their language always follows the rules they already know.", "student_errors": [], "tricky": false}, {"q": "Parental pressure for children to excel may be related to:", "options": ["both externalizing and internalizing problems.", "internalizing problems.", "neither externalizing nor internalizing problems.", "externalizing problems."], "correct": "both externalizing and internalizing problems.", "student_errors": [], "tricky": false}, {"q": "Physical activity can benefit children in all of the following ways EXCEPT by improving:", "options": ["oral health practices.", "academic achievement.", "mental health.", "overall physical health."], "correct": "oral health practices.", "student_errors": [], "tricky": false}, {"q": "Play that mimics aggression through wrestling, chasing, or grabbing, but is not intended to harm, is called \"_____ play.\"", "options": ["bullying", "rough-and-tumble", "parallel", "sociodramatic"], "correct": "rough-and-tumble", "student_errors": [], "tricky": false}, {"q": "Professor Weyes believes that people's brains work very much like a computer in terms of input, operations, and output. The professor believes in:", "options": ["Lev Vygotsky's theory of cognitive development.", "the information-processing perspective.", "Jean Piaget's theory of cognitive development.", "Erik Erikson's theory of psychosocial development."], "correct": "the information-processing perspective.", "student_errors": [], "tricky": false}, {"q": "Research shows that a child is MOST likely to be a victim of bullying if the child is:", "options": ["liked by peers.", "withdrawn-rejected.", "aggressive-rejected.", "\"under the radar\"."], "correct": "withdrawn-rejected.", "student_errors": [], "tricky": false}, {"q": "Retribution as a punishment for a transgression involves:", "options": ["restoring what was lost.", "praising the transgressor.", "hurting the transgressor.", "defining what was lost."], "correct": "hurting the transgressor.", "student_errors": [], "tricky": false}, {"q": "Robert Siegler has studied the day-by-day details of children's cognition in math. He has found that children:", "options": ["do not understand math knowledge and strategies until they are in adolescence.", "gradually acquire math knowledge and strategies.", "suddenly grasp the logic of the number system.", "already understand all they need to know about math by 3 years of age."], "correct": "gradually acquire math knowledge and strategies.", "student_errors": [], "tricky": false}, {"q": "School-age children would MOST admire:", "options": ["Gavin, who spends most of his free time with adults.", "Thomas, whose mother kisses him good-bye at school.", "Cheyenne, who is the third-grade teacher's favorite.", "Carla, who was punished for not telling the teacher who threw a paper airplane."], "correct": "Carla, who was punished for not telling the teacher who threw a paper airplane.", "student_errors": [], "tricky": false}, {"q": "Shawn has the ability to talk informally with his friends and more formally to his teachers during class. Clearly Shawn understands the:", "options": ["automatized view of social interaction.", "control processes of regulation.", "pragmatics of his language.", "metacognitive aspects of intellect."], "correct": "pragmatics of his language.", "student_errors": [], "tricky": false}, {"q": "Stephanie spends hours at a time playing with her doll, Emma. She gives Emma a bath, dresses her, feeds her, and pretends to change her diaper. Stephanie is _____ to play with Emma.", "options": ["intensively driven", "extensively motivated", "intrinsically motivated", "extrinsically motivated"], "correct": "intrinsically motivated", "student_errors": [], "tricky": false}, {"q": "Tamy, Marla, and Maria are playing dress-up. They are all princesses and have built a castle out of cardboard boxes and colored paper. What type of play are the three girls engaging in?", "options": ["bullying play", "sociodramatic play", "parallel play", "rough-and-tumble play"], "correct": "sociodramatic play", "student_errors": [], "tricky": false}, {"q": "The MOST common discipline technique for a child's misbehavior that North American parents use with preschool children is:", "options": ["time-outs.", "reasoning and disappointment.", "removing children's playthings.", "blaming themselves."], "correct": "time-outs.", "student_errors": [], "tricky": false}, {"q": "The MOST common type of family for 6- to 11-year-olds in the United States is the:", "options": ["single-parent family.", "extended family.", "nuclear family.", "blended family."], "correct": "nuclear family.", "student_errors": [], "tricky": false}, {"q": "The TIMSS tests:", "options": ["practical intelligence.", "learning ability.", "science and math achievement.", "reading."], "correct": "science and math achievement.", "student_errors": [], "tricky": false}, {"q": "The ability to play \"Simon Says\" successfully appears to be directly related to the development of the _____ cortex.", "options": ["posterior", "parietal", "striate", "prefrontal"], "correct": "prefrontal", "student_errors": [], "tricky": false}, {"q": "The approach to teaching a second language in which children are taught all school subjects entirely in that second language is referred to as the _____ approach.", "options": ["heritage language", "ELL", "immersion", "additive bilingual"], "correct": "immersion", "student_errors": [], "tricky": false}, {"q": "The bilingual brain may provide some resistance to:", "options": ["neurocognitive disorders due to Alzheimer's disease.", "autism spectrum disorders.", "depression and anxiety.", "learning disabilities like dyslexia."], "correct": "neurocognitive disorders due to Alzheimer's disease.", "student_errors": [], "tricky": false}, {"q": "The crucial element in Lawrence Kohlberg's assessment of moral stages is:", "options": ["the age of the respondent.", "what the person answers.", "the reason why an answer was chosen.", "why the person chooses to participate."], "correct": "the reason why an answer was chosen.", "student_errors": [], "tricky": false}, {"q": "The health habits that children develop during the middle childhood years are:", "options": ["related to their health in adolescence, but unrelated to their health in adulthood.", "related to their health in adolescence and adulthood.", "unrelated to their health in adolescence and adulthood.", "unrelated to their health in adolescence, but related to their health in adulthood."], "correct": "related to their health in adolescence and adulthood.", "student_errors": [], "tricky": false}, {"q": "The idea that each person has neurological strengths and weaknesses that should be appreciated is known as:", "options": ["multifinality.", "dyslexia.", "neurodiversity.", "equifinality."], "correct": "neurodiversity.", "student_errors": [], "tricky": false}, {"q": "The quality of resilience is dynamic, which means that it:", "options": ["may change over time.", "is always present in the same way.", "can be either a positive or negative adaptation.", "reflects successful coping with minor adversities."], "correct": "may change over time.", "student_errors": [], "tricky": false}, {"q": "The structures, rules, and techniques used to communicate meaning in language are called:", "options": ["theory-theory.", "logical extensions.", "grammar.", "inflections."], "correct": "grammar.", "student_errors": [], "tricky": false}, {"q": "To reduce the impact of divorce on children, which of the following should take place?", "options": ["Both parents should quickly remarry and move to new communities to allow children to start fresh.", "Parents should stay in their marriages regardless of the circumstances, avoiding divorce at all costs.", "Transitions should be minimized.", "Only one parent should stay in the children's lives for the first few years."], "correct": "Transitions should be minimized.", "student_errors": [], "tricky": false}, {"q": "Today's children spend more time _____ than playing outdoors.", "options": ["participating in solitary play", "using electronic media", "engaged in indoor sociodramatic play", "reading books"], "correct": "using electronic media", "student_errors": [], "tricky": false}, {"q": "Two-year-old Avia repeatedly exclaims \"Me do it!\" when her mother tries to help her. Although this behavior is frustrating, her mother understands that doing things independently will develop Avia's sense of:", "options": ["integrity.", "initiative.", "trust.", "emotional regulation."], "correct": "initiative.", "student_errors": [], "tricky": false}, {"q": "Viki decides not to tell the teacher that her classmate Ian is cheating on the math exam because she is afraid the other kids will call her a snitch. This is an example of Lawrence Kohlberg's _____ stage of moral development.", "options": ["premoral", "postconventional", "conventional", "preconventional"], "correct": "conventional", "student_errors": [], "tricky": false}, {"q": "Wayne was doing a class report on asthma and learned that several factors may contribute to its development, including all of the following EXCEPT:", "options": ["alleles.", "airtight windows.", "sunlight.", "carpets."], "correct": "sunlight.", "student_errors": [], "tricky": false}, {"q": "What is the first stage of moral reasoning in Lawrence Kohlberg's theory?", "options": ["preconventional", "unconventional", "postconventional", "conventional"], "correct": "preconventional", "student_errors": [], "tricky": false}, {"q": "What is the primary international test of science and math?", "options": ["SAT", "IATS", "PIRLS", "TIMSS"], "correct": "TIMSS", "student_errors": [], "tricky": false}, {"q": "What period is the prime time for moral development?", "options": ["late childhood", "middle childhood", "early childhood", "early adulthood"], "correct": "middle childhood", "student_errors": [], "tricky": false}, {"q": "What was Maria Montessori's objective when she created her preschool?", "options": ["creative expression", "individual achievement", "obedience to a teacher", "the development of math skills"], "correct": "individual achievement", "student_errors": [], "tricky": false}, {"q": "When Rianna was 11 months old, she was injured in a car crash. She was in a coma for almost a year and then spent many months of recovery from a brain injury. By her third birthday, although she is making good process, she has not yet spoken, and her parents are fearful that she will never speak. The doctors, however, feel confident that Rianna will learn to speak. This is because the first four years are not a _____ for language learning.", "options": ["sensitive period", "developmental task", "critical period", "dynamic system"], "correct": "critical period", "student_errors": [], "tricky": false}, {"q": "When capable of concrete operational thought, children:", "options": ["can apply their reasoning to real, tangible situations.", "are limited to intuitive, perceptual focusing.", "can reason about abstractions.", "are likely to be misled by appearances."], "correct": "can apply their reasoning to real, tangible situations.", "student_errors": [], "tricky": false}, {"q": "When children hear a new word in a familiar context, they can simply add the word to the general category without fully understanding the word. This is called:", "options": ["lexical addition.", "categorical embellishment.", "vocabulary expansion.", "fast-mapping."], "correct": "fast-mapping.", "student_errors": [], "tricky": false}, {"q": "When parents expect unquestioning obedience from their children, their parenting style is labeled:", "options": ["tyrannical.", "authoritarian.", "dictatorial.", "authoritative."], "correct": "authoritarian.", "student_errors": [], "tricky": false}, {"q": "When shown a novel object and told that it is called a \"wug,\" preschoolers know that two of those objects would be two \"wugs.\" This ability to correctly add an \u2013s when pluralizing is evidence of their proper use of:", "options": ["grammar.", "logical extensions.", "theory-theory.", "inflections."], "correct": "grammar.", "student_errors": [], "tricky": false}, {"q": "Which activity, when a daily part of a child's life, is MOST associated with health problems later in life, such as obesity?", "options": ["having several hours of screen time a day", "playing about 1 hour of video games", "eating three meals each day", "playing outside for over an hour"], "correct": "having several hours of screen time a day", "student_errors": [], "tricky": false}, {"q": "Which behavior is NOT a prosocial value that exists in early childhood?", "options": ["not hurting others intentionally", "cooperating with other children", "caring for close family members", "helping peers with school work"], "correct": "helping peers with school work", "student_errors": [], "tricky": false}, {"q": "Which child is MOST likely to have the best-developed theory of mind?", "options": ["Ivy, age 5, who is the oldest of three children", "Brianna, age 4, who is an only child", "Thomas, age 3\u00bd, who has two older siblings", "Boris, age 3\u00bd, who has a twin sister"], "correct": "Thomas, age 3\u00bd, who has two older siblings", "student_errors": [], "tricky": false}, {"q": "Which country has the highest educational gap between high- and low-income children?", "options": ["Norway", "United States", "Germany", "Australia"], "correct": "United States", "student_errors": [], "tricky": false}, {"q": "Which factor makes extended families more likely?", "options": ["employment", "poverty", "higher education levels", "neighborhood context"], "correct": "poverty", "student_errors": [], "tricky": false}, {"q": "Which family function is especially crucial in middle childhood?", "options": ["peer relationships", "self-respect", "physical necessities", "harmony and stability"], "correct": "harmony and stability", "student_errors": [], "tricky": false}, {"q": "Which is NOT a common value among 6- to 11-year-old children?", "options": ["dressing like adults", "keeping secrets from adults", "protecting friends", "blending in with peers"], "correct": "dressing like adults", "student_errors": [], "tricky": false}, {"q": "Which is an example of reactive aggression?", "options": ["Joanie hits Lexie after Lexie bumps into her during a game of catch.", "AJ tells Frank that he's a sissy and everyone knows it.", "Marion punches Arnold for no apparent reason.", "James wrestles Richie for fun."], "correct": "Joanie hits Lexie after Lexie bumps into her during a game of catch.", "student_errors": [], "tricky": false}, {"q": "Which learning disorder is characterized by unusual difficulty with reading?", "options": ["ADHD", "dyslexia", "autism", "bipolar disorder"], "correct": "dyslexia", "student_errors": [], "tricky": false}, {"q": "Which of the following activities decreases during middle childhood?", "options": ["time alone", "time at school", "time with friends", "time with parents"], "correct": "time with parents", "student_errors": [], "tricky": false}, {"q": "Which of the following is MOST often seen in children who are obese?", "options": ["high levels of cholesterol", "increased psychopathology", "increased chance of becoming a bully", "low blood pressure"], "correct": "high levels of cholesterol", "student_errors": [], "tricky": false}, {"q": "Which of the following is NOT a change that takes place regarding bullying during middle childhood?", "options": ["Bullies become skilled at including adults in their bullying of others.", "Bullies become skilled at using nonphysical methods.", "Bullies become skilled at picking rejected and defenseless victims.", "Bullies become skilled at avoiding adult awareness."], "correct": "Bullies become skilled at including adults in their bullying of others.", "student_errors": [], "tricky": false}, {"q": "Which scenario BEST illustrates prosocial behavior?", "options": ["Eva says \"please\" when asking her mother for a dollar.", "Bethany feeds her baby brother because her mother is sick.", "Selena helps her mother clean so that her mother will take her to the park.", "Stacey takes out the garbage for a quarter."], "correct": "Bethany feeds her baby brother because her mother is sick.", "student_errors": [], "tricky": false}, {"q": "Which scenario is an example of antisocial behavior?", "options": ["Jamie offers to share his toys with Jill.", "Hank watches while other children jump rope.", "Claire helps her mom rake leaves in the yard.", "Mark intentionally knocks over Simon's blocks."], "correct": "Mark intentionally knocks over Simon's blocks.", "student_errors": [], "tricky": false}, {"q": "Which statement is TRUE?", "options": ["Children's play reflects their culture's practices and values.", "Children in North America who engage in parallel play are developmentally delayed.", "Parents around the world play with their children regularly.", "The ways in which children play are identical around the world."], "correct": "Children's play reflects their culture's practices and values.", "student_errors": [], "tricky": false}, {"q": "Which type of aggression tends to be MOST characteristic of 2-year-old children?", "options": ["relational", "bullying", "adaptive", "reactive"], "correct": "reactive", "student_errors": [], "tricky": false}, {"q": "Who is MOST likely to experience few psychological problems during middle childhood?", "options": ["Alberto, who is being raised by his biological mother and father", "Ron, who is being raised by his single mom", "Bobby, who is being raised by his single dad", "Gareth, who is being raised by his biological mother and her romantic partner"], "correct": "Alberto, who is being raised by his biological mother and father", "student_errors": [], "tricky": false}, {"q": "_____ is now considered to be a specific type of autism spectrum disorder.", "options": ["Dyscalculia", "ADHD", "Asperger syndrome", "Comorbidity"], "correct": "Asperger syndrome", "student_errors": [], "tricky": false}];
+
+// ── STATE ─────────────────────────────────────────────────────────────────
+let qMode = 'all';
+let qList = [];
+let qIdx = 0;
+let qCorrect = 0;
+let qWrong = 0;
+let qAnswered = false;
+let akMode = 'all';
+
+// ── NAVIGATION ────────────────────────────────────────────────────────────
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(function(p) { p.classList.remove('active'); });
+  document.querySelectorAll('.tnav-btn').forEach(function(b) { b.classList.remove('active'); });
+  document.querySelectorAll('.sl-btn').forEach(function(b) { b.classList.remove('active'); });
+  
+  var page = document.getElementById('page-' + id);
+  if (page) page.classList.add('active');
+  
+  var tnav = document.getElementById('tnav-' + id);
+  if (tnav) tnav.classList.add('active');
+  
+  var sl = document.getElementById('sl-' + id);
+  if (sl) sl.classList.add('active');
+  
+  // Scroll main content to top
+  document.querySelector('.main-content').scrollTop = 0;
+  window.scrollTo(0, 0);
+  
+  if (id === 'qz') {
+    if (qList.length === 0) startQuiz();
+  }
+  if (id === 'ak') {
+    renderAK();
+  }
+}
+
+// ── QUIZ FUNCTIONS ────────────────────────────────────────────────────────
+function shuffle(arr) {
+  var a = arr.slice();
+  for (var i = a.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+  }
+  return a;
+}
+
+function setQMode(mode) {
+  qMode = mode;
+  document.querySelectorAll('.qz-btn').forEach(function(b) { b.classList.remove('active'); });
+  var btn = document.getElementById('qbtn-' + mode);
+  if (btn) btn.classList.add('active');
+  startQuiz();
+}
+
+function startQuiz() {
+  var pool = QD.slice();
+  if (qMode === 'tricky') {
+    pool = QD.filter(function(q) { return q.tricky; });
+  } else if (qMode === 'q20') {
+    pool = shuffle(QD).slice(0, 20);
+  } else if (qMode === 'q40') {
+    pool = shuffle(QD).slice(0, 40);
+  }
+  qList = shuffle(pool).map(function(q) {
+    var opts = shuffle(q.options.slice());
+    return { q: q, opts: opts };
+  });
+  qIdx = 0;
+  qCorrect = 0;
+  qWrong = 0;
+  qAnswered = false;
+  document.getElementById('qz-done').classList.remove('show');
+  document.getElementById('qz-qa').style.display = 'block';
+  updateScore();
+  renderQ();
+}
+
+function renderQ() {
+  if (qIdx >= qList.length) {
+    document.getElementById('qz-qa').style.display = 'none';
+    var done = document.getElementById('qz-done');
+    done.classList.add('show');
+    var pct = qList.length > 0 ? Math.round(qCorrect / qList.length * 100) : 0;
+    document.getElementById('qz-done-score').textContent = pct + '% (' + qCorrect + '/' + qList.length + ')';
+    return;
+  }
+  
+  qAnswered = false;
+  var item = qList[qIdx];
+  var q = item.q;
+  var opts = item.opts;
+  
+  // Update progress
+  var pct = Math.round(qIdx / qList.length * 100);
+  document.getElementById('qz-prog-label').textContent = 'Question ' + (qIdx+1) + ' of ' + qList.length;
+  document.getElementById('qz-prog-pct').textContent = pct + '%';
+  document.getElementById('qz-prog-fill').style.width = pct + '%';
+  
+  var badge = q.tricky ? '<div class="qcard-badge">⚠ WATCH OUT — YOU GOT THIS WRONG BEFORE</div>' : '';
+  
+  var optsHTML = '';
+  var letters = ['A','B','C','D','E','F'];
+  for (var i = 0; i < opts.length; i++) {
+    optsHTML += '<button class="qopt" data-idx="' + i + '" onclick="pickQ(this)">' +
+      '<span class="qopt-letter">' + letters[i] + '</span>' +
+      '<span>' + opts[i] + '</span>' +
+      '</button>';
+  }
+  
+  var html = '<div class="qcard' + (q.tricky ? ' tricky' : '') + '">' +
+    badge +
+    '<div class="qcard-num">QUESTION ' + (qIdx+1) + ' OF ' + qList.length + '</div>' +
+    '<div class="qcard-text">' + q.q + '</div>' +
+    '<div class="qcard-options" id="qcard-opts">' + optsHTML + '</div>' +
+    '<div class="qcard-explain" id="qcard-explain"></div>' +
+    '<button class="qcard-next" id="qcard-next" onclick="nextQ()">Next Question →</button>' +
+    '</div>';
+  
+  document.getElementById('qz-qa').innerHTML = html;
+  document.querySelector('.main-content').scrollTop = 0;
+}
+
+function pickQ(btn) {
+  if (qAnswered) return;
+  qAnswered = true;
+  
+  var item = qList[qIdx];
+  var q = item.q;
+  var opts = item.opts;
+  var idx = parseInt(btn.getAttribute('data-idx'));
+  var chosen = opts[idx];
+  var isCorrect = (chosen === q.correct);
+  
+  // Disable all options
+  var allOpts = document.querySelectorAll('.qopt');
+  allOpts.forEach(function(o) {
+    o.style.cursor = 'default';
+    var oIdx = parseInt(o.getAttribute('data-idx'));
+    var oText = opts[oIdx];
+    if (oText === q.correct) {
+      o.classList.add('correct');
+    } else if (oText === chosen && !isCorrect) {
+      o.classList.add('wrong');
+    } else if (q.student_errors && q.student_errors.indexOf(oText) >= 0) {
+      o.classList.add('prev-wrong');
+    }
+  });
+  
+  // Show explanation
+  var explain = document.getElementById('qcard-explain');
+  if (isCorrect) {
+    explain.className = 'qcard-explain show';
+    explain.innerHTML = '✅ <strong>Correct!</strong> The answer is: ' + q.correct;
+    qCorrect++;
+  } else {
+    explain.className = 'qcard-explain show wrong-explain';
+    explain.innerHTML = '❌ <strong>Not quite.</strong> You picked: <em>' + chosen + '</em><br>✅ <strong>Correct answer:</strong> ' + q.correct;
+    qWrong++;
+  }
+  
+  // Show next button
+  document.getElementById('qcard-next').classList.add('show');
+  updateScore();
+}
+
+function nextQ() {
+  qIdx++;
+  renderQ();
+}
+
+function restartQuiz() {
+  startQuiz();
+}
+
+function updateScore() {
+  document.getElementById('qz-correct').textContent = '✅ Correct: ' + qCorrect;
+  document.getElementById('qz-wrong').textContent = '❌ Wrong: ' + qWrong;
+  var total = qCorrect + qWrong;
+  var pct = total > 0 ? Math.round(qCorrect / total * 100) : 0;
+  document.getElementById('qz-score').textContent = total > 0 ? ('📊 Score: ' + pct + '%') : '📊 Score: —';
+}
+
+// ── ANSWER KEY ────────────────────────────────────────────────────────────
+function setAKMode(mode) {
+  akMode = mode;
+  document.querySelectorAll('.ak-btn').forEach(function(b) { b.classList.remove('active'); });
+  var btn = document.getElementById('akbtn-' + mode);
+  if (btn) btn.classList.add('active');
+  renderAK();
+}
+
+function renderAK() {
+  var list;
+  if (akMode === 'tricky') {
+    list = QD.filter(function(q) { return q.tricky; });
+  } else if (akMode === 'easy') {
+    list = QD.filter(function(q) { return !q.tricky; });
+  } else {
+    // All: tricky first, then easy
+    var tricky = QD.filter(function(q) { return q.tricky; });
+    var easy = QD.filter(function(q) { return !q.tricky; });
+    list = tricky.concat(easy);
+  }
+  
+  var html = '';
+  for (var i = 0; i < list.length; i++) {
+    var q = list[i];
+    var trickBadge = q.tricky ? '<span class="ak-tricky-badge">⚠ Watch Out</span>' : '';
+    var wrongHTML = '';
+    if (q.tricky && q.student_errors && q.student_errors.length > 0) {
+      wrongHTML = '<span class="ak-wrong">' + q.student_errors[0] + '</span> ';
+    }
+    html += '<div class="ak-item' + (q.tricky ? ' tricky' : '') + '">' +
+      '<div class="ak-item-num">Q' + (i+1) + trickBadge + '</div>' +
+      '<div class="ak-item-q">' + q.q + '</div>' +
+      wrongHTML +
+      '<span class="ak-correct">✅ ' + q.correct + '</span>' +
+      '</div>';
+  }
+  
+  document.getElementById('ak-list').innerHTML = html;
+}
+
+// ── INIT ──────────────────────────────────────────────────────────────────
+// Pre-render answer key on load
+renderAK();
+</script>
 </body>
 </html>
